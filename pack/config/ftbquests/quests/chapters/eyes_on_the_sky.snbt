@@ -1,0 +1,234 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "eyes_on_the_sky"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "minecraft:spyglass"
+	}
+	id: "74211D61A45F7893"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["C4A696F0F3868C53"]
+			description: ["Unbound's Star Journal guides each step of the space program. These quests track the big milestones, and the Journal fills in the details."]
+			id: "4FF72E708072B331"
+			tasks: [
+				{
+					id: "86251C0B36C740AB"
+					title: "Obtain: Star Journal"
+					type: "checkmark"
+				}
+			]
+			title: "The Star Journal"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FF72E708072B331"]
+			id: "80EADF855F1EE7A8"
+			tasks: [
+				{
+					id: "272DB0409139994D"
+					title: "Obtain: Refractor Telescope"
+					type: "checkmark"
+				}
+			]
+			title: "Refractor Telescope"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["80EADF855F1EE7A8"]
+			description: ["Wait for a clear night (here they all are) and find the Moon through your telescope."]
+			id: "B23A3568B70688F5"
+			tasks: [
+				{
+					id: "C50BAC61F9660BFF"
+					type: "checkmark"
+				}
+			]
+			title: "Find the Moon"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FF72E708072B331"]
+			description: ["The Fuel Plant fills empty canisters with coal. Two coal per canister."]
+			id: "68A21A567D17C38D"
+			tasks: [
+				{
+					id: "E10A048843DCC22C"
+					title: "Obtain: Fuel Plant"
+					type: "checkmark"
+				}
+				{
+					id: "26ACFCAD3CB195B8"
+					title: "Obtain: Fuel Canister"
+					type: "checkmark"
+				}
+			]
+			title: "Fuel Plant"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FF72E708072B331"]
+			id: "E221FD354C845D83"
+			tasks: [
+				{
+					id: "1FEF4E4796AC581E"
+					title: "Obtain: Charging Station"
+					type: "checkmark"
+				}
+			]
+			title: "Charging Station"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68A21A567D17C38D", "E221FD354C845D83"]
+			id: "6B689F139A32FEF4"
+			tasks: [
+				{
+					id: "11C052094C42330C"
+					title: "Obtain: Launch Pad Plate"
+					type: "checkmark"
+				}
+			]
+			title: "Launch Pad"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FF72E708072B331"]
+			description: ["Put the suit on at a Dressing Table, then fill the torso with oxygen."]
+			id: "CAD835CE7C71FBB4"
+			tasks: [
+				{
+					id: "749C66623F28639D"
+					title: "Obtain: Dressing Table"
+					type: "checkmark"
+				}
+				{
+					id: "6F8F76446DE75FD8"
+					title: "Obtain: Spacesuit Helmet"
+					type: "checkmark"
+				}
+				{
+					id: "A196D1FA4FB1DAA6"
+					title: "Obtain: Spacesuit Torso"
+					type: "checkmark"
+				}
+				{
+					id: "D6AA0FDCF2C41F9B"
+					title: "Obtain: Spacesuit Trousers"
+					type: "checkmark"
+				}
+				{
+					id: "2EAC52B4359F2512"
+					title: "Obtain: Spacesuit Boots"
+					type: "checkmark"
+				}
+				{
+					id: "07E5F543F1CB8290"
+					title: "Obtain: Oxygen Tank"
+					type: "checkmark"
+				}
+			]
+			title: "Spacesuit"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["CAD835CE7C71FBB4"]
+			description: ["Lunar days burn and lunar nights freeze. Fit a Cooling Unit and a Heating Unit."]
+			id: "018C5729C9A7F824"
+			tasks: [
+				{
+					id: "F94C7941358492E0"
+					title: "Obtain: Cooling Unit"
+					type: "checkmark"
+				}
+				{
+					id: "0CFE047282D46A26"
+					title: "Obtain: Heating Unit"
+					type: "checkmark"
+				}
+			]
+			title: "Hot Days, Cold Nights"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6B689F139A32FEF4"]
+			description: ["A new world has no launch pad. Bring a &eReturn Stage&r, or you're staying there. &eLanding Legs&r keep your stages from burning up."]
+			id: "EB4B6F78C8FC3F01"
+			tasks: [
+				{
+					id: "41070272FC07E72A"
+					title: "Obtain: Return Stage"
+					type: "checkmark"
+				}
+				{
+					id: "86DD5CB24BEA29AF"
+					title: "Obtain: Landing Legs"
+					type: "checkmark"
+				}
+			]
+			title: "Getting Home"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["EB4B6F78C8FC3F01", "018C5729C9A7F824", "B23A3568B70688F5"]
+			id: "0247AA34C320E636"
+			rewards: [
+				{
+					id: "BAE2718D79ABDCE7"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "303365176A676C92"
+					title: "Obtain: Lunar Rocket"
+					type: "checkmark"
+				}
+			]
+			title: "Lunar Rocket"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0247AA34C320E636"]
+			description: ["Leave the dead Earth behind for now. You'll come back with what it needs."]
+			id: "3765E0710431E3F6"
+			rewards: [
+				{
+					id: "A8F20C0471EDC2A9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "F5C0423590C61C60"
+					title: "Visit: The Moon"
+					type: "checkmark"
+				}
+			]
+			title: "Liftoff"
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Earth can't be saved from Earth."]
+	title: "3 · Eyes on the Sky"
+}

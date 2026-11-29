@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "scrap_age"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "immersiveengineering:ingot_steel"
+	}
+	id: "E2A2A07562C7E71D"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3F9564D730EC4874"]
+			id: "F188D3E9D860DF45"
+			tasks: [
+				{
+					id: "E3D9D10C11244D64"
+					item: {
+						count: 1
+						id: "immersiveengineering:hammer"
+					}
+					type: "item"
+				}
+			]
+			title: "Engineer's Hammer"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F188D3E9D860DF45"]
+			description: ["Build the 3x3x3 Coke Oven and hit it with your hammer. Coal becomes coal coke, and you also get creosote."]
+			id: "59E3901B53219084"
+			tasks: [
+				{
+					count: 27L
+					id: "D08F8B579BC1F273"
+					item: {
+						count: 1
+						id: "immersiveengineering:cokebrick"
+					}
+					type: "item"
+				}
+			]
+			title: "Coke Oven"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59E3901B53219084"]
+			id: "253FA1AE180BC0D6"
+			tasks: [
+				{
+					count: 16L
+					id: "6DA712AC77B2D6FD"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+			]
+			title: "Coal Coke"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59E3901B53219084"]
+			description: ["Creosote preserves wood. Treated wood holds up in the wasteland weather."]
+			id: "6BF539B547798253"
+			tasks: [
+				{
+					count: 16L
+					id: "0B17C3A26CEE3B06"
+					item: {
+						count: 1
+						id: "immersiveengineering:treated_wood_horizontal"
+					}
+					type: "item"
+				}
+			]
+			title: "Treated Wood"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["253FA1AE180BC0D6"]
+			id: "1861D48865684DAF"
+			tasks: [
+				{
+					count: 27L
+					id: "DFFBCCC246053588"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastbrick"
+					}
+					type: "item"
+				}
+			]
+			title: "Blast Furnace"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1861D48865684DAF"]
+			id: "9E7C1B9C3FF79BD1"
+			rewards: [
+				{
+					id: "793A3B93C3E9DC10"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 16L
+					id: "69277ABCF44BA411"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "Steel Again"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BF539B547798253"]
+			description: ["Rivers have dried up, but the wasteland wind never stops. Put a windmill on a kinetic dynamo."]
+			id: "F8123C1A64974CC0"
+			tasks: [
+				{
+					id: "44426519BDB35B07"
+					item: {
+						count: 1
+						id: "immersiveengineering:windmill"
+					}
+					type: "item"
+				}
+				{
+					id: "0DC87266653FD65E"
+					item: {
+						count: 1
+						id: "immersiveengineering:dynamo"
+					}
+					type: "item"
+				}
+			]
+			title: "Harvest the Wind"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F8123C1A64974CC0"]
+			id: "DBFA9EE85106ACCB"
+			tasks: [
+				{
+					count: 8L
+					id: "3FF88CCD003F9B3B"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+				{
+					id: "4A272C1C88A2577D"
+					item: {
+						count: 1
+						id: "immersiveengineering:capacitor_lv"
+					}
+					type: "item"
+				}
+			]
+			title: "Wire It Up"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["DBFA9EE85106ACCB", "9E7C1B9C3FF79BD1"]
+			description: ["The soil outside is dead, and you can't even till it. Until Earth reaches &aRestoration Stage 2&r, food only grows inside a sealed Garden Cloche."]
+			id: "1AF37379524520CA"
+			rewards: [
+				{
+					count: 4
+					id: "D788E397F63CA8D1"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "03CA95F68D61B060"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "291AFBD4A8E49E37"
+					item: {
+						count: 1
+						id: "immersiveengineering:cloche"
+					}
+					type: "item"
+				}
+			]
+			title: "Garden Cloche"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["9E7C1B9C3FF79BD1"]
+			id: "EDB923504D6C856D"
+			tasks: [
+				{
+					count: 8L
+					id: "25DF0BBB2F0571F0"
+					item: {
+						count: 1
+						id: "immersiveengineering:light_engineering"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "FCB4EACA25B4BB7C"
+					item: {
+						count: 1
+						id: "immersiveengineering:heavy_engineering"
+					}
+					type: "item"
+				}
+			]
+			title: "Engineering Blocks"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["EDB923504D6C856D"]
+			id: "827721529D0F050A"
+			tasks: [
+				{
+					count: 8L
+					id: "64A77F8CEDFA6DBA"
+					item: {
+						count: 1
+						id: "immersiveengineering:component_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "A4F39E9153B2122F"
+					item: {
+						count: 1
+						id: "immersiveengineering:plate_steel"
+					}
+					type: "item"
+				}
+			]
+			title: "Components"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["827721529D0F050A", "1AF37379524520CA"]
+			description: ["Wind won't launch a rocket. You need real power: Mekanism machinery and the atom."]
+			id: "A48BEB82E874570E"
+			rewards: [
+				{
+					id: "7A80C1D86209FA83"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "9B070B4C40F94E1C"
+					type: "checkmark"
+				}
+			]
+			title: "The Atomic Question"
+			x: 3.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Coke, steel and wire: the bones of a new civilisation."]
+	title: "1 · Scrap Age"
+}

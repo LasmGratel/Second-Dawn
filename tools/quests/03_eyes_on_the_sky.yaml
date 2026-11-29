@@ -1,0 +1,117 @@
+key: eyes_on_the_sky
+title: "3 · Eyes on the Sky"
+subtitle: "Earth can't be saved from Earth."
+icon: minecraft:spyglass
+group: main
+quests:
+  - key: journal
+    title: "The Star Journal"
+    deps: [atomic_rebuild/power]
+    desc:
+      - "Unbound's Star Journal guides each step of the space program. These quests track the big milestones, and the Journal fills in the details."
+    tasks:
+      - item: "{unbound_star_journal}"
+        label: "Star Journal"
+
+  - key: telescope
+    title: "Refractor Telescope"
+    deps: [journal]
+    tasks:
+      - item: "{unbound_refractor_telescope}"
+        label: "Refractor Telescope"
+
+  - key: find_moon
+    title: "Find the Moon"
+    deps: [telescope]
+    desc:
+      - "Wait for a clear night (here they all are) and find the Moon through your telescope."
+
+  - key: fuel
+    title: "Fuel Plant"
+    deps: [journal]
+    desc:
+      - "The Fuel Plant fills empty canisters with coal. Two coal per canister."
+    tasks:
+      - item: "{unbound_fuel_plant}"
+        label: "Fuel Plant"
+      - item: "{unbound_fuel_canister}"
+        label: "Fuel Canister"
+        count: 8
+
+  - key: charging
+    title: "Charging Station"
+    deps: [journal]
+    tasks:
+      - item: "{unbound_charging_station}"
+        label: "Charging Station"
+
+  - key: pad
+    title: "Launch Pad"
+    deps: [fuel, charging]
+    tasks:
+      - item: "{unbound_launch_pad}"
+        label: "Launch Pad Plate"
+
+  - key: suit
+    title: "Spacesuit"
+    deps: [journal]
+    desc:
+      - "Put the suit on at a Dressing Table, then fill the torso with oxygen."
+    tasks:
+      - item: "{unbound_dressing_table}"
+        label: "Dressing Table"
+      - item: "{unbound_spacesuit_helmet}"
+        label: "Spacesuit Helmet"
+      - item: "{unbound_spacesuit_torso}"
+        label: "Spacesuit Torso"
+      - item: "{unbound_spacesuit_trousers}"
+        label: "Spacesuit Trousers"
+      - item: "{unbound_spacesuit_boots}"
+        label: "Spacesuit Boots"
+      - item: "{unbound_oxygen_tank}"
+        label: "Oxygen Tank"
+
+  - key: thermal
+    title: "Hot Days, Cold Nights"
+    deps: [suit]
+    desc:
+      - "Lunar days burn and lunar nights freeze. Fit a Cooling Unit and a Heating Unit."
+    tasks:
+      - item: "{unbound_cooling_unit}"
+        label: "Cooling Unit"
+      - item: "{unbound_heating_unit}"
+        label: "Heating Unit"
+
+  - key: modules
+    title: "Getting Home"
+    deps: [pad]
+    desc:
+      - "A new world has no launch pad. Bring a &eReturn Stage&r, or you're staying there. &eLanding Legs&r keep your stages from burning up."
+    tasks:
+      - item: "{unbound_return_stage}"
+        label: "Return Stage"
+      - item: "{unbound_landing_legs}"
+        label: "Landing Legs"
+
+  - key: rocket
+    title: "Lunar Rocket"
+    shape: hexagon
+    deps: [modules, thermal, find_moon]
+    tasks:
+      - item: "{unbound_lunar_rocket}"
+        label: "Lunar Rocket"
+    rewards:
+      - xp: 300
+
+  - key: liftoff
+    title: "Liftoff"
+    shape: gear
+    size: 1.5
+    deps: [rocket]
+    desc:
+      - "Leave the dead Earth behind for now. You'll come back with what it needs."
+    tasks:
+      - dimension: "{dim_moon}"
+        label: "The Moon"
+    rewards:
+      - xp: 500

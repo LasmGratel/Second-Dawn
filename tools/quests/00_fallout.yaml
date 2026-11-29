@@ -1,0 +1,96 @@
+key: fallout
+title: "0 · Fallout"
+subtitle: "The sky is poison. The ground is ash. You are still alive."
+icon: minecraft:dead_bush
+group: main
+quests:
+  - key: wake_up
+    title: "Wake Up in the Ash"
+    shape: hexagon
+    size: 1.5
+    desc:
+      - "You wake in a cracked bunker under a grey sky. Earth is a wasteland, and the surface air is toxic."
+      - ""
+      - "&cWhile the sky is above you, the air poisons you.&r It won't kill you on its own, but hunger and monsters will."
+      - "Stay under a roof, dig in, and plan your way off this rock."
+    rewards:
+      - item: minecraft:bread
+        count: 8
+      - xp: 25
+
+  - key: shelter
+    title: "Get Under Cover"
+    deps: [wake_up]
+    desc:
+      - "Any solid block over your head keeps the toxic air off you. A hole in a hillside is a good first home."
+    tasks:
+      - item: minecraft:crafting_table
+
+  - key: stone_tools
+    title: "Stone and Grit"
+    deps: [shelter]
+    tasks:
+      - item: minecraft:stone_pickaxe
+
+  - key: water
+    title: "Clean Water"
+    deps: [shelter]
+    desc:
+      - "Thirst is real here (Tough As Nails), and every drop of wasteland water is dirty. Boil it or purify it."
+    tasks:
+      - item: "{tan_purified_water}"
+        label: "Purified Water"
+
+  - key: furnace
+    title: "Fire in the Dark"
+    deps: [stone_tools]
+    tasks:
+      - item: minecraft:furnace
+
+  - key: iron
+    title: "Scrap Metal"
+    deps: [furnace]
+    desc:
+      - "Ruins and deep caves still hold iron. You'll need lots of it."
+    tasks:
+      - item: minecraft:iron_ingot
+        count: 16
+    rewards:
+      - xp: 50
+
+  - key: geiger
+    title: "Count the Clicks"
+    deps: [iron]
+    desc:
+      - "Radiation is everywhere: in the soil, in the water, in the rocks you mine. A Geiger counter tells you how bad it is."
+    tasks:
+      - item: "{nc_geiger_counter}"
+        label: "Geiger Counter"
+
+  - key: rad_meds
+    title: "Rad-X and RadAway"
+    deps: [geiger]
+    desc:
+      - "Rad-X protects you before you're exposed. RadAway flushes radiation afterwards. Keep both on you."
+    tasks:
+      - item: "{nc_rad_x}"
+        label: "Rad-X"
+      - item: "{nc_radaway}"
+        label: "RadAway"
+
+  - key: bunker
+    title: "Bunker Down"
+    deps: [shelter]
+    desc:
+      - "Build a proper sealed base with a bed, storage, and light. This is where Earth's recovery will start."
+    rewards:
+      - xp: 50
+
+  - key: onward
+    title: "Rebuild Industry"
+    shape: gear
+    deps: [iron, bunker]
+    desc:
+      - "To leave Earth you'll need steel, power, and much more. Immersive Engineering is your first step."
+    rewards:
+      - item: immersiveengineering:manual

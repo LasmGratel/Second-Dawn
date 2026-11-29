@@ -1,0 +1,124 @@
+key: atomic_rebuild
+title: "2 · Atomic Rebuild"
+subtitle: "The atom broke this world. Now it will power the way out."
+icon: mekanism:steel_casing
+group: main
+quests:
+  - key: osmium
+    title: "Osmium"
+    deps: [scrap_age/onward]
+    tasks:
+      - item: mekanism:ingot_osmium
+        count: 16
+
+  - key: infuser
+    title: "Metallurgic Infuser"
+    deps: [osmium]
+    tasks:
+      - item: mekanism:metallurgic_infuser
+
+  - key: casing
+    title: "Steel Casing"
+    deps: [infuser]
+    tasks:
+      - item: mekanism:steel_casing
+        count: 4
+
+  - key: circuits
+    title: "Control Circuits"
+    deps: [infuser]
+    tasks:
+      - item: mekanism:basic_control_circuit
+        count: 8
+
+  - key: ore_x2
+    title: "Ore Doubling"
+    deps: [casing, circuits]
+    tasks:
+      - item: mekanism:enrichment_chamber
+
+  - key: ore_x3
+    title: "Ore Tripling"
+    deps: [ore_x2]
+    tasks:
+      - item: mekanism:purification_chamber
+
+  - key: separator
+    title: "Splitting Water"
+    deps: [casing]
+    desc:
+      - "Hydrogen and oxygen from water. You'll lean on this chemistry all the way to the stars."
+    tasks:
+      - item: mekanism:electrolytic_separator
+
+  - key: plastic
+    title: "HDPE"
+    deps: [separator]
+    tasks:
+      - item: mekanism:hdpe_sheet
+        count: 16
+
+  - key: hazmat
+    title: "Suit Up"
+    shape: hexagon
+    deps: [plastic]
+    desc:
+      - "A full hazmat suit seals out the toxic surface air. Wear all four pieces and you can work under the open sky."
+      - "&7(The Unbound spacesuit doesn't count here, because it isn't worn in armor slots.)"
+    tasks:
+      - item: mekanism:hazmat_mask
+      - item: mekanism:hazmat_gown
+      - item: mekanism:hazmat_pants
+      - item: mekanism:hazmat_boots
+    rewards:
+      - xp: 150
+
+  - key: uranium
+    title: "Yellowcake"
+    deps: [ore_x2]
+    tasks:
+      - item: "{nc_uranium_ingot}"
+        label: "Uranium Ingot"
+        count: 16
+
+  - key: manufactory
+    title: "NuclearCraft Machines"
+    deps: [uranium]
+    tasks:
+      - item: "{nc_manufactory}"
+        label: "Manufactory"
+
+  - key: fission
+    title: "First Fission"
+    shape: hexagon
+    deps: [manufactory]
+    desc:
+      - "Build a NuclearCraft fission reactor. Watch your heat. One meltdown already happened to this planet."
+    tasks:
+      - item: "{nc_fission_controller}"
+        label: "Fission Reactor Controller"
+    rewards:
+      - xp: 250
+
+  - key: scrubber
+    title: "Clean Up Your Mess"
+    deps: [fission]
+    tasks:
+      - item: "{nc_radiation_scrubber}"
+        label: "Radiation Scrubber"
+
+  - key: adv_circuits
+    title: "Advanced Circuits"
+    deps: [circuits]
+    tasks:
+      - item: mekanism:advanced_control_circuit
+        count: 8
+
+  - key: power
+    title: "10k FE/t"
+    shape: gear
+    deps: [fission, adv_circuits]
+    desc:
+      - "Keep 10,000 FE/t running reliably. That's enough to run a space program."
+    rewards:
+      - xp: 250

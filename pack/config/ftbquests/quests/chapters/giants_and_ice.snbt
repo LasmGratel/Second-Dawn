@@ -1,0 +1,277 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "giants_and_ice"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "minecraft:blue_ice"
+	}
+	id: "9D905E020BED8BE8"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["E0FC4FDC14971C05"]
+			id: "4A9457A8869CE6EA"
+			tasks: [
+				{
+					count: 8L
+					id: "C9BC1CD5ED9EC06E"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			title: "Ultimate Circuits"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A9457A8869CE6EA"]
+			description: ["The giants are far away and their gravity is brutal. The heavy rocket burns helium."]
+			id: "5DE52C95C94047B8"
+			rewards: [
+				{
+					id: "890E11E35653CACF"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "32CC53DE26CAD08C"
+					title: "Obtain: Heavy Rocket"
+					type: "checkmark"
+				}
+			]
+			title: "Heavy Rocket"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DE52C95C94047B8"]
+			description: ["Jupiter pulls at 2.5 g. You can't walk there without an antigravity unit."]
+			id: "54B146B23DA1A93B"
+			tasks: [
+				{
+					id: "AE37D5E8A64326A8"
+					title: "Obtain: Antigravity unit"
+					type: "checkmark"
+				}
+			]
+			title: "Antigravity Unit"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54B146B23DA1A93B"]
+			id: "4747006BE5A4AD86"
+			rewards: [
+				{
+					id: "5700F5BC3C6F9E10"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "C34A08B5C74FB57A"
+					title: "Visit: Jupiter"
+					type: "checkmark"
+				}
+			]
+			title: "The King of Planets"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DE52C95C94047B8"]
+			description: ["An ocean under the ice, and the water Earth needs. Bring a Heating Unit."]
+			id: "D1975221F84049A3"
+			tasks: [
+				{
+					id: "BC49FB7C48B9550C"
+					title: "Visit: Europa"
+					type: "checkmark"
+				}
+			]
+			title: "Europa"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["D1975221F84049A3"]
+			id: "6004F297CD0E7233"
+			tasks: [
+				{
+					id: "EEDFF6D988C752E6"
+					title: "Obtain: Europan material"
+					type: "checkmark"
+				}
+			]
+			title: "Europan Ice"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6004F297CD0E7233"]
+			id: "D2C8133A28E555D1"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "B6EDAD9B0ABFB7B5"
+					item: {
+						count: 1
+						id: "seconddawn:europan_ice_core"
+					}
+					type: "item"
+				}
+			]
+			title: "Europan Ice Core"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["D2C8133A28E555D1", "224AEEAB32CBB2C1"]
+			id: "531E1C7A3CA25FB1"
+			tasks: [
+				{
+					id: "F02C754C99D313DE"
+					item: {
+						count: 1
+						id: "seconddawn:hydro_condenser"
+					}
+					type: "item"
+				}
+			]
+			title: "Hydro-Condenser"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["531E1C7A3CA25FB1", "E3DD8731F39C511C"]
+			description: ["The Condenser seeds the clouds, neutralizes the acid, and rain falls on Earth again. You can till the soil now.", "", "&aReward: Earth reaches Restoration Stage 2.&r"]
+			id: "25D8BD24554E1F76"
+			rewards: [
+				{
+					command: "/restoration reach 2"
+					elevate_perms: true
+					id: "58210D15207C1E06"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "DE0F7D56911D60D3"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					id: "AB4434A5FC8CFE6A"
+					item: {
+						count: 1
+						id: "seconddawn:hydro_condenser"
+					}
+					type: "item"
+				}
+			]
+			title: "Restoration II: Hydrosphere"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DE52C95C94047B8"]
+			id: "158EC61A2BD5902A"
+			tasks: [
+				{
+					id: "64E7326D6BC1DC43"
+					title: "Visit: Saturn"
+					type: "checkmark"
+				}
+			]
+			title: "The Ringed World"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["158EC61A2BD5902A"]
+			description: ["Thick orange haze and lakes of methane, rich in nitrogen. Earth's biosphere will need it."]
+			id: "33BABA095474E31A"
+			tasks: [
+				{
+					id: "5D644B92969DFC62"
+					title: "Visit: Titan"
+					type: "checkmark"
+				}
+			]
+			title: "Titan"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33BABA095474E31A"]
+			id: "FA2C2742D3C95174"
+			tasks: [
+				{
+					id: "CDBF05D92BAB12A8"
+					title: "Obtain: Titan material"
+					type: "checkmark"
+				}
+			]
+			title: "Titan Materials"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["FA2C2742D3C95174"]
+			id: "B464E7183AA17290"
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 2L
+					id: "EAB4F17AAE996719"
+					item: {
+						count: 1
+						id: "seconddawn:titan_nitrogen_cell"
+					}
+					type: "item"
+				}
+			]
+			title: "Titan Nitrogen Cell"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["B464E7183AA17290", "4747006BE5A4AD86"]
+			id: "15D5EDA7033E034D"
+			rewards: [
+				{
+					id: "7F202C3409928B09"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "417A89C4EE35A05D"
+					title: "Obtain: Deep-Space Rocket"
+					type: "checkmark"
+				}
+			]
+			title: "Deep-Space Rocket"
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Main planets: Europa and Titan, the water and the nitrogen."]
+	title: "7 · Giants & Ice ★"
+}

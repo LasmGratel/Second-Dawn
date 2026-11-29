@@ -1,0 +1,89 @@
+# Placeholder -> real ID map for quests. Used as {name} inside chapter YAML.
+# null = not verified yet. Tasks that use it become checkmarks, and item rewards that use it are skipped.
+# Phase 0: launch once, read the [SD-DISCOVERY] lines in logs/kubejs/server.log (or use JEI / F3),
+# fill these in, then re-run `python3 tools/gen_quests.py`.
+
+# --- Unbound: items ---
+unbound_star_journal: null
+unbound_refractor_telescope: null
+unbound_reflector_telescope: null
+unbound_astrograph: null
+unbound_graviscope: null
+unbound_riftscope: null
+unbound_magmascope: null
+unbound_fuel_plant: null
+unbound_fuel_canister: null
+unbound_charging_station: null
+unbound_launch_pad: null
+unbound_dressing_table: null
+unbound_suit_rack: null
+unbound_spacesuit_helmet: null
+unbound_spacesuit_torso: null
+unbound_spacesuit_trousers: null
+unbound_spacesuit_boots: null
+unbound_oxygen_tank: null
+unbound_cooling_unit: null
+unbound_heating_unit: null
+unbound_acid_coating: null
+unbound_antigravity_unit: null
+unbound_landing_legs: null
+unbound_return_stage: null
+unbound_kick_stage: null
+unbound_cargo_bay: null
+unbound_lunar_rocket: null
+unbound_interplanetary_rocket: null
+unbound_heavy_rocket: null
+unbound_deep_space_rocket: null
+
+# --- Unbound: planet materials (one representative item per world) ---
+moon_material: null
+mars_material: null
+venus_material: null
+europa_material: null
+titan_material: null
+thalassia_material: null
+
+# --- Unbound: dimensions ---
+dim_moon: null
+dim_mars: null
+dim_venus: null
+dim_mercury: null
+dim_ceres: null
+dim_jupiter: null
+dim_europa: null
+dim_io: null
+dim_saturn: null
+dim_titan: null
+dim_enceladus: null
+dim_uranus: null
+dim_miranda: null
+dim_neptune: null
+dim_triton: null
+dim_pluto: null
+dim_charon: null
+dim_wanderer: null
+dim_thalassia: null
+dim_the_forge: null        # Fire Road (via the Nether)
+dim_the_facet: null        # Dark Road (via the End)
+
+# --- NuclearCraft Neohaul ---
+nc_geiger_counter: null
+nc_rad_x: null
+nc_radaway: null
+nc_radiation_scrubber: null
+nc_uranium_ingot: null
+nc_thorium_ingot: null
+nc_manufactory: null
+nc_decay_generator: null
+nc_fission_controller: null
+nc_turbine_controller: null
+
+# --- QMD: Decay ---
+qmd_linear_accelerator: null
+qmd_synchrotron: null
+qmd_decay_chamber: null
+exotic_material: null
+
+# --- Tough As Nails ---
+tan_purified_water: null
+tan_water_purifier: null

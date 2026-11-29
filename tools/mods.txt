@@ -1,0 +1,40 @@
+# Second Dawn mod list. One mod per line: <source> <slug-or-url>
+# source = cf (CurseForge) or mr (Modrinth). tools/setup_pack.sh runs `packwiz <source> add` for each.
+# Dependencies get pulled in automatically (packwiz -y). Lines marked VERIFY: check that the slug exists and
+# that a NeoForge 1.21.1 file is available before relying on it.
+
+# --- Space ---
+cf unbound                          # Moltea, 0.17.0 NeoForge 1.21.1 (beta, ARR: link only, never re-host)
+cf geckolib
+
+# --- Nuclear / particle physics / worldgen ---
+cf nuclearcraft-neohaul             # 0.10.10, pulls TerraBlender + ZeroCore 2
+cf qmd-decay                        # VERIFY slug (QMD: Decay by lacuda55) and that a 1.21.1 file exists
+
+# --- Tech ---
+cf mekanism
+cf mekanism-generators
+cf mekanism-tools
+cf immersive-engineering
+
+# --- Quests and scripting ---
+cf ftb-quests-forge
+cf ftb-library-forge
+cf ftb-teams-forge
+cf ftb-xmod-compat                  # links FTB Quests to KubeJS stages
+cf kubejs
+cf rhino
+
+# --- Survival ---
+cf tough-as-nails
+
+# --- QoL ---
+cf jei
+cf jade
+cf patchouli
+cf guideme
+
+# --- Performance (client) ---
+mr sodium
+cf modernfix
+cf ferritecore

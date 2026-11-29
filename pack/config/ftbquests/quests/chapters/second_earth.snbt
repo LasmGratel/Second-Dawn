@@ -1,0 +1,213 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "second_earth"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "minecraft:oak_sapling"
+	}
+	id: "637527417672EEAD"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["15D5EDA7033E034D"]
+			description: ["Somewhere among Jupiter's trojans is a passage to another world. Your Star Journal knows more."]
+			id: "456C043CC77D95B8"
+			tasks: [
+				{
+					id: "C6303F9CD80D347B"
+					type: "checkmark"
+				}
+			]
+			title: "The Throat"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["456C043CC77D95B8"]
+			id: "69603BD38634A430"
+			rewards: [
+				{
+					id: "8154F06C58E32205"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "558DAD31BAF83956"
+					title: "Visit: Thalassia"
+					type: "checkmark"
+				}
+			]
+			title: "Thalassia"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69603BD38634A430"]
+			description: ["The air is breathable. Water, grass and animals: this is what Earth used to be like."]
+			id: "5185E025E2145299"
+			tasks: [
+				{
+					id: "FEA48F34FCE39E46"
+					type: "checkmark"
+				}
+			]
+			title: "Take Off Your Helmet"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69603BD38634A430"]
+			id: "893FBA3051ECFC16"
+			tasks: [
+				{
+					id: "C438FC7B74BB038A"
+					title: "Obtain: Thalassian material"
+					type: "checkmark"
+				}
+			]
+			title: "Thalassian Life"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["893FBA3051ECFC16"]
+			id: "64A61D006D05D5DF"
+			tasks: [
+				{
+					count: 8L
+					id: "F6B8FC2910485943"
+					item: {
+						count: 1
+						id: "seconddawn:thalassian_biosample"
+					}
+					type: "item"
+				}
+			]
+			title: "Thalassian Biosamples"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64A61D006D05D5DF", "B464E7183AA17290"]
+			id: "DECAACB32A522D2C"
+			tasks: [
+				{
+					id: "BF88A0EFCF2F6AD0"
+					item: {
+						count: 1
+						id: "seconddawn:bio_seeder"
+					}
+					type: "item"
+				}
+			]
+			title: "Bio-Seeder"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["DECAACB32A522D2C", "25D8BD24554E1F76"]
+			description: ["Microbes, moss and seeds rain down on Earth. Animals can find their way back now.", "", "&aReward: Earth reaches Restoration Stage 3.&r"]
+			id: "0BB89CC8F5AD3C2B"
+			rewards: [
+				{
+					command: "/restoration reach 3"
+					elevate_perms: true
+					id: "81B08B859EBAA4DC"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "E6F66DED798D9D43"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					id: "08748E5082C1C376"
+					item: {
+						count: 1
+						id: "seconddawn:bio_seeder"
+					}
+					type: "item"
+				}
+			]
+			title: "Restoration III: Biosphere Seeding"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BB89CC8F5AD3C2B"]
+			description: ["Send home a large shipment of living samples. Earth is ready to grow again, one Gaia Seed at a time.", "", "&aReward: Earth reaches Restoration Stage 4. Gaia Seeds can now be planted.&r"]
+			id: "11DCB1A1304E74D2"
+			rewards: [
+				{
+					command: "/restoration reach 4"
+					elevate_perms: true
+					id: "914D9FCEF7D87F41"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					count: 2
+					id: "0DA91F04B82B20AF"
+					item: {
+						count: 1
+						id: "seconddawn:gaia_seed"
+					}
+					type: "item"
+				}
+				{
+					id: "28E9C124E1DAF5D9"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "BEDA1178868A84D9"
+					item: {
+						count: 1
+						id: "seconddawn:thalassian_biosample"
+					}
+					type: "item"
+				}
+			]
+			title: "Restoration IV: Biome Reclamation"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11DCB1A1304E74D2"]
+			description: ["Place a Gaia Seed on Earth and watch the wasteland turn green, chunk by chunk.", "Side ventures can increase each seed's reach."]
+			id: "16EF5D65DE5BF0E4"
+			tasks: [
+				{
+					id: "D5215E8C3DCA6630"
+					stage: "sd_restore_4"
+					type: "gamestage"
+				}
+			]
+			title: "Plant a Gaia Seed"
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+	subtitle: ["Main planet: Thalassia, where everything still grows."]
+	title: "8 · Second Earth ★"
+}

@@ -1,0 +1,3 @@
+# Files in pack/ that should not be shipped
+*.md
+.git/

@@ -1,0 +1,313 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "atomic_rebuild"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "mekanism:steel_casing"
+	}
+	id: "49E8E0FAC0E0F4E7"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["A48BEB82E874570E"]
+			id: "540ABE980D9D895B"
+			tasks: [
+				{
+					count: 16L
+					id: "58154B6733D25401"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			title: "Osmium"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["540ABE980D9D895B"]
+			id: "2E6C98D5703F308C"
+			tasks: [
+				{
+					id: "201B61390D43E99B"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+					type: "item"
+				}
+			]
+			title: "Metallurgic Infuser"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E6C98D5703F308C"]
+			id: "77C2121F660AC3FA"
+			tasks: [
+				{
+					count: 4L
+					id: "819FD553629E6453"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+			]
+			title: "Steel Casing"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E6C98D5703F308C"]
+			id: "637F6E74377E9FCD"
+			tasks: [
+				{
+					count: 8L
+					id: "A6B03572B7E97B86"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			title: "Control Circuits"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77C2121F660AC3FA", "637F6E74377E9FCD"]
+			id: "721DC17A48DC03DC"
+			tasks: [
+				{
+					id: "0900FF589B0C7336"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+			]
+			title: "Ore Doubling"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["721DC17A48DC03DC"]
+			id: "D45468E279E6896A"
+			tasks: [
+				{
+					id: "CAF7942922FB858C"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+			]
+			title: "Ore Tripling"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77C2121F660AC3FA"]
+			description: ["Hydrogen and oxygen from water. You'll lean on this chemistry all the way to the stars."]
+			id: "9E966A62980CD0DE"
+			tasks: [
+				{
+					id: "915541A632D51926"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+					type: "item"
+				}
+			]
+			title: "Splitting Water"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["9E966A62980CD0DE"]
+			id: "9890BC28AF75C500"
+			tasks: [
+				{
+					count: 16L
+					id: "6C3DE5C69C38740C"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+			]
+			title: "HDPE"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["9890BC28AF75C500"]
+			description: ["A full hazmat suit seals out the toxic surface air. Wear all four pieces and you can work under the open sky.", "&7(The Unbound spacesuit doesn't count here, because it isn't worn in armor slots.)"]
+			id: "875959550CC60559"
+			rewards: [
+				{
+					id: "497C7121720A48E8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7115158EA325A823"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "7C7BD81066F06807"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_gown"
+					}
+					type: "item"
+				}
+				{
+					id: "FAC0C314FBF742AD"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "2D50C53B63F0F984"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Suit Up"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["721DC17A48DC03DC"]
+			id: "DA4151373720EE10"
+			tasks: [
+				{
+					id: "9C192D8948988E8F"
+					title: "Obtain: Uranium Ingot"
+					type: "checkmark"
+				}
+			]
+			title: "Yellowcake"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["DA4151373720EE10"]
+			id: "7991A49C79F0FF67"
+			tasks: [
+				{
+					id: "20CDD77B2FBDE75E"
+					title: "Obtain: Manufactory"
+					type: "checkmark"
+				}
+			]
+			title: "NuclearCraft Machines"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7991A49C79F0FF67"]
+			description: ["Build a NuclearCraft fission reactor. Watch your heat. One meltdown already happened to this planet."]
+			id: "5B23AB086FD86D0D"
+			rewards: [
+				{
+					id: "966E19C0F13D1C86"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "ADC59B3B7C726A3D"
+					title: "Obtain: Fission Reactor Controller"
+					type: "checkmark"
+				}
+			]
+			title: "First Fission"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B23AB086FD86D0D"]
+			id: "A96A2CA6396E111C"
+			tasks: [
+				{
+					id: "2812F84FE35A71D6"
+					title: "Obtain: Radiation Scrubber"
+					type: "checkmark"
+				}
+			]
+			title: "Clean Up Your Mess"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["637F6E74377E9FCD"]
+			id: "3589AF54CB4C1683"
+			tasks: [
+				{
+					count: 8L
+					id: "6D448AA295209972"
+					item: {
+						count: 1
+						id: "mekanism:advanced_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			title: "Advanced Circuits"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5B23AB086FD86D0D", "3589AF54CB4C1683"]
+			description: ["Keep 10,000 FE/t running reliably. That's enough to run a space program."]
+			id: "C4A696F0F3868C53"
+			rewards: [
+				{
+					id: "A4228A494E4DC72C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "22A91DC0328CB4ED"
+					type: "checkmark"
+				}
+			]
+			title: "10k FE/t"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["The atom broke this world. Now it will power the way out."]
+	title: "2 · Atomic Rebuild"
+}

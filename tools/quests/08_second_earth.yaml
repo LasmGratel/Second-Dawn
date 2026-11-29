@@ -1,0 +1,92 @@
+key: second_earth
+title: "8 · Second Earth ★"
+subtitle: "Main planet: Thalassia, where everything still grows."
+icon: minecraft:oak_sapling
+group: main
+quests:
+  - key: throat
+    title: "The Throat"
+    deps: [giants_and_ice/deep_space]
+    desc:
+      - "Somewhere among Jupiter's trojans is a passage to another world. Your Star Journal knows more."
+
+  - key: arrive
+    title: "Thalassia"
+    shape: hexagon
+    deps: [throat]
+    tasks:
+      - dimension: "{dim_thalassia}"
+        label: "Thalassia"
+    rewards:
+      - xp: 1000
+
+  - key: breathe
+    title: "Take Off Your Helmet"
+    deps: [arrive]
+    desc:
+      - "The air is breathable. Water, grass and animals: this is what Earth used to be like."
+
+  - key: materials
+    title: "Thalassian Life"
+    deps: [arrive]
+    tasks:
+      - item: "{thalassia_material}"
+        label: "Thalassian material"
+        count: 64
+
+  - key: biosample
+    title: "Thalassian Biosamples"
+    deps: [materials]
+    tasks:
+      - item: seconddawn:thalassian_biosample
+        count: 8
+
+  - key: seeder
+    title: "Bio-Seeder"
+    deps: [biosample, giants_and_ice/nitrogen]
+    tasks:
+      - item: seconddawn:bio_seeder
+
+  - key: stage3
+    title: "Restoration III: Biosphere Seeding"
+    shape: gear
+    size: 2.0
+    deps: [seeder, giants_and_ice/stage2]
+    desc:
+      - "Microbes, moss and seeds rain down on Earth. Animals can find their way back now."
+      - ""
+      - "&aReward: Earth reaches Restoration Stage 3.&r"
+    tasks:
+      - item: seconddawn:bio_seeder
+        consume: true
+    rewards:
+      - command: "/restoration reach 3"
+      - xp: 2000
+
+  - key: stage4
+    title: "Restoration IV: Biome Reclamation"
+    shape: gear
+    size: 2.0
+    deps: [stage3]
+    desc:
+      - "Send home a large shipment of living samples. Earth is ready to grow again, one Gaia Seed at a time."
+      - ""
+      - "&aReward: Earth reaches Restoration Stage 4. Gaia Seeds can now be planted.&r"
+    tasks:
+      - item: seconddawn:thalassian_biosample
+        count: 16
+        consume: true
+    rewards:
+      - command: "/restoration reach 4"
+      - item: seconddawn:gaia_seed
+        count: 2
+      - xp: 2000
+
+  - key: plant
+    title: "Plant a Gaia Seed"
+    deps: [stage4]
+    desc:
+      - "Place a Gaia Seed on Earth and watch the wasteland turn green, chunk by chunk."
+      - "Side ventures can increase each seed's reach."
+    tasks:
+      - stage: sd_restore_4

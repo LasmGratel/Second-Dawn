@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fallout"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "minecraft:dead_bush"
+	}
+	id: "228B785890CAA8B7"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["You wake in a cracked bunker under a grey sky. Earth is a wasteland, and the surface air is toxic.", "", "&cWhile the sky is above you, the air poisons you.&r It won't kill you on its own, but hunger and monsters will.", "Stay under a roof, dig in, and plan your way off this rock."]
+			id: "C8436159AAF8445F"
+			rewards: [
+				{
+					count: 8
+					id: "B44F75836583781F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "9BA5E3B63CC2E4B4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "ADC2759DEBAE369A"
+					type: "checkmark"
+				}
+			]
+			title: "Wake Up in the Ash"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C8436159AAF8445F"]
+			description: ["Any solid block over your head keeps the toxic air off you. A hole in a hillside is a good first home."]
+			id: "996107DC2044305B"
+			tasks: [
+				{
+					id: "50845E7B5DEE41BB"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			title: "Get Under Cover"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["996107DC2044305B"]
+			id: "810A49A716E1EC92"
+			tasks: [
+				{
+					id: "7BEBE7F20BA54DBB"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			title: "Stone and Grit"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["996107DC2044305B"]
+			description: ["Thirst is real here (Tough As Nails), and every drop of wasteland water is dirty. Boil it or purify it."]
+			id: "8296024BA767DEDD"
+			tasks: [
+				{
+					id: "ECD2DC3506A45603"
+					title: "Obtain: Purified Water"
+					type: "checkmark"
+				}
+			]
+			title: "Clean Water"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["810A49A716E1EC92"]
+			id: "4EF2D52652B56690"
+			tasks: [
+				{
+					id: "1B478937F1AA620C"
+					item: {
+						count: 1
+						id: "minecraft:furnace"
+					}
+					type: "item"
+				}
+			]
+			title: "Fire in the Dark"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EF2D52652B56690"]
+			description: ["Ruins and deep caves still hold iron. You'll need lots of it."]
+			id: "95BA19C2FFA99B5F"
+			rewards: [
+				{
+					id: "13C43D353AEB9177"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "730828AE883C7BAA"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "Scrap Metal"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["95BA19C2FFA99B5F"]
+			description: ["Radiation is everywhere: in the soil, in the water, in the rocks you mine. A Geiger counter tells you how bad it is."]
+			id: "E2B3EAA5FA04F013"
+			tasks: [
+				{
+					id: "81E5D427C643F05C"
+					title: "Obtain: Geiger Counter"
+					type: "checkmark"
+				}
+			]
+			title: "Count the Clicks"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["E2B3EAA5FA04F013"]
+			description: ["Rad-X protects you before you're exposed. RadAway flushes radiation afterwards. Keep both on you."]
+			id: "7BCC39650F92C498"
+			tasks: [
+				{
+					id: "E342EDBDD6CD791E"
+					title: "Obtain: Rad-X"
+					type: "checkmark"
+				}
+				{
+					id: "1F3D1ED23688C155"
+					title: "Obtain: RadAway"
+					type: "checkmark"
+				}
+			]
+			title: "Rad-X and RadAway"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["996107DC2044305B"]
+			description: ["Build a proper sealed base with a bed, storage, and light. This is where Earth's recovery will start."]
+			id: "ED9D06BF1D828213"
+			rewards: [
+				{
+					id: "8FDD4C9B1944891D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "195A8BB8607BAC3A"
+					type: "checkmark"
+				}
+			]
+			title: "Bunker Down"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["95BA19C2FFA99B5F", "ED9D06BF1D828213"]
+			description: ["To leave Earth you'll need steel, power, and much more. Immersive Engineering is your first step."]
+			id: "3F9564D730EC4874"
+			rewards: [
+				{
+					id: "04D79600ED6A1CD1"
+					item: {
+						count: 1
+						id: "immersiveengineering:manual"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "91E6CD68F8BE1041"
+					type: "checkmark"
+				}
+			]
+			title: "Rebuild Industry"
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+	subtitle: ["The sky is poison. The ground is ash. You are still alive."]
+	title: "0 · Fallout"
+}

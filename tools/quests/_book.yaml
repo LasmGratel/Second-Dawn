@@ -1,0 +1,7 @@
+title: "Second Dawn"
+icon: minecraft:oak_sapling
+groups:
+  - key: main
+    title: "The Long Way Home"
+  - key: side
+    title: "Side Ventures"

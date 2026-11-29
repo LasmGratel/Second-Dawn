@@ -1,0 +1,142 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mars"
+	group: "8ECD2549D19E1370"
+	icon: {
+		count: 1
+		id: "minecraft:red_sand"
+	}
+	id: "E20A1892E2D793D2"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["26F53A4E73A8F14D"]
+			id: "B506EC75C643F6D7"
+			rewards: [
+				{
+					id: "54E18F00F56FBC78"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "F67F4DED85BB200C"
+					title: "Visit: Mars"
+					type: "checkmark"
+				}
+			]
+			title: "Red Dust"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B506EC75C643F6D7"]
+			description: ["Mine Mars's resources. JEI shows everything tagged &e#seconddawn:materials/mars&r."]
+			id: "AAAC3DDA588088E3"
+			tasks: [
+				{
+					id: "EF0319405970E489"
+					title: "Obtain: Martian material"
+					type: "checkmark"
+				}
+			]
+			title: "Martian Materials"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["AAAC3DDA588088E3"]
+			id: "C87F33881CE41351"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2C8F0D608CE31B20"
+					item: {
+						count: 1
+						id: "seconddawn:martian_oxidizer_core"
+					}
+					type: "item"
+				}
+			]
+			title: "Martian Oxidizer Core"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["B506EC75C643F6D7"]
+			id: "DC4CEDC927444E20"
+			tasks: [
+				{
+					count: 4L
+					id: "029EFB5F16DD75C2"
+					item: {
+						count: 1
+						id: "mekanism:elite_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			title: "Elite Circuits"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["C87F33881CE41351", "DC4CEDC927444E20", "FCE1CD5B6B1278A6"]
+			id: "28CE8D6719ADBEE3"
+			tasks: [
+				{
+					id: "CA72EC8F53CAF7E0"
+					item: {
+						count: 1
+						id: "seconddawn:atmospheric_processor_array"
+					}
+					type: "item"
+				}
+			]
+			title: "Atmospheric Processor Array"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28CE8D6719ADBEE3"]
+			description: ["Install the Array on Earth. When it comes online, the surface air stops being toxic.", "", "&aReward: Earth reaches Restoration Stage 1.&r"]
+			id: "E3DD8731F39C511C"
+			rewards: [
+				{
+					command: "/restoration reach 1"
+					elevate_perms: true
+					id: "59E86B809609F035"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "63418C011E31AE19"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					id: "2C4A4B88F8CA3A4C"
+					item: {
+						count: 1
+						id: "seconddawn:atmospheric_processor_array"
+					}
+					type: "item"
+				}
+			]
+			title: "Restoration I: Breathable Air"
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+	subtitle: ["Main planet: Mars, and the first breath for Earth."]
+	title: "5 · Red Harvest ★"
+}

@@ -1,0 +1,461 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "side_ventures"
+	group: "D97E4B50A02162BB"
+	icon: {
+		count: 1
+		id: "minecraft:compass"
+	}
+	id: "31C83268FEDF080F"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["26F53A4E73A8F14D"]
+			description: ["Closest to the sun and scorching hot. Bring cooling."]
+			id: "45E727E599D6C2BA"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant mercury"
+					elevate_perms: true
+					id: "16C9511C1DC207E3"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "AA49BF0C56FA87DF"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "2192020AC50FDC6C"
+					title: "Visit: Mercury"
+					type: "checkmark"
+				}
+			]
+			title: "Mercury"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26F53A4E73A8F14D"]
+			id: "F93880EE948F184A"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant ceres"
+					elevate_perms: true
+					id: "A4FFA80A5BECDDDB"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "804C91A63AFBE7D0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "723774683A7FFA16"
+					title: "Visit: Ceres"
+					type: "checkmark"
+				}
+			]
+			title: "Ceres"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4747006BE5A4AD86"]
+			id: "7A1844A1513D544C"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant io"
+					elevate_perms: true
+					id: "18C265DEBE0D547F"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "28446C411CC27503"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "662AE72DD31F4AA9"
+					title: "Visit: Io"
+					type: "checkmark"
+				}
+			]
+			title: "Io"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["158EC61A2BD5902A"]
+			id: "84FE31F7206C9677"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant enceladus"
+					elevate_perms: true
+					id: "C71DA220654F77F5"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "C24E3F1BF1C12B51"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "126A4B6140EDBDC6"
+					title: "Visit: Enceladus"
+					type: "checkmark"
+				}
+			]
+			title: "Enceladus"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DE52C95C94047B8"]
+			id: "48146F1E2353D174"
+			optional: true
+			rewards: [
+				{
+					id: "7072723951241068"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "A90ED89E8B7F3A75"
+					title: "Visit: Uranus"
+					type: "checkmark"
+				}
+			]
+			title: "Uranus"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48146F1E2353D174"]
+			id: "94DC44494870C04D"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant miranda"
+					elevate_perms: true
+					id: "A4F5CD52ECF86D2D"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "C3CB36779D1FBB11"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "8AFB6F0CDC9833A0"
+					title: "Visit: Miranda"
+					type: "checkmark"
+				}
+			]
+			title: "Miranda"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5DE52C95C94047B8"]
+			id: "76FE8073248AAC77"
+			optional: true
+			rewards: [
+				{
+					id: "0C5F3DF5DE5D1F82"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "4EAD334F8372FAB4"
+					title: "Visit: Neptune"
+					type: "checkmark"
+				}
+			]
+			title: "Neptune"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76FE8073248AAC77"]
+			id: "325E676A8A7DAEC5"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant triton"
+					elevate_perms: true
+					id: "0B458917722265A4"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "1C8FED2C78921261"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "2EB92527DC9D3718"
+					title: "Visit: Triton"
+					type: "checkmark"
+				}
+			]
+			title: "Triton"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15D5EDA7033E034D"]
+			id: "6CB12298EBA72DF3"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant pluto"
+					elevate_perms: true
+					id: "415F5F2EBE520755"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "1627C5D671A378BC"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "6FEC670F693D7755"
+					title: "Visit: Pluto"
+					type: "checkmark"
+				}
+			]
+			title: "Pluto"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6CB12298EBA72DF3"]
+			id: "A8D91A2C7E7A40CF"
+			optional: true
+			rewards: [
+				{
+					id: "F1013AE35780BF3D"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "343EF6B14627CC10"
+					title: "Visit: Charon"
+					type: "checkmark"
+				}
+			]
+			title: "Charon"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["15D5EDA7033E034D"]
+			description: ["A rogue world drifting through the cold. What is it doing here?"]
+			id: "5F237AA16062DF98"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant wanderer"
+					elevate_perms: true
+					id: "BAFF5662754A92DA"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "700C7629CC333907"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "C8B2F8A65D4B5B32"
+					title: "Visit: The Wanderer"
+					type: "checkmark"
+				}
+			]
+			title: "The Wanderer"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["C4A696F0F3868C53"]
+			id: "412572C6D0EB27F9"
+			optional: true
+			rewards: [
+				{
+					id: "71F5FECA3EFA80F8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "FC1B7299AC7EB3DD"
+					type: "dimension"
+				}
+			]
+			title: "Into the Fire"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["412572C6D0EB27F9"]
+			description: ["Listen for vents beneath the Nether and open them with well-timed strikes."]
+			id: "08A718D6AA48E613"
+			optional: true
+			tasks: [
+				{
+					id: "4ADF186ED3DE2226"
+					title: "Obtain: Magmascope"
+					type: "checkmark"
+				}
+			]
+			title: "Magmascope"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["08A718D6AA48E613"]
+			id: "A5BA1E8A1E741910"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant forge"
+					elevate_perms: true
+					id: "E9B617EE02DF6A8D"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "D3E14D48C0304BAA"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "0BD6221A0E69454C"
+					title: "Visit: The Forge"
+					type: "checkmark"
+				}
+			]
+			title: "The Forge"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3765E0710431E3F6"]
+			id: "860FA91806B43770"
+			optional: true
+			rewards: [
+				{
+					id: "3F9CC298E4D02B7B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "7ADD3A790088CAE7"
+					type: "dimension"
+				}
+			]
+			title: "The End"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["860FA91806B43770"]
+			description: ["Look for rifts in the End's sky and tear them open."]
+			id: "AEC1ED0BB6360C84"
+			optional: true
+			tasks: [
+				{
+					id: "E56C29D801053C01"
+					title: "Obtain: Riftscope"
+					type: "checkmark"
+				}
+			]
+			title: "Riftscope"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["AEC1ED0BB6360C84"]
+			id: "120522554F2F16E6"
+			optional: true
+			rewards: [
+				{
+					command: "/restoration bonus grant facet"
+					elevate_perms: true
+					id: "C8E5728A1F05C03E"
+					player_command: false
+					silent: true
+					type: "command"
+				}
+				{
+					id: "3EB5503C18360283"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "46C7CF40AC3244AF"
+					title: "Visit: The Facet"
+					type: "checkmark"
+				}
+			]
+			title: "The Facet"
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+	subtitle: ["Optional worlds. None of them are required, but all of them help."]
+	title: "Side Ventures"
+}

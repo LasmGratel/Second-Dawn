@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# packwiz exports and installer state
+*.zip
+*.mrpack
+pack/packwiz.json
+packwiz-installer*.jar
+
+# Local test instances / launcher output
+run/
+instances/
+logs/
+crash-reports/
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

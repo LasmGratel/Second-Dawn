@@ -1,0 +1,259 @@
+{
+	"chapter.228B785890CAA8B7.chapter_subtitle": ["The sky is poison. The ground is ash. You are still alive."]
+	"chapter.228B785890CAA8B7.title": "0 · Fallout"
+	"chapter.31C83268FEDF080F.chapter_subtitle": ["Optional worlds. None of them are required, but all of them help."]
+	"chapter.31C83268FEDF080F.title": "Side Ventures"
+	"chapter.49E8E0FAC0E0F4E7.chapter_subtitle": ["The atom broke this world. Now it will power the way out."]
+	"chapter.49E8E0FAC0E0F4E7.title": "2 · Atomic Rebuild"
+	"chapter.637527417672EEAD.chapter_subtitle": ["Main planet: Thalassia, where everything still grows."]
+	"chapter.637527417672EEAD.title": "8 · Second Earth ★"
+	"chapter.74211D61A45F7893.chapter_subtitle": ["Earth can't be saved from Earth."]
+	"chapter.74211D61A45F7893.title": "3 · Eyes on the Sky"
+	"chapter.9D905E020BED8BE8.chapter_subtitle": ["Main planets: Europa and Titan, the water and the nitrogen."]
+	"chapter.9D905E020BED8BE8.title": "7 · Giants & Ice ★"
+	"chapter.9DDEAD2F17CB2315.chapter_subtitle": ["Matter, antimatter, and the last piece of the puzzle."]
+	"chapter.9DDEAD2F17CB2315.title": "9 · Gaia Protocol"
+	"chapter.AE2CC158616D2FCF.chapter_subtitle": ["Main planet: the first foothold off-world."]
+	"chapter.AE2CC158616D2FCF.title": "4 · Moon ★"
+	"chapter.D1C68E40423C6F78.chapter_subtitle": ["Main planet: Venus, a lesson in atmospheres gone wrong."]
+	"chapter.D1C68E40423C6F78.title": "6 · Acid Skies ★"
+	"chapter.E20A1892E2D793D2.chapter_subtitle": ["Main planet: Mars, and the first breath for Earth."]
+	"chapter.E20A1892E2D793D2.title": "5 · Red Harvest ★"
+	"chapter.E2A2A07562C7E71D.chapter_subtitle": ["Coke, steel and wire: the bones of a new civilisation."]
+	"chapter.E2A2A07562C7E71D.title": "1 · Scrap Age"
+	"chapter_group.8ECD2549D19E1370.title": "The Long Way Home"
+	"chapter_group.D97E4B50A02162BB.title": "Side Ventures"
+	"file.0000000000000001.title": "Second Dawn"
+	"quest.018C5729C9A7F824.quest_desc": ["Lunar days burn and lunar nights freeze. Fit a Cooling Unit and a Heating Unit."]
+	"quest.018C5729C9A7F824.title": "Hot Days, Cold Nights"
+	"quest.0247AA34C320E636.title": "Lunar Rocket"
+	"quest.02E0BD9A62FA569C.quest_desc": ["Gravity is 0.17 g. Watch your jumps. Find a safe landing site for an outpost."]
+	"quest.02E0BD9A62FA569C.title": "Lunar Survey"
+	"quest.056A8032D7C78A7C.quest_desc": ["JEI shows everything tagged &e#seconddawn:materials/exotic&r."]
+	"quest.056A8032D7C78A7C.title": "Exotic Matter"
+	"quest.08A718D6AA48E613.quest_desc": ["Listen for vents beneath the Nether and open them with well-timed strikes."]
+	"quest.08A718D6AA48E613.title": "Magmascope"
+	"quest.0BB89CC8F5AD3C2B.quest_desc": ["Microbes, moss and seeds rain down on Earth. Animals can find their way back now.", "", "&aReward: Earth reaches Restoration Stage 3.&r"]
+	"quest.0BB89CC8F5AD3C2B.title": "Restoration III: Biosphere Seeding"
+	"quest.11DCB1A1304E74D2.quest_desc": ["Send home a large shipment of living samples. Earth is ready to grow again, one Gaia Seed at a time.", "", "&aReward: Earth reaches Restoration Stage 4. Gaia Seeds can now be planted.&r"]
+	"quest.11DCB1A1304E74D2.title": "Restoration IV: Biome Reclamation"
+	"quest.120522554F2F16E6.title": "The Facet"
+	"quest.158EC61A2BD5902A.title": "The Ringed World"
+	"quest.15D5EDA7033E034D.title": "Deep-Space Rocket"
+	"quest.16EF5D65DE5BF0E4.quest_desc": ["Place a Gaia Seed on Earth and watch the wasteland turn green, chunk by chunk.", "Side ventures can increase each seed's reach."]
+	"quest.16EF5D65DE5BF0E4.title": "Plant a Gaia Seed"
+	"quest.1861D48865684DAF.title": "Blast Furnace"
+	"quest.186F475F4E6B696F.title": "Decay Chamber"
+	"quest.1AF37379524520CA.quest_desc": ["The soil outside is dead, and you can't even till it. Until Earth reaches &aRestoration Stage 2&r, food only grows inside a sealed Garden Cloche."]
+	"quest.1AF37379524520CA.title": "Garden Cloche"
+	"quest.224AEEAB32CBB2C1.quest_desc": ["Earth's poisoned rain is an acid problem. Venus has spent eons dealing with the same chemistry."]
+	"quest.224AEEAB32CBB2C1.title": "Venusian Acid Neutralizer"
+	"quest.253FA1AE180BC0D6.title": "Coal Coke"
+	"quest.25D8BD24554E1F76.quest_desc": ["The Condenser seeds the clouds, neutralizes the acid, and rain falls on Earth again. You can till the soil now.", "", "&aReward: Earth reaches Restoration Stage 2.&r"]
+	"quest.25D8BD24554E1F76.title": "Restoration II: Hydrosphere"
+	"quest.26F53A4E73A8F14D.title": "Interplanetary Rocket"
+	"quest.28CE8D6719ADBEE3.title": "Atmospheric Processor Array"
+	"quest.2E6C98D5703F308C.title": "Metallurgic Infuser"
+	"quest.2FFFE9A5F1E955EE.quest_desc": ["Every world has a master guarding its gate. Defeating this one is optional, but well rewarded."]
+	"quest.2FFFE9A5F1E955EE.title": "Master of the Moon"
+	"quest.325E676A8A7DAEC5.title": "Triton"
+	"quest.33BABA095474E31A.quest_desc": ["Thick orange haze and lakes of methane, rich in nitrogen. Earth's biosphere will need it."]
+	"quest.33BABA095474E31A.title": "Titan"
+	"quest.3589AF54CB4C1683.title": "Advanced Circuits"
+	"quest.3765E0710431E3F6.quest_desc": ["Leave the dead Earth behind for now. You'll come back with what it needs."]
+	"quest.3765E0710431E3F6.title": "Liftoff"
+	"quest.3F9564D730EC4874.quest_desc": ["To leave Earth you'll need steel, power, and much more. Immersive Engineering is your first step."]
+	"quest.3F9564D730EC4874.title": "Rebuild Industry"
+	"quest.40E0ED4E215D295F.quest_desc": ["JEI shows everything tagged &e#seconddawn:materials/venus&r."]
+	"quest.40E0ED4E215D295F.title": "Venusian Materials"
+	"quest.412572C6D0EB27F9.title": "Into the Fire"
+	"quest.421C4F27B409038A.title": "Terraforming Core"
+	"quest.456C043CC77D95B8.quest_desc": ["Somewhere among Jupiter's trojans is a passage to another world. Your Star Journal knows more."]
+	"quest.456C043CC77D95B8.title": "The Throat"
+	"quest.45E727E599D6C2BA.quest_desc": ["Closest to the sun and scorching hot. Bring cooling."]
+	"quest.45E727E599D6C2BA.title": "Mercury"
+	"quest.4747006BE5A4AD86.title": "The King of Planets"
+	"quest.48146F1E2353D174.title": "Uranus"
+	"quest.4A9457A8869CE6EA.title": "Ultimate Circuits"
+	"quest.4EF2D52652B56690.title": "Fire in the Dark"
+	"quest.4F330E820DD294EE.title": "Synchrotron"
+	"quest.4FF72E708072B331.quest_desc": ["Unbound's Star Journal guides each step of the space program. These quests track the big milestones, and the Journal fills in the details."]
+	"quest.4FF72E708072B331.title": "The Star Journal"
+	"quest.5185E025E2145299.quest_desc": ["The air is breathable. Water, grass and animals: this is what Earth used to be like."]
+	"quest.5185E025E2145299.title": "Take Off Your Helmet"
+	"quest.531E1C7A3CA25FB1.title": "Hydro-Condenser"
+	"quest.540ABE980D9D895B.title": "Osmium"
+	"quest.54B146B23DA1A93B.quest_desc": ["Jupiter pulls at 2.5 g. You can't walk there without an antigravity unit."]
+	"quest.54B146B23DA1A93B.title": "Antigravity Unit"
+	"quest.59E3901B53219084.quest_desc": ["Build the 3x3x3 Coke Oven and hit it with your hammer. Coal becomes coal coke, and you also get creosote."]
+	"quest.59E3901B53219084.title": "Coke Oven"
+	"quest.5B23AB086FD86D0D.quest_desc": ["Build a NuclearCraft fission reactor. Watch your heat. One meltdown already happened to this planet."]
+	"quest.5B23AB086FD86D0D.title": "First Fission"
+	"quest.5DE52C95C94047B8.quest_desc": ["The giants are far away and their gravity is brutal. The heavy rocket burns helium."]
+	"quest.5DE52C95C94047B8.title": "Heavy Rocket"
+	"quest.5F237AA16062DF98.quest_desc": ["A rogue world drifting through the cold. What is it doing here?"]
+	"quest.5F237AA16062DF98.title": "The Wanderer"
+	"quest.6004F297CD0E7233.title": "Europan Ice"
+	"quest.637F6E74377E9FCD.title": "Control Circuits"
+	"quest.64A61D006D05D5DF.title": "Thalassian Biosamples"
+	"quest.68A21A567D17C38D.quest_desc": ["The Fuel Plant fills empty canisters with coal. Two coal per canister."]
+	"quest.68A21A567D17C38D.title": "Fuel Plant"
+	"quest.69603BD38634A430.title": "Thalassia"
+	"quest.6B689F139A32FEF4.title": "Launch Pad"
+	"quest.6BF539B547798253.quest_desc": ["Creosote preserves wood. Treated wood holds up in the wasteland weather."]
+	"quest.6BF539B547798253.title": "Treated Wood"
+	"quest.6CB12298EBA72DF3.title": "Pluto"
+	"quest.721DC17A48DC03DC.title": "Ore Doubling"
+	"quest.76FE8073248AAC77.title": "Neptune"
+	"quest.77C2121F660AC3FA.title": "Steel Casing"
+	"quest.7991A49C79F0FF67.title": "NuclearCraft Machines"
+	"quest.7A1844A1513D544C.title": "Io"
+	"quest.7BCC39650F92C498.quest_desc": ["Rad-X protects you before you're exposed. RadAway flushes radiation afterwards. Keep both on you."]
+	"quest.7BCC39650F92C498.title": "Rad-X and RadAway"
+	"quest.80EADF855F1EE7A8.title": "Refractor Telescope"
+	"quest.810A49A716E1EC92.title": "Stone and Grit"
+	"quest.82275E29F6D3CFB0.quest_desc": ["Put down a launch pad and a charging station so future flights home are easy."]
+	"quest.82275E29F6D3CFB0.title": "Lunar Outpost"
+	"quest.827721529D0F050A.title": "Components"
+	"quest.8296024BA767DEDD.quest_desc": ["Thirst is real here (Tough As Nails), and every drop of wasteland water is dirty. Boil it or purify it."]
+	"quest.8296024BA767DEDD.title": "Clean Water"
+	"quest.84FE31F7206C9677.title": "Enceladus"
+	"quest.860FA91806B43770.title": "The End"
+	"quest.875959550CC60559.quest_desc": ["A full hazmat suit seals out the toxic surface air. Wear all four pieces and you can work under the open sky.", "&7(The Unbound spacesuit doesn't count here, because it isn't worn in armor slots.)"]
+	"quest.875959550CC60559.title": "Suit Up"
+	"quest.893FBA3051ECFC16.title": "Thalassian Life"
+	"quest.94DC44494870C04D.title": "Miranda"
+	"quest.95BA19C2FFA99B5F.quest_desc": ["Ruins and deep caves still hold iron. You'll need lots of it."]
+	"quest.95BA19C2FFA99B5F.title": "Scrap Metal"
+	"quest.9890BC28AF75C500.title": "HDPE"
+	"quest.996107DC2044305B.quest_desc": ["Any solid block over your head keeps the toxic air off you. A hole in a hillside is a good first home."]
+	"quest.996107DC2044305B.title": "Get Under Cover"
+	"quest.9E7C1B9C3FF79BD1.title": "Steel Again"
+	"quest.9E966A62980CD0DE.quest_desc": ["Hydrogen and oxygen from water. You'll lean on this chemistry all the way to the stars."]
+	"quest.9E966A62980CD0DE.title": "Splitting Water"
+	"quest.A050E4FA6C48695D.quest_desc": ["The sun rises over green hills that were ash when you woke up.", "Earth is alive again. Thank you for playing &aSecond Dawn&r."]
+	"quest.A050E4FA6C48695D.title": "Second Dawn"
+	"quest.A48BEB82E874570E.quest_desc": ["Wind won't launch a rocket. You need real power: Mekanism machinery and the atom."]
+	"quest.A48BEB82E874570E.title": "The Atomic Question"
+	"quest.A4AD509436454E45.title": "Reflector Telescope"
+	"quest.A5BA1E8A1E741910.title": "The Forge"
+	"quest.A65E8A1102733193.title": "Supercritical Phase Shifter"
+	"quest.A8D91A2C7E7A40CF.title": "Charon"
+	"quest.A96A2CA6396E111C.title": "Clean Up Your Mess"
+	"quest.AAAC3DDA588088E3.quest_desc": ["Mine Mars's resources. JEI shows everything tagged &e#seconddawn:materials/mars&r."]
+	"quest.AAAC3DDA588088E3.title": "Martian Materials"
+	"quest.AEC1ED0BB6360C84.quest_desc": ["Look for rifts in the End's sky and tear them open."]
+	"quest.AEC1ED0BB6360C84.title": "Riftscope"
+	"quest.B23A3568B70688F5.quest_desc": ["Wait for a clear night (here they all are) and find the Moon through your telescope."]
+	"quest.B23A3568B70688F5.title": "Find the Moon"
+	"quest.B464E7183AA17290.title": "Titan Nitrogen Cell"
+	"quest.B506EC75C643F6D7.title": "Red Dust"
+	"quest.B8559222CF9F8A0E.quest_desc": ["QMD: Decay brings particle physics to NuclearCraft. Start with a linear accelerator."]
+	"quest.B8559222CF9F8A0E.title": "Linear Accelerator"
+	"quest.BEA11A9B83377056.quest_desc": ["Venus's clouds eat through spacesuits. Coat yours first."]
+	"quest.BEA11A9B83377056.title": "Acid-Proof Coating"
+	"quest.C4A696F0F3868C53.quest_desc": ["Keep 10,000 FE/t running reliably. That's enough to run a space program."]
+	"quest.C4A696F0F3868C53.title": "10k FE/t"
+	"quest.C8436159AAF8445F.quest_desc": ["You wake in a cracked bunker under a grey sky. Earth is a wasteland, and the surface air is toxic.", "", "&cWhile the sky is above you, the air poisons you.&r It won't kill you on its own, but hunger and monsters will.", "Stay under a roof, dig in, and plan your way off this rock."]
+	"quest.C8436159AAF8445F.title": "Wake Up in the Ash"
+	"quest.C87F33881CE41351.title": "Martian Oxidizer Core"
+	"quest.CAD835CE7C71FBB4.quest_desc": ["Put the suit on at a Dressing Table, then fill the torso with oxygen."]
+	"quest.CAD835CE7C71FBB4.title": "Spacesuit"
+	"quest.D1975221F84049A3.quest_desc": ["An ocean under the ice, and the water Earth needs. Bring a Heating Unit."]
+	"quest.D1975221F84049A3.title": "Europa"
+	"quest.D2C8133A28E555D1.title": "Europan Ice Core"
+	"quest.D45468E279E6896A.title": "Ore Tripling"
+	"quest.D69D502A3DEDFAB7.title": "Fusion"
+	"quest.DA4151373720EE10.title": "Yellowcake"
+	"quest.DBFA9EE85106ACCB.title": "Wire It Up"
+	"quest.DC4CEDC927444E20.title": "Elite Circuits"
+	"quest.DECAACB32A522D2C.title": "Bio-Seeder"
+	"quest.E0FC4FDC14971C05.title": "Under the Clouds"
+	"quest.E221FD354C845D83.title": "Charging Station"
+	"quest.E2B3EAA5FA04F013.quest_desc": ["Radiation is everywhere: in the soil, in the water, in the rocks you mine. A Geiger counter tells you how bad it is."]
+	"quest.E2B3EAA5FA04F013.title": "Count the Clicks"
+	"quest.E3DD8731F39C511C.quest_desc": ["Install the Array on Earth. When it comes online, the surface air stops being toxic.", "", "&aReward: Earth reaches Restoration Stage 1.&r"]
+	"quest.E3DD8731F39C511C.title": "Restoration I: Breathable Air"
+	"quest.EB4B6F78C8FC3F01.quest_desc": ["A new world has no launch pad. Bring a &eReturn Stage&r, or you're staying there. &eLanding Legs&r keep your stages from burning up."]
+	"quest.EB4B6F78C8FC3F01.title": "Getting Home"
+	"quest.ED9D06BF1D828213.quest_desc": ["Build a proper sealed base with a bed, storage, and light. This is where Earth's recovery will start."]
+	"quest.ED9D06BF1D828213.title": "Bunker Down"
+	"quest.EDB923504D6C856D.title": "Engineering Blocks"
+	"quest.EE5BBE52E5F1A4C1.title": "Antimatter"
+	"quest.F188D3E9D860DF45.title": "Engineer's Hammer"
+	"quest.F298F1A6854F5B37.quest_desc": ["Light the Terraforming Core. The last poison burns out of the sky.", "", "&aReward: Earth reaches Restoration Stage 5.&r"]
+	"quest.F298F1A6854F5B37.title": "Restoration V: Earth Reborn"
+	"quest.F6989F759D396D11.quest_desc": ["Mine the Moon's resources. JEI shows everything tagged &e#seconddawn:materials/moon&r."]
+	"quest.F6989F759D396D11.title": "Lunar Materials"
+	"quest.F8123C1A64974CC0.quest_desc": ["Rivers have dried up, but the wasteland wind never stops. Put a windmill on a kinetic dynamo."]
+	"quest.F8123C1A64974CC0.title": "Harvest the Wind"
+	"quest.F93880EE948F184A.title": "Ceres"
+	"quest.FA2C2742D3C95174.title": "Titan Materials"
+	"quest.FC1C52AD56F45A6D.title": "Gaia Catalyst"
+	"quest.FCE1CD5B6B1278A6.quest_desc": ["Lunar regolith makes a superb filtration medium. This is the first half of Earth's Atmospheric Processor."]
+	"quest.FCE1CD5B6B1278A6.title": "Lunar Filter Matrix"
+	"task.07E5F543F1CB8290.title": "Obtain: Oxygen Tank"
+	"task.0BD6221A0E69454C.title": "Visit: The Forge"
+	"task.0CFE047282D46A26.title": "Obtain: Heating Unit"
+	"task.11C052094C42330C.title": "Obtain: Launch Pad Plate"
+	"task.126A4B6140EDBDC6.title": "Visit: Enceladus"
+	"task.1F3D1ED23688C155.title": "Obtain: RadAway"
+	"task.1FEF4E4796AC581E.title": "Obtain: Charging Station"
+	"task.20CDD77B2FBDE75E.title": "Obtain: Manufactory"
+	"task.2192020AC50FDC6C.title": "Visit: Mercury"
+	"task.26ACFCAD3CB195B8.title": "Obtain: Fuel Canister"
+	"task.272DB0409139994D.title": "Obtain: Refractor Telescope"
+	"task.2812F84FE35A71D6.title": "Obtain: Radiation Scrubber"
+	"task.2E0474660AB6B2BE.title": "Obtain: Interplanetary Rocket"
+	"task.2EAC52B4359F2512.title": "Obtain: Spacesuit Boots"
+	"task.2EB92527DC9D3718.title": "Visit: Triton"
+	"task.2F79CEF3488CF21D.title": "Obtain: Lunar material"
+	"task.303365176A676C92.title": "Obtain: Lunar Rocket"
+	"task.32CC53DE26CAD08C.title": "Obtain: Heavy Rocket"
+	"task.343EF6B14627CC10.title": "Visit: Charon"
+	"task.365B261936A49DC5.title": "Obtain: Linear Accelerator"
+	"task.41070272FC07E72A.title": "Obtain: Return Stage"
+	"task.417A89C4EE35A05D.title": "Obtain: Deep-Space Rocket"
+	"task.4330B35E4777FF4E.title": "Obtain: Venusian material"
+	"task.46C7CF40AC3244AF.title": "Visit: The Facet"
+	"task.4ADF186ED3DE2226.title": "Obtain: Magmascope"
+	"task.4EAD334F8372FAB4.title": "Visit: Neptune"
+	"task.558DAD31BAF83956.title": "Visit: Thalassia"
+	"task.5D644B92969DFC62.title": "Visit: Titan"
+	"task.5E092D412E256CC8.title": "Visit: Venus"
+	"task.64E7326D6BC1DC43.title": "Visit: Saturn"
+	"task.662AE72DD31F4AA9.title": "Visit: Io"
+	"task.6F8F76446DE75FD8.title": "Obtain: Spacesuit Helmet"
+	"task.6FEC670F693D7755.title": "Visit: Pluto"
+	"task.723774683A7FFA16.title": "Visit: Ceres"
+	"task.749C66623F28639D.title": "Obtain: Dressing Table"
+	"task.81E5D427C643F05C.title": "Obtain: Geiger Counter"
+	"task.86251C0B36C740AB.title": "Obtain: Star Journal"
+	"task.86DD5CB24BEA29AF.title": "Obtain: Landing Legs"
+	"task.8AFB6F0CDC9833A0.title": "Visit: Miranda"
+	"task.8DB7EFCB060B85B4.title": "Obtain: Synchrotron"
+	"task.9667B91423F694DA.title": "Obtain: Exotic matter"
+	"task.9C192D8948988E8F.title": "Obtain: Uranium Ingot"
+	"task.A196D1FA4FB1DAA6.title": "Obtain: Spacesuit Torso"
+	"task.A603CA4224CEF61F.title": "Obtain: Decay Chamber"
+	"task.A90ED89E8B7F3A75.title": "Visit: Uranus"
+	"task.ADC59B3B7C726A3D.title": "Obtain: Fission Reactor Controller"
+	"task.AE37D5E8A64326A8.title": "Obtain: Antigravity unit"
+	"task.BC49FB7C48B9550C.title": "Visit: Europa"
+	"task.C34A08B5C74FB57A.title": "Visit: Jupiter"
+	"task.C438FC7B74BB038A.title": "Obtain: Thalassian material"
+	"task.C8B2F8A65D4B5B32.title": "Visit: The Wanderer"
+	"task.CDBF05D92BAB12A8.title": "Obtain: Titan material"
+	"task.D6AA0FDCF2C41F9B.title": "Obtain: Spacesuit Trousers"
+	"task.DB2FD9CC1A350F16.title": "Obtain: Reflector Telescope"
+	"task.DDD570E5AC394848.title": "Obtain: Acid-proof coating"
+	"task.E10A048843DCC22C.title": "Obtain: Fuel Plant"
+	"task.E342EDBDD6CD791E.title": "Obtain: Rad-X"
+	"task.E56C29D801053C01.title": "Obtain: Riftscope"
+	"task.ECD2DC3506A45603.title": "Obtain: Purified Water"
+	"task.EEDFF6D988C752E6.title": "Obtain: Europan material"
+	"task.EF0319405970E489.title": "Obtain: Martian material"
+	"task.F5C0423590C61C60.title": "Visit: The Moon"
+	"task.F67F4DED85BB200C.title": "Visit: Mars"
+	"task.F94C7941358492E0.title": "Obtain: Cooling Unit"
+}
