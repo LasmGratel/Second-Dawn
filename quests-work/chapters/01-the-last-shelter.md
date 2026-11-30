@@ -2,7 +2,7 @@
 
 Act I: Escape the Wasteland & Settle the Sea of Tranquility · Act I · Chapter 1 (0-3 h): seal Outpost-07, restore power and scrub the air.
 
-Kind: progression. Generated from `json/01-the-last-shelter.json`; edit the JSON, not this file.
+Kind: progression. Entry: none (independent starts only; no automatic link from the previous chapter). Generated from `json/01-the-last-shelter.json`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

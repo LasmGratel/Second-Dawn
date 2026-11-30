@@ -1,0 +1,741 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2230" height="6559.333333333333" viewBox="0 0 2230 6559.333333333333" role="img" aria-label="Second Dawn">
+<title>Second Dawn</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f1f5f9"/>
+<g font-family="'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#0f172a">
+<text x="24" y="38" font-size="26" font-weight="700">Second Dawn</text>
+<text x="24" y="64" font-size="13" fill="#475569">Arrows show prerequisites · dashed nodes are optional · green nodes are independent starts · rounded links lead to another chapter</text>
+<text x="24" y="118" font-size="23" font-weight="700" fill="#334155">Act I: Escape the Wasteland &amp; Settle the Sea of Tranquility</text>
+<g transform="translate(20 136)">
+<rect width="990" height="310" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">The Last Shelter</text>
+<text x="966" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 230 147.27083333333334 C 255 147.27083333333334, 255 133.72916666666666, 280 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 230 198.72916666666666 C 255 198.72916666666666, 255 212.27083333333334, 280 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 108 C 495 108, 495 108, 520 108" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 434.0769230769231 140 C 495 140, 495 206, 555.9230769230769 206" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 133.72916666666666 C 735 133.72916666666666, 735 147.27083333333334, 760 147.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 212.27083333333334 C 735 212.27083333333334, 735 198.72916666666666, 760 198.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g><title>Awakening in the Ash</title>
+<rect x="40" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="135" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="135" dy="0">Awakening in the Ash</tspan></text>
+</g>
+<g><title>Scavenging the Old World</title>
+<rect x="280" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Scavenging the Old World</tspan></text>
+</g>
+<g><title>Engineer&apos;s Hammer (optional)</title>
+<rect x="280" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="375" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Engineer&apos;s Hammer</tspan></text>
+</g>
+<g><title>Sealing the Breach</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Sealing the Breach</tspan></text>
+</g>
+<g><title>First Spark of Power</title>
+<rect x="520" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">First Spark of Power</tspan></text>
+</g>
+<g><title>Breathable Air</title>
+<rect x="760" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Breathable Air</tspan></text>
+</g>
+</g>
+<g transform="translate(20 470)">
+<rect width="1470" height="700" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Self-Sustaining Lifeline</text>
+<text x="1446" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 470 588.7291666666666 C 495 588.7291666666666, 495 602.2708333333334, 520 602.2708333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 602.2708333333334 C 735 602.2708333333334, 735 588.7291666666666, 760 588.7291666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 414.38461538461536 205 C 495 205, 495 336, 575.6153846153846 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 147.27083333333334 C 495 147.27083333333334, 495 133.72916666666666, 520 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 303 C 615 303, 615 303, 760 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 342.2708333333333 C 735 342.2708333333333, 735 328.7291666666667, 760 328.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 277.2708333333333 C 975 277.2708333333333, 975 263.7291666666667, 1000 263.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 133.72916666666666 C 855 133.72916666666666, 855 212.27083333333334, 1000 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 433 C 615 433, 615 433, 760 433" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 638.6307692307693 140 C 735 140, 735 401, 831.3692307692307 401" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 393.7291666666667 C 735 393.7291666666667, 735 407.2708333333333, 760 407.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 407.2708333333333 C 975 407.2708333333333, 975 393.7291666666667, 1000 393.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 933.7692307692307 531 C 1095 531, 1095 400, 1256.2307692307693 400" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1154.076923076923 270 C 1215 270, 1215 336, 1275.923076923077 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 368 C 1215 368, 1215 368, 1240 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 173 C 250 173, 250 173, 280 173" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Darkness Over Earth</title>
+<rect x="280" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Darkness Over Earth</tspan></text>
+</g>
+<g><title>Ruined Waterworks (independent start)</title>
+<rect x="280" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Ruined Waterworks</tspan></text>
+</g>
+<g><title>Underground Greenhouse (independent start)</title>
+<rect x="280" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Underground Greenhouse</tspan></text>
+</g>
+<g><title>Harvesting the Poison (independent start)</title>
+<rect x="280" y="531" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="563" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Harvesting the Poison</tspan></text>
+</g>
+<g><title>Synthetic Polymers</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Synthetic Polymers</tspan></text>
+</g>
+<g><title>Every Drop</title>
+<rect x="520" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Every Drop</tspan></text>
+</g>
+<g><title>Isotope Separation</title>
+<rect x="520" y="596" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="628" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Isotope Separation</tspan></text>
+</g>
+<g><title>Reviving the Samples</title>
+<rect x="760" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Reviving the Samples</tspan></text>
+</g>
+<g><title>Hydroponics</title>
+<rect x="760" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Hydroponics</tspan></text>
+</g>
+<g><title>Eternal Decay Power</title>
+<rect x="760" y="531" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="563" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Eternal Decay Power</tspan></text>
+</g>
+<g><title>Chemical Iodine Extraction</title>
+<rect x="1000" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Chemical Iodine Extraction</tspan></text>
+</g>
+<g><title>Staple Rations &amp; Fermentation</title>
+<rect x="1000" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Staple Rations &amp; Fermentation</tspan></text>
+</g>
+<g><title>RadAway Mass Production</title>
+<rect x="1240" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">RadAway Mass Production</tspan></text>
+</g>
+<g><title>Previous chapter: Breathable Air</title>
+<rect x="50" y="141" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="173" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Breathable Air</tspan></text>
+</g>
+</g>
+<g transform="translate(20 1194)">
+<rect width="1950" height="960" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Heavy Industry &amp; Exodus</text>
+<text x="1926" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 398.63076923076926 401 C 495 401, 495 140, 591.3692307692307 140" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 414.38461538461536 401 C 495 401, 495 270, 575.6153846153846 270" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 238 C 735 238, 735 238, 760 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 398.63076923076926 595 C 495 595, 495 856, 591.3692307692307 856" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 888 C 735 888, 735 888, 760 888" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 888 C 975 888, 975 888, 1000 888" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 407.2708333333333 C 495 407.2708333333333, 495 393.7291666666667, 520 393.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 458.7291666666667 C 495 458.7291666666667, 495 472.2708333333333, 520 472.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 414.38461538461536 465 C 495 465, 495 596, 575.6153846153846 596" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 398.63076923076926 465 C 495 465, 495 726, 591.3692307692307 726" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 108 C 735 108, 735 108, 760 108" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 894.3846153846154 140 C 1095 140, 1095 466, 1295.6153846153845 466" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 703.6153846153846 726 C 975 726, 975 530, 1246.3846153846155 530" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 385.15277777777777 C 975 385.15277777777777, 975 480.84722222222223, 1240 480.84722222222223" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 498 C 975 498, 975 498, 1240 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 610.8472222222222 C 975 610.8472222222222, 975 515.1527777777778, 1240 515.1527777777778" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 914.0769230769231 270 C 1095 270, 1095 466, 1275.923076923077 466" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1114.6923076923076 856 C 1215 856, 1215 530, 1315.3076923076924 530" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 498 C 1455 498, 1455 498, 1480 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1670 498 C 1695 498, 1695 498, 1720 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 433 C 250 433, 250 433, 280 433" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Industrial Backbone</title>
+<rect x="280" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Industrial Backbone</tspan></text>
+</g>
+<g><title>The Star Journal (independent start)</title>
+<rect x="280" y="531" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="563" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">The Star Journal</tspan></text>
+</g>
+<g><title>Deep Core Extraction</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Deep Core Extraction</tspan></text>
+</g>
+<g><title>Splitting the Atom</title>
+<rect x="520" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Splitting the Atom</tspan></text>
+</g>
+<g><title>Propellant</title>
+<rect x="520" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Propellant</tspan></text>
+</g>
+<g><title>Charged Batteries</title>
+<rect x="520" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Charged Batteries</tspan></text>
+</g>
+<g><title>Life Support</title>
+<rect x="520" y="596" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="628" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Life Support</tspan></text>
+</g>
+<g><title>Launch Pad</title>
+<rect x="520" y="726" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="758" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Launch Pad</tspan></text>
+</g>
+<g><title>Grinding Glass</title>
+<rect x="520" y="856" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="888" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Grinding Glass</tspan></text>
+</g>
+<g><title>Rocket Parts</title>
+<rect x="760" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Rocket Parts</tspan></text>
+</g>
+<g><title>Warning from Above</title>
+<rect x="760" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Warning from Above</tspan></text>
+</g>
+<g><title>Eyes on the Sky</title>
+<rect x="760" y="856" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="888" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Eyes on the Sky</tspan></text>
+</g>
+<g><title>First Light</title>
+<rect x="1000" y="856" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="888" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">First Light</tspan></text>
+</g>
+<g><title>Piercing the Ash Veil</title>
+<rect x="1240" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Piercing the Ash Veil</tspan></text>
+</g>
+<g><title>The Sea of Tranquility</title>
+<rect x="1480" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Sea of Tranquility</tspan></text>
+</g>
+<g><title>Tranquility Base</title>
+<rect x="1720" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1815" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1815" dy="0">Tranquility Base</tspan></text>
+</g>
+<g><title>Previous chapter: RadAway Mass Production</title>
+<rect x="50" y="401" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="433" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ RadAway Mass Production</tspan></text>
+</g>
+</g>
+<text x="24" y="2204" font-size="23" font-weight="700" fill="#334155">Act II: The Inner Worlds</text>
+<g transform="translate(20 2222)">
+<rect width="1470" height="505" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Lunar Frontier</text>
+<text x="1446" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 434.0769230769231 271 C 495 271, 495 205, 555.9230769230769 205" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 303 C 495 303, 495 303, 520 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 147.27083333333334 C 735 147.27083333333334, 735 133.72916666666666, 760 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 198.72916666666666 C 735 198.72916666666666, 735 212.27083333333334, 760 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 238 C 975 238, 975 238, 1000 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 434.0769230769231 335 C 495 335, 495 401, 555.9230769230769 401" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 654.3846153846154 205 C 735 205, 735 336, 815.6153846153846 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 933.7692307692307 140 C 1095 140, 1095 271, 1256.2307692307693 271" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 263.7291666666667 C 1215 263.7291666666667, 1215 277.2708333333333, 1240 277.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 415.84722222222223 C 975 415.84722222222223, 975 320.15277777777777, 1240 320.15277777777777" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 355.1354166666667 C 1095 355.1354166666667, 1095 315.8645833333333, 1240 315.8645833333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 303 C 250 303, 250 303, 280 303" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Grey Harvest</title>
+<rect x="280" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Grey Harvest</tspan></text>
+</g>
+<g><title>Lunar Titanium</title>
+<rect x="520" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Lunar Titanium</tspan></text>
+</g>
+<g><title>The Lunarians (optional)</title>
+<rect x="520" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="615" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Lunarians</tspan></text>
+</g>
+<g><title>Navigation Crystal</title>
+<rect x="520" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Navigation Crystal</tspan></text>
+</g>
+<g><title>The Selenite Colossus</title>
+<rect x="760" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">The Selenite Colossus</tspan></text>
+</g>
+<g><title>Reflector Telescope</title>
+<rect x="760" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Reflector Telescope</tspan></text>
+</g>
+<g><title>Re-entry</title>
+<rect x="760" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Re-entry</tspan></text>
+</g>
+<g><title>New Targets</title>
+<rect x="1000" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">New Targets</tspan></text>
+</g>
+<g><title>Interplanetary Rocket</title>
+<rect x="1240" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Interplanetary Rocket</tspan></text>
+</g>
+<g><title>Previous chapter: Tranquility Base</title>
+<rect x="50" y="271" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="303" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Tranquility Base</tspan></text>
+</g>
+</g>
+<g transform="translate(20 2751)">
+<rect width="1710" height="570" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Red Dust, Acid Clouds</text>
+<text x="1686" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 414.38461538461536 271 C 495 271, 495 140, 575.6153846153846 140" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 277.2708333333333 C 495 277.2708333333333, 495 263.7291666666667, 520 263.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 328.7291666666667 C 495 328.7291666666667, 495 342.2708333333333, 520 342.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 368 C 735 368, 735 368, 760 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 342.2708333333333 C 975 342.2708333333333, 975 328.7291666666667, 1000 328.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 393.7291666666667 C 975 393.7291666666667, 975 407.2708333333333, 1000 407.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 108 C 735 108, 735 108, 760 108" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 303 C 1215 303, 1215 303, 1240 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 414.38461538461536 335 C 495 335, 495 466, 575.6153846153846 466" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 250.86458333333334 C 1095 250.86458333333334, 1095 355.1354166666667, 1480 355.1354166666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 420.1354166666667 C 1335 420.1354166666667, 1335 380.8645833333333, 1480 380.8645833333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 427.8541666666667 C 975 427.8541666666667, 975 373.1458333333333, 1480 373.1458333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 943.6153846153846 140 C 1215 140, 1215 336, 1486.3846153846155 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 328.7291666666667 C 1455 328.7291666666667, 1455 342.2708333333333, 1480 342.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 485.1354166666667 C 1095 485.1354166666667, 1095 380.8645833333333, 1480 380.8645833333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 303 C 250 303, 250 303, 280 303" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Red Dust</title>
+<rect x="280" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Red Dust</tspan></text>
+</g>
+<g><title>Helium-3 (independent start)</title>
+<rect x="280" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Helium-3</tspan></text>
+</g>
+<g><title>Salts and Dry Ice</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Salts and Dry Ice</tspan></text>
+</g>
+<g><title>The Hematite Tyrant</title>
+<rect x="520" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Hematite Tyrant</tspan></text>
+</g>
+<g><title>Acid-Proof</title>
+<rect x="520" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Acid-Proof</tspan></text>
+</g>
+<g><title>Heavy Lift</title>
+<rect x="520" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Heavy Lift</tspan></text>
+</g>
+<g><title>Helium Tanks</title>
+<rect x="760" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Helium Tanks</tspan></text>
+</g>
+<g><title>Under the Acid Clouds</title>
+<rect x="760" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Under the Acid Clouds</tspan></text>
+</g>
+<g><title>Venusian Minerals</title>
+<rect x="1000" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Venusian Minerals</tspan></text>
+</g>
+<g><title>The Acid Matriarch</title>
+<rect x="1000" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">The Acid Matriarch</tspan></text>
+</g>
+<g><title>Fusion Engine</title>
+<rect x="1240" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Fusion Engine</tspan></text>
+</g>
+<g><title>Heavy Rocket</title>
+<rect x="1480" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">Heavy Rocket</tspan></text>
+</g>
+<g><title>Previous chapter: Interplanetary Rocket</title>
+<rect x="50" y="271" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="303" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Interplanetary Rocket</tspan></text>
+</g>
+</g>
+<g transform="translate(20 3345)">
+<rect width="1950" height="440" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Starward</text>
+<text x="1926" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 470 212.27083333333334 C 495 212.27083333333334, 495 198.72916666666666, 520 198.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 263.7291666666667 C 495 263.7291666666667, 495 277.2708333333333, 520 277.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 303 C 735 303, 735 303, 760 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 277.2708333333333 C 975 277.2708333333333, 975 263.7291666666667, 1000 263.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 185.86458333333334 C 855 185.86458333333334, 855 225.13541666666666, 1000 225.13541666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 238 C 1215 238, 1215 238, 1240 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1394.076923076923 206 C 1455 206, 1455 140, 1515.923076923077 140" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 238 C 1455 238, 1455 238, 1480 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1394.076923076923 270 C 1455 270, 1455 336, 1515.923076923077 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1634.076923076923 140 C 1695 140, 1695 206, 1755.923076923077 206" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1670 238 C 1695 238, 1695 238, 1720 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 238 C 250 238, 250 238, 280 238" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Twilight World</title>
+<rect x="280" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Twilight World</tspan></text>
+</g>
+<g><title>Iridium</title>
+<rect x="520" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Iridium</tspan></text>
+</g>
+<g><title>The Terminator Warden</title>
+<rect x="520" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Terminator Warden</tspan></text>
+</g>
+<g><title>Shipyard</title>
+<rect x="760" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Shipyard</tspan></text>
+</g>
+<g><title>The Swift</title>
+<rect x="1000" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">The Swift</tspan></text>
+</g>
+<g><title>Open Space</title>
+<rect x="1240" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Open Space</tspan></text>
+</g>
+<g><title>The Main Belt</title>
+<rect x="1480" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Main Belt</tspan></text>
+</g>
+<g><title>The Trojans</title>
+<rect x="1480" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Trojans</tspan></text>
+</g>
+<g><title>Belt Devourer (optional)</title>
+<rect x="1480" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="1575" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">Belt Devourer</tspan></text>
+</g>
+<g><title>Above the Ash</title>
+<rect x="1720" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1815" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1815" dy="0">Above the Ash</tspan></text>
+</g>
+<g><title>Previous chapter: Heavy Rocket</title>
+<rect x="50" y="206" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="238" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Heavy Rocket</tspan></text>
+</g>
+</g>
+<g transform="translate(20 3809)">
+<rect width="1470" height="570" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Air and Rain</text>
+<text x="1446" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 220 149.97916666666666 C 250 149.97916666666666, 250 133.72916666666666, 280 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 108 C 495 108, 495 108, 520 108" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 196.02083333333334 C 250 196.02083333333334, 250 212.27083333333334, 280 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 368 C 250 368, 250 368, 280 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 238 C 615 238, 615 238, 760 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 342.2708333333333 C 615 342.2708333333333, 615 263.7291666666667, 760 263.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 674.0769230769231 140 C 735 140, 735 206, 795.9230769230769 206" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 212.27083333333334 C 975 212.27083333333334, 975 198.72916666666666, 1000 198.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 498 C 250 498, 250 498, 280 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 498 C 495 498, 495 498, 520 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 250.86458333333334 C 1095 250.86458333333334, 1095 290.1354166666667, 1240 290.1354166666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1154.076923076923 205 C 1215 205, 1215 271, 1275.923076923077 271" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 472.2708333333333 C 975 472.2708333333333, 975 328.7291666666667, 1240 328.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g><title>Fallen Satellites (independent start)</title>
+<rect x="280" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Fallen Satellites</tspan></text>
+</g>
+<g><title>Lunar Filter Matrix (independent start)</title>
+<rect x="280" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Lunar Filter Matrix</tspan></text>
+</g>
+<g><title>Martian Oxidizer Core (independent start)</title>
+<rect x="280" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Martian Oxidizer Core</tspan></text>
+</g>
+<g><title>Europa (independent start)</title>
+<rect x="280" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Europa</tspan></text>
+</g>
+<g><title>Salvaged Logic</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Salvaged Logic</tspan></text>
+</g>
+<g><title>Europan Ice Core</title>
+<rect x="520" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Europan Ice Core</tspan></text>
+</g>
+<g><title>Breathable Air</title>
+<rect x="760" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Breathable Air</tspan></text>
+</g>
+<g><title>Acid Neutralizer</title>
+<rect x="1000" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Acid Neutralizer</tspan></text>
+</g>
+<g><title>Rain</title>
+<rect x="1240" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Rain</tspan></text>
+</g>
+<g><title>Previous chapter: Grey Harvest</title>
+<rect x="50" y="141" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="173" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Grey Harvest</tspan></text>
+</g>
+<g><title>Previous chapter: Salts and Dry Ice</title>
+<rect x="50" y="336" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="368" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Salts and Dry Ice</tspan></text>
+</g>
+<g><title>Previous chapter: Open Space</title>
+<rect x="50" y="466" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="498" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Open Space</tspan></text>
+</g>
+</g>
+<text x="24" y="4429" font-size="23" font-weight="700" fill="#334155">Act III: Second Dawn</text>
+<g transform="translate(20 4447)">
+<rect width="2190" height="700" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">The Giants</text>
+<text x="2166" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 220 344.9791666666667 C 250 344.9791666666667, 250 328.7291666666667, 280 328.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 303 C 495 303, 495 303, 520 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 303 C 735 303, 735 303, 760 303" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 433 C 495 433, 495 433, 520 433" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 433 C 735 433, 735 433, 760 433" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 407.2708333333333 C 975 407.2708333333333, 975 393.7291666666667, 1000 393.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 328.7291666666667 C 975 328.7291666666667, 975 342.2708333333333, 1000 342.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1154.076923076923 336 C 1215 336, 1215 270, 1275.923076923077 270" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1394.076923076923 206 C 1455 206, 1455 140, 1515.923076923077 140" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 238 C 1455 238, 1455 238, 1480 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1670 238 C 1695 238, 1695 238, 1720 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 368 C 1215 368, 1215 368, 1240 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 368 C 1455 368, 1455 368, 1480 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1154.076923076923 400 C 1215 400, 1215 466, 1275.923076923077 466" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 498 C 1455 498, 1455 498, 1480 498" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1394.076923076923 530 C 1455 530, 1455 596, 1515.923076923077 596" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1634.076923076923 140 C 1815 140, 1815 336, 1995.923076923077 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1874.076923076923 270 C 1935 270, 1935 336, 1995.923076923077 336" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1670 368 C 1815 368, 1815 368, 1960 368" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1670 472.2708333333333 C 1815 472.2708333333333, 1815 393.7291666666667, 1960 393.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1634.076923076923 596 C 1815 596, 1815 400, 1995.923076923077 400" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 261.0208333333333 C 250 261.0208333333333, 250 277.2708333333333, 280 277.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Antigravity</title>
+<rect x="280" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Antigravity</tspan></text>
+</g>
+<g><title>Astrograph (independent start)</title>
+<rect x="280" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Astrograph</tspan></text>
+</g>
+<g><title>The Storm Giant</title>
+<rect x="520" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Storm Giant</tspan></text>
+</g>
+<g><title>The Outer Planets</title>
+<rect x="520" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Outer Planets</tspan></text>
+</g>
+<g><title>Spot Leviathan</title>
+<rect x="760" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Spot Leviathan</tspan></text>
+</g>
+<g><title>Deep-Space Stack</title>
+<rect x="760" y="401" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="433" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Deep-Space Stack</tspan></text>
+</g>
+<g><title>Deep-Space Rocket</title>
+<rect x="1000" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Deep-Space Rocket</tspan></text>
+</g>
+<g><title>The Ringed World</title>
+<rect x="1240" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">The Ringed World</tspan></text>
+</g>
+<g><title>The Tilted Giant</title>
+<rect x="1240" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">The Tilted Giant</tspan></text>
+</g>
+<g><title>The Windy Giant</title>
+<rect x="1240" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">The Windy Giant</tspan></text>
+</g>
+<g><title>The Hexagon Sovereign</title>
+<rect x="1480" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Hexagon Sovereign</tspan></text>
+</g>
+<g><title>Titan</title>
+<rect x="1480" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">Titan</tspan></text>
+</g>
+<g><title>The Cryo Monarch</title>
+<rect x="1480" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Cryo Monarch</tspan></text>
+</g>
+<g><title>The Abyssal Gale</title>
+<rect x="1480" y="466" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="498" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">The Abyssal Gale</tspan></text>
+</g>
+<g><title>Black Diamonds</title>
+<rect x="1480" y="596" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="628" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">Black Diamonds</tspan></text>
+</g>
+<g><title>Methane and Nitrogen</title>
+<rect x="1720" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1815" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1815" dy="0">Methane and Nitrogen</tspan></text>
+</g>
+<g><title>The Outer Dark, Charted</title>
+<rect x="1960" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="2055" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="2055" dy="0">The Outer Dark, Charted</tspan></text>
+</g>
+<g><title>Previous chapter: Rain</title>
+<rect x="50" y="206" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="238" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Rain</tspan></text>
+</g>
+<g><title>Previous chapter: Above the Ash</title>
+<rect x="50" y="336" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="368" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Above the Ash</tspan></text>
+</g>
+</g>
+<g transform="translate(20 5171)">
+<rect width="1470" height="310" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Thalassia</text>
+<text x="1446" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 470 173 C 495 173, 495 173, 520 173" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 173 C 735 173, 735 173, 760 173" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 147.27083333333334 C 975 147.27083333333334, 975 133.72916666666666, 1000 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 133.72916666666666 C 1215 133.72916666666666, 1215 147.27083333333334, 1240 147.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 198.72916666666666 C 975 198.72916666666666, 975 212.27083333333334, 1000 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 173 C 250 173, 250 173, 280 173" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Radio Telescope</title>
+<rect x="280" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Radio Telescope</tspan></text>
+</g>
+<g><title>Parallax on Pontus</title>
+<rect x="520" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Parallax on Pontus</tspan></text>
+</g>
+<g><title>Thalassia</title>
+<rect x="760" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Thalassia</tspan></text>
+</g>
+<g><title>The Thalassians (optional)</title>
+<rect x="1000" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="1095" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">The Thalassians</tspan></text>
+</g>
+<g><title>Living Samples</title>
+<rect x="1000" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Living Samples</tspan></text>
+</g>
+<g><title>Crew (optional)</title>
+<rect x="1240" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="1335" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Crew</tspan></text>
+</g>
+<g><title>Previous chapter: The Outer Dark, Charted</title>
+<rect x="50" y="141" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="173" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ The Outer Dark, Charted</tspan></text>
+</g>
+</g>
+<g transform="translate(20 5505)">
+<rect width="1710" height="440" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Beyond the Threshold</text>
+<text x="1686" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 470 147.27083333333334 C 495 147.27083333333334, 495 133.72916666666666, 520 133.72916666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 108 C 735 108, 735 108, 760 108" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 674.0769230769231 140 C 735 140, 735 206, 795.9230769230769 206" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 198.72916666666666 C 495 198.72916666666666, 495 212.27083333333334, 520 212.27083333333334" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 328.7291666666667 C 495 328.7291666666667, 495 342.2708333333333, 520 342.2708333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 914.0769230769231 140 C 975 140, 975 206, 1035.923076923077 206" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 238 C 975 238, 975 238, 1000 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 342.2708333333333 C 855 342.2708333333333, 855 263.7291666666667, 1000 263.7291666666667" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 238 C 1215 238, 1215 238, 1240 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1430 238 C 1455 238, 1455 238, 1480 238" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 173 C 250 173, 250 173, 280 173" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<g><title>Jump Drive</title>
+<rect x="280" y="141" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="375" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Jump Drive</tspan></text>
+</g>
+<g><title>Graviscope (independent start)</title>
+<rect x="280" y="271" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="303" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Graviscope</tspan></text>
+</g>
+<g><title>Pluto</title>
+<rect x="520" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Pluto</tspan></text>
+</g>
+<g><title>The Wanderer (optional)</title>
+<rect x="520" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="615" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">The Wanderer</tspan></text>
+</g>
+<g><title>Hawking Sparks</title>
+<rect x="520" y="336" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Hawking Sparks</tspan></text>
+</g>
+<g><title>The Gatekeeper</title>
+<rect x="760" y="76" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="108" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">The Gatekeeper</tspan></text>
+</g>
+<g><title>Heart Ice</title>
+<rect x="760" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Heart Ice</tspan></text>
+</g>
+<g><title>Interstellar Drive</title>
+<rect x="1000" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Interstellar Drive</tspan></text>
+</g>
+<g><title>Between the Stars</title>
+<rect x="1240" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Between the Stars</tspan></text>
+</g>
+<g><title>A Seed of a Star</title>
+<rect x="1480" y="206" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1575" y="238" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1575" dy="0">A Seed of a Star</tspan></text>
+</g>
+<g><title>Previous chapter: Living Samples</title>
+<rect x="50" y="141" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="173" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Living Samples</tspan></text>
+</g>
+</g>
+<g transform="translate(20 5969)">
+<rect width="1470" height="548.3333333333333" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="24" y="32" font-size="21" font-weight="700">Second Dawn</text>
+<text x="1446" y="31" text-anchor="end" font-size="13" fill="#2563eb">Progression · sugiyama</text>
+<path d="M 220 230.32638888888886 C 250 230.32638888888886, 250 224.9097222222222, 280 224.9097222222222" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 190.60416666666666 C 495 190.60416666666666, 495 177.06249999999997, 520 177.06249999999997" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 115.67361111111111 C 370 115.67361111111111, 370 142.75694444444443, 520 142.75694444444443" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 177.06249999999997 C 735 177.06249999999997, 735 190.60416666666666, 760 190.60416666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 320.60416666666663 C 615 320.60416666666663, 615 242.06249999999997, 760 242.06249999999997" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 950 242.06249999999997 C 975 242.06249999999997, 975 255.60416666666666, 1000 255.60416666666666" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 372.0625 C 495 372.0625, 495 385.60416666666663, 520 385.60416666666663" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 894.3846153846154 248.33333333333331 C 975 248.33333333333331, 975 379.3333333333333, 1055.6153846153845 379.3333333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 710 411.3333333333333 C 855 411.3333333333333, 855 411.3333333333333, 1000 411.3333333333333" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 470 467.7569444444444 C 735 467.7569444444444, 735 419.90972222222223, 1000 419.90972222222223" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1190 385.60416666666663 C 1215 385.60416666666663, 1215 372.0625, 1240 372.0625" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 220 366.46527777777777 C 730 366.46527777777777, 730 348.0486111111111, 1240 348.0486111111111" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<g><title>Titan Nitrogen Cell (independent start)</title>
+<rect x="280" y="184.33333333333331" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="216.33333333333331" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Titan Nitrogen Cell</tspan></text>
+</g>
+<g><title>Polonium (independent start)</title>
+<rect x="280" y="314.3333333333333" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="346.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Polonium</tspan></text>
+</g>
+<g><title>Exotic Matter (independent start)</title>
+<rect x="280" y="444.3333333333333" width="190" height="64" rx="9" fill="#eff6ff" stroke="#16a34a" stroke-width="3.2"/>
+<text x="375" y="476.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="375" dy="0">Exotic Matter</tspan></text>
+</g>
+<g><title>Biosphere Seeding</title>
+<rect x="520" y="119.33333333333331" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="151.33333333333331" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Biosphere Seeding</tspan></text>
+</g>
+<g><title>Antimatter</title>
+<rect x="520" y="379.3333333333333" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="615" y="411.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="615" dy="0">Antimatter</tspan></text>
+</g>
+<g><title>Biome Reclamation</title>
+<rect x="760" y="184.33333333333331" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="855" y="216.33333333333331" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="855" dy="0">Biome Reclamation</tspan></text>
+</g>
+<g><title>The First Meadow (optional)</title>
+<rect x="1000" y="249.33333333333331" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="1095" y="281.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">The First Meadow</tspan></text>
+</g>
+<g><title>Gaia Catalyst</title>
+<rect x="1000" y="379.3333333333333" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1095" y="411.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1095" dy="0">Gaia Catalyst</tspan></text>
+</g>
+<g><title>Second Dawn</title>
+<rect x="1240" y="314.3333333333333" width="190" height="64" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+<text x="1335" y="346.3333333333333" text-anchor="middle" dominant-baseline="middle" font-size="14"><tspan x="1335" dy="0">Second Dawn</tspan></text>
+</g>
+<g><title>Previous chapter: Thalassia</title>
+<rect x="50" y="76" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="108" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Thalassia</tspan></text>
+</g>
+<g><title>Previous chapter: Methane and Nitrogen</title>
+<rect x="50" y="205.99999999999997" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="237.99999999999997" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ Methane and Nitrogen</tspan></text>
+</g>
+<g><title>Previous chapter: A Seed of a Star</title>
+<rect x="50" y="336" width="170" height="64" rx="24" fill="#f8fafc" stroke="#64748b" stroke-dasharray="4 3"/>
+<text x="135" y="368" text-anchor="middle" dominant-baseline="middle" font-size="13"><tspan x="135" dy="0">↗ A Seed of a Star</tspan></text>
+</g>
+</g>
+</g></svg>

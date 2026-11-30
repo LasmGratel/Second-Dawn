@@ -111,10 +111,29 @@
       "start": true
     },
     {
+      "key": "water",
+      "title": "Every Drop",
+      "description": [
+        "The sea out there isn't water. It's &ccorium&r, molten reactor fuel, and it will kill you. There are no lakes and no rain.",
+        "Pull water out of the air with an Industrial Foregoing &eWater Condensator&r. A NuclearCraft Infinite Water Source works too, once you can afford one. Kelp, hydroponics and the Dissolution Chamber all need it."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "industrialforegoing:water_condensator",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "darkness"
+      ]
+    },
+    {
       "key": "polymers",
       "title": "Synthetic Polymers",
       "description": [
-        "Industrial Foregoing turns tree latex into plastic. Plant the saplings from the greenhouse locker, tap the logs with a &eFluid Extractor&r, and run the latex through a &eLatex Processing Unit&r."
+        "Industrial Foregoing turns tree latex into plastic. Plant the saplings from the greenhouse locker on dirt dug from underground, tap the logs with a &eFluid Extractor&r, and run the latex through a &eLatex Processing Unit&r."
       ],
       "objectives": [
         {
@@ -144,7 +163,7 @@
       "key": "revive-kelp",
       "title": "Reviving the Samples",
       "description": [
-        "A NuclearCraft &eFluid Infuser&r soaks a dormant sample in water until it grows again. Plant the kelp in a sealed pool and let it spread."
+        "A NuclearCraft &eFluid Infuser&r soaks a dormant sample in condensed water until it grows again. Plant the kelp in a sealed, roofed pool and let it spread."
       ],
       "objectives": [
         {
@@ -161,7 +180,8 @@
         }
       ],
       "dependencies": [
-        "waterworks"
+        "waterworks",
+        "water"
       ]
     },
     {
@@ -199,7 +219,7 @@
       "key": "greenhouse",
       "title": "Underground Greenhouse",
       "description": [
-        "The outpost greenhouse kept a few clean seed potatoes. Zombies sometimes carry them too."
+        "The outpost greenhouse kept a few clean seed potatoes, and the Greenhouse Bunker ruins hold more. Nothing else grows out there: no animals, no wild crops."
       ],
       "objectives": [
         {
@@ -227,7 +247,8 @@
       ],
       "dependencies": [
         "greenhouse",
-        "polymers"
+        "polymers",
+        "water"
       ]
     },
     {

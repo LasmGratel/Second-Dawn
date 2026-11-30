@@ -1,0 +1,271 @@
+{
+  "key": "starward",
+  "name": "Starward",
+  "description": "Act II · Chapter 6 (55-68 h): Mercury's twilight, your first starship, the asteroid belt and an orbital station.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "mercury-landing",
+      "title": "Twilight World",
+      "description": [
+        "Mercury: 430 °C by day, -180 °C by night. Fit both the cooler and the heater and live on the terminator line.",
+        "Solar panels give 258% here. If you ever need a solar farm, this is the place."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:mercury"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "key": "iridium",
+      "title": "Iridium",
+      "description": [
+        "Iridium ore needs a diamond pickaxe. Starship parts need the ingots."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:iridium_ingot",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "mercury-landing"
+      ]
+    },
+    {
+      "key": "warden",
+      "title": "The Terminator Warden",
+      "description": [
+        "The Warden patrols the line between day and night. Its &eTwilight Core&r unlocks the blueprint for the &eSwift&r, a scout starship, and goes into the shipyard console."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:terminator_warden",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "mercury-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 800
+        }
+      ]
+    },
+    {
+      "key": "shipyard",
+      "title": "Shipyard",
+      "description": [
+        "Put the &eShipyard Console&r down facing you. Behind it, lay a 9 × 5 slipway (45 plates) with the console at the middle of a long edge. Build two 4-high crane pillars on the back-left and front-right corners. No power needed."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:shipyard_console",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:shipyard_slip",
+          "count": 45,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:shipyard_crane",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "warden"
+      ]
+    },
+    {
+      "key": "starship",
+      "title": "The Swift",
+      "description": [
+        "Feed the shipyard two frames, two drives, a cockpit and a core, and wait 45 to 120 seconds.",
+        "A starship flies from a planet's sky straight into open space. It's the only way to reach the asteroid belts, the outer moons and the dwarf planets, but it can only enter the sky of a world you've already landed on."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:ship_frame",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:ship_drive",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:ship_cockpit",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:ship_core",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "shipyard",
+        "iridium"
+      ]
+    },
+    {
+      "key": "space",
+      "title": "Open Space",
+      "description": [
+        "Fly up out of a planet's sky into the Solar System. Each 20,000 blocks of jump costs a bucket of fuel."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:solar_system"
+        }
+      ],
+      "dependencies": [
+        "starship"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "key": "belt-metals",
+      "title": "The Main Belt",
+      "description": [
+        "Mine the asteroids: &eTetrataenite&r and &ePallasite olivine&r. An orbital station takes a lot of tetrataenite."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:tetrataenite_ingot",
+          "count": 32,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:pallasite_olivine",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "space"
+      ]
+    },
+    {
+      "key": "trojans",
+      "title": "The Trojans",
+      "description": [
+        "Jupiter's Trojan swarms hold &eOsmiridium&r."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:osmiridium_ingot",
+          "count": 12,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "space"
+      ]
+    },
+    {
+      "key": "devourer",
+      "title": "Belt Devourer",
+      "description": [
+        "Something big eats its way through the belt. It drops a &eMillstone Heart&r."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:belt_devourer",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "space"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 800
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "orbital-station",
+      "title": "Above the Ash",
+      "description": [
+        "Build an &eOrbital Emitter&r on Earth, under open sky: the heart in the centre, a 7 × 7 square of 48 plates around it, and 3-high pylon columns on the four corner plates.",
+        "Load the heart with a &eStation Seed&r, 64 Stardust and 16 tetrataenite, hold Launch for 10 seconds, and a station condenses in orbit about 30 seconds later. Stand still on the heart to beam up.",
+        "It has air, Earth gravity and an indestructible hull. From up here you can watch the ash clouds. The Silent Protocol's relay satellites drift past, dark."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:orbital_heart",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:orbital_plate",
+          "count": 48,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:orbital_pylon",
+          "count": 12,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:station_seed",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "belt-metals",
+        "trojans"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    }
+  ],
+  "entry": "mercury-landing"
+}

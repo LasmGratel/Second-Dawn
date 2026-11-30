@@ -11,10 +11,11 @@ Kind: progression. Entry: `darkness`. Generated from `json/02-lifeline.json`; ed
 | `isotopes` | Isotope Separation | nuclearcraftneohaul:rock_crusher ×1, nuclearcraftneohaul:separator ×1, nuclearcraftneohaul:uranium_dust ×16 | harvest-poison | — |
 | `rtg` | Eternal Decay Power | nuclearcraftneohaul:rtg_uranium ×2 | isotopes | mekanism:basic_universal_cable ×16 |
 | `waterworks` | Ruined Waterworks **(independent start)** | seconddawn:dormant_kelp_sample ×4 | — | — |
+| `water` | Every Drop | industrialforegoing:water_condensator ×1 | darkness | — |
 | `polymers` | Synthetic Polymers | industrialforegoing:fluid_extractor ×1, industrialforegoing:latex_processing_unit ×1, industrialforegoing:plastic ×16 | darkness | — |
-| `revive-kelp` | Reviving the Samples | nuclearcraftneohaul:fluid_infuser ×1, minecraft:kelp ×32 | waterworks | — |
+| `revive-kelp` | Reviving the Samples | nuclearcraftneohaul:fluid_infuser ×1, minecraft:kelp ×32 | waterworks, water | — |
 | `iodine` | Chemical Iodine Extraction | seconddawn:kelp_ash ×16, industrialforegoing:dissolution_chamber ×1, qmd:dust_iodine ×16 | revive-kelp, polymers | — |
 | `greenhouse` | Underground Greenhouse **(independent start)** | minecraft:potato ×4 | — | — |
-| `hydroponics` | Hydroponics | industrialforegoing:hydroponic_bed ×2 | greenhouse, polymers | — |
+| `hydroponics` | Hydroponics | industrialforegoing:hydroponic_bed ×2 | greenhouse, polymers, water | — |
 | `fermentation` | Staple Rations & Fermentation | minecraft:baked_potato ×64, immersiveengineering:ethanol_bucket ×4 | hydroponics | — |
 | `radaway` | RadAway Mass Production | nuclearcraftneohaul:radaway ×32 | rtg, iodine, fermentation | nuclearcraftneohaul:rad_x ×4, 500 XP |

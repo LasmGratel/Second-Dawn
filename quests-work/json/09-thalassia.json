@@ -1,0 +1,148 @@
+{
+  "key": "thalassia",
+  "name": "Thalassia",
+  "description": "Act III · Chapter 9 (92-100 h): a radio signal from another star leads to a second Earth.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "radio",
+      "title": "Radio Telescope",
+      "description": [
+        "Stack three radio masts with a &eRadio Receiver&r on top, then ring it with 48 radio dishes in a 7 × 7 square at receiver height.",
+        "It works day or night, in any weather, but it needs open sky above the receiver. Nearby machines (24 blocks) and thunderstorms slow it down."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:radio_receiver",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:radio_mast",
+          "count": 3,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:radio_dish",
+          "count": 48,
+          "consume": false
+        }
+      ]
+    },
+    {
+      "key": "pontus",
+      "title": "Parallax on Pontus",
+      "description": [
+        "Your receiver picks up something that isn't in the Solar System: &bPontus&r. Measure its parallax with two radio telescopes far apart (see the Star Journal). The way there is the &ePontus Mouth&r, in Jupiter's L4 Trojans.",
+        "Tick this off once Pontus is on your map."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "radio"
+      ]
+    },
+    {
+      "key": "thalassia-landing",
+      "title": "Thalassia",
+      "description": [
+        "Fly the starship through the Pontus Mouth and land on &bThalassia&r: breathable air, 0.9 G, full sunlight, water that stays where you pour it, and beds that work.",
+        "A second Earth. It's what Earth could be again."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:thalassia"
+        }
+      ],
+      "dependencies": [
+        "pontus"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "key": "thalassians",
+      "title": "The Thalassians",
+      "description": [
+        "The Thalassians farm sea barley and press Hemera oil, which burns in a furnace for 32,000 ticks. Earn their trust like the other peoples'."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "thalassia-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "crew",
+      "title": "Crew",
+      "description": [
+        "At Kin trust (420) a people will sign on with you. A &eCrew Contract&r brings one of them aboard your station."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:crew_contract",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "thalassians"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration bonus grant thalassian_crew",
+          "permissionLevel": 2
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "second-earth",
+      "title": "Living Samples",
+      "description": [
+        "Thalassia's soil, seeds and sea life are what Earth's dead ground needs. Bring back saplings and bone blocks, and the planet's own minerals, for a &eThalassian Biosample&r."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:thalassian_biosample",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "thalassia-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    }
+  ],
+  "entry": "radio"
+}

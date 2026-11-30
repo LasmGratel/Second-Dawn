@@ -1,0 +1,488 @@
+{
+	id: "5F4A007925F0E383"
+	filename: "5F4A007925F0E383"
+	group: "2E58609D4800B470"
+	order_index: 0
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "75D409B762534668"
+			x: 0.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"0207923255D02462"
+				"38F0B808A103B3BF"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "57EBF4A277E50B6B"
+					type: "item"
+					item: {
+						id: "unbound:suit_antigrav"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "54A39EB1684F10CC"
+			x: 3.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"75D409B762534668"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7CD5C6AD1AAEA6E6"
+					type: "dimension"
+					dimension: "unbound:jupiter"
+				}
+			]
+			rewards: [
+				{
+					id: "19CCC5AAB04A4A51"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "7984C2FB25CDBDD8"
+			x: 6.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"54A39EB1684F10CC"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "25916CFD75121F48"
+					type: "kill"
+					entity: "unbound:spot_leviathan"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7338BC5BD15BFA23"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "2EB5161572295ECE"
+			x: 0.0d
+			y: 1.25d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "58EC37B58D6504F4"
+					type: "item"
+					item: {
+						id: "unbound:astrograph"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "62C4D29900DF7904"
+					type: "item"
+					item: {
+						id: "unbound:observatory_plating"
+						count: 1
+					}
+					count: 9L
+					consume_items: false
+				}
+				{
+					id: "07D9BBA2BE778E74"
+					type: "item"
+					item: {
+						id: "unbound:telescope_pier"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "235C1B1C9D9718E6"
+			x: 3.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"2EB5161572295ECE"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6507FD635986B4C7"
+					type: "checkmark"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "7D4AE6AF16E6111B"
+			x: 6.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"235C1B1C9D9718E6"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "680B4836A2C09DA6"
+					type: "item"
+					item: {
+						id: "unbound:fusion_engine"
+						count: 1
+					}
+					count: 5L
+					consume_items: false
+				}
+				{
+					id: "7BFD7DB56CB9E41A"
+					type: "item"
+					item: {
+						id: "unbound:helium_tank"
+						count: 1
+					}
+					count: 17L
+					consume_items: false
+				}
+				{
+					id: "74A4969CFC6FCF46"
+					type: "item"
+					item: {
+						id: "unbound:heat_shield"
+						count: 1
+					}
+					count: 5L
+					consume_items: false
+				}
+				{
+					id: "550C9F82BD9D3C7C"
+					type: "item"
+					item: {
+						id: "unbound:habitat_module"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+				{
+					id: "35D4D6C5A2CF3EF7"
+					type: "item"
+					item: {
+						id: "unbound:reactor_shielding"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "107DCB286B174B59"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"7D4AE6AF16E6111B"
+				"7984C2FB25CDBDD8"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "342AF65BAF1B2DAF"
+					type: "item"
+					item: {
+						id: "unbound:deep_space_rocket"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6FE8947F6BE7CD89"
+					type: "item"
+					item: {
+						id: "unbound:helium_canister"
+						count: 1
+					}
+					count: 40L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "0BE5F7500CCA8614"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+		{
+			id: "6EB1F27D791024A8"
+			x: 12.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"107DCB286B174B59"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "24C3532BF8C7375D"
+					type: "dimension"
+					dimension: "unbound:saturn"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "26DF70FAD3547927"
+			x: 15.0d
+			y: -5.0d
+			optional: false
+			dependencies: [
+				"6EB1F27D791024A8"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3D2B29254D8901DF"
+					type: "kill"
+					entity: "unbound:hexagon_sovereign"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "30DF02E0991E36C2"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "3F5277B4890A0C25"
+			x: 15.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"6EB1F27D791024A8"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "369EA963F8498B5C"
+					type: "dimension"
+					dimension: "unbound:titan"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "70A5AEA3D18618A1"
+			x: 18.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"3F5277B4890A0C25"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "542875A50032D830"
+					type: "item"
+					item: {
+						id: "unbound:methane_crystal"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "4F5E06DBFD066B69"
+					type: "item"
+					item: {
+						id: "unbound:titan_ice"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "3A1EDA47B2221635"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"107DCB286B174B59"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3FB1D081BAC35F6E"
+					type: "dimension"
+					dimension: "unbound:uranus"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1E534B799FBCBD6F"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"3A1EDA47B2221635"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2374C2BF8D326E31"
+					type: "kill"
+					entity: "unbound:cryo_monarch"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "56C22224E6AECFA8"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "0AA884AA25C11E34"
+			x: 12.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"107DCB286B174B59"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "31F518161B2E8B40"
+					type: "dimension"
+					dimension: "unbound:neptune"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "68A590F77959963F"
+			x: 15.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"0AA884AA25C11E34"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "03D83C603350D407"
+					type: "kill"
+					entity: "unbound:abyssal_gale"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "67E13EB04D9AD401"
+					type: "xp"
+					xp: 1200
+				}
+			]
+		}
+		{
+			id: "3926428C0E4BD146"
+			x: 15.0d
+			y: 5.0d
+			optional: false
+			dependencies: [
+				"0AA884AA25C11E34"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "625FFCCB4421A68D"
+					type: "item"
+					item: {
+						id: "unbound:black_diamond"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "7CD4E05A58B03081"
+			x: 21.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"26DF70FAD3547927"
+				"70A5AEA3D18618A1"
+				"1E534B799FBCBD6F"
+				"68A590F77959963F"
+				"3926428C0E4BD146"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "02FC0959354D6A3C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "10BB639A8A8298DF"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "50E662925225ADFE"
+			linked_quest: "38F0B808A103B3BF"
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			id: "77A9612BA39040AB"
+			linked_quest: "0207923255D02462"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "75D409B762534668"
+}

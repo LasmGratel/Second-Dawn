@@ -42,6 +42,15 @@ ServerEvents.tags('item', event => {
 // The biome is deliberately NOT tagged #minecraft:is_overworld / #c:is_overworld: mods use those tags to add
 // structures, plants, lakes and mobs. Only terrain, the corium sea and ores generate:
 //  - data/seconddawn/neoforge/biome_modifier/strip_wasteland.json removes NC's portal lakes, lava lakes,
-//    geodes, fossils, dungeons and glow lichen
+//    fossils, dungeons and glow lichen (amethyst geodes stay: Unbound optics need amethyst)
 //  - data/seconddawn/neoforge/biome_modifier/wasteland_ores.json adds Mekanism, IE and NC ores explicitly
 //  - data/seconddawn/neoforge/biome_modifier/scrap_piles.json adds the salvage scrap piles
+
+// Earth has no AE2 meteorites (the wasteland biome isn't tagged). Fallen Silent Protocol satellites land on the Moon
+// and Mars instead (quest chapter "Air and Rain"). Biome IDs from the 0.15.4 export; VERIFY on Unbound 0.17.
+ServerEvents.tags('worldgen/biome', event => {
+  event.add('ae2:has_meteorites', [
+    'unbound:moon_maria', 'unbound:moon_highlands', 'unbound:moon_crater',
+    'unbound:mars_plains', 'unbound:mars_dunes', 'unbound:mars_canyons'
+  ])
+})

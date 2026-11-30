@@ -1,0 +1,223 @@
+{
+  "key": "threshold",
+  "name": "Beyond the Threshold",
+  "description": "Act III · Chapter 10 (100-115 h): Pluto's gate, a black hole, and the first jump to another star.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "jump-drive",
+      "title": "Jump Drive",
+      "description": [
+        "The Kuiper Belt is a long way out. Fit a &eJump Drive&r to the starship."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:ship_module_jump_1",
+          "count": 1,
+          "consume": false
+        }
+      ]
+    },
+    {
+      "key": "pluto",
+      "title": "Pluto",
+      "description": [
+        "Pluto is cold beyond cold. Around it hangs the &eThreshold Ring&r, and nobody knows who built it."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:pluto"
+        }
+      ],
+      "dependencies": [
+        "jump-drive"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "key": "gatekeeper",
+      "title": "The Gatekeeper",
+      "description": [
+        "The ring has a keeper. Its &eThreshold Key&r is the heart of an interstellar drive."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:gatekeeper",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "pluto"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "key": "heart-ice",
+      "title": "Heart Ice",
+      "description": [
+        "Pluto's heart-shaped plain is made of &eHeart Ice&r."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:heart_ice",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "pluto"
+      ]
+    },
+    {
+      "key": "wanderer",
+      "title": "The Wanderer",
+      "description": [
+        "A rogue planet passes through the Kuiper Belt for two days every 10 to 14 days. Its Orphan Hall holds five logs from whoever came before. You'll need the Astrograph to see it coming."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:wanderer"
+        }
+      ],
+      "dependencies": [
+        "jump-drive"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "graviscope",
+      "title": "Graviscope",
+      "description": [
+        "Put a &eGravity Pylon&r on each corner plate of the Astrograph's base. At 6× zoom it sees light bending around things that give off none: black holes. Hints cost 5 Stardust."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:graviscope",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:gravity_pylon",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "hawking",
+      "title": "Hawking Sparks",
+      "description": [
+        "A black hole sheds &eHawking Sparks&r. The Star Journal tells you where to catch them."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:hawking_spark",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "graviscope"
+      ]
+    },
+    {
+      "key": "star-drive",
+      "title": "Interstellar Drive",
+      "description": [
+        "Threshold Key, two Hawking Sparks, Heart Ice, tetrataenite and osmiridium make &eInterstellar Drive I&r.",
+        "Only an A-class planetary starship can carry it: upgrade yours C → B → A at the shipyard first."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:ship_module_star_drive_1",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "gatekeeper",
+        "heart-ice",
+        "hawking"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "key": "interstellar",
+      "title": "Between the Stars",
+      "description": [
+        "Jump out of the Solar System. The Pleiades, Orion, the Crab Nebula, Cygnus X-1: all of them are within reach now."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:interstellar"
+        }
+      ],
+      "dependencies": [
+        "star-drive"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "key": "star-seed",
+      "title": "A Seed of a Star",
+      "description": [
+        "Orion's stellar nursery makes &eStar Seeds&r. The Terraforming Core needs one to light Earth's sky again."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:star_seed",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "interstellar"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    }
+  ],
+  "entry": "jump-drive"
+}

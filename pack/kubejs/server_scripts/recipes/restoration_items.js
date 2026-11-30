@@ -62,7 +62,7 @@ ServerEvents.recipes(event => {
   event.shaped('seconddawn:bio_seeder', ['NBN', 'LXL', 'NBN'], {
     N: 'seconddawn:titan_nitrogen_cell',
     B: 'seconddawn:thalassian_biosample',
-    L: 'botania:terrasteel_ingot',
+    L: 'unbound:black_diamond', // Neptune (Act III, The Giants)
     X: 'mekanism:alloy_atomic'
   })
 
@@ -79,10 +79,11 @@ ServerEvents.recipes(event => {
     A: 'mekanism:pellet_antimatter',
     G: 'seconddawn:gaia_seed'
   })
-  event.shaped('seconddawn:terraforming_core', ['CSC', 'BNB', 'CSC'], {
+  // One catalyst (4 antimatter pellets + 4 exotic cells) and a Star Seed from Orion (Act III, Beyond the Threshold).
+  event.shaped('seconddawn:terraforming_core', [' S ', 'BCB', ' N '], {
     C: 'seconddawn:gaia_catalyst',
     S: 'mekanism:ultimate_control_circuit',
     B: 'seconddawn:thalassian_biosample',
-    N: 'draconicevolution:awakened_core'
+    N: 'unbound:star_seed'
   })
 })

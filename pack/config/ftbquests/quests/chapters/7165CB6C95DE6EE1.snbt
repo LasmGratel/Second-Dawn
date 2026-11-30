@@ -1,0 +1,276 @@
+{
+	id: "7165CB6C95DE6EE1"
+	filename: "7165CB6C95DE6EE1"
+	group: "7DDF1CF2FD89626A"
+	order_index: 0
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "1174DF0C8979FA71"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"6B98564942D35DBA"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1E055A1250F05841"
+					type: "item"
+					item: {
+						id: "unbound:moon_regolith"
+						count: 1
+					}
+					count: 64L
+					consume_items: false
+				}
+				{
+					id: "14A024E5BB805070"
+					type: "item"
+					item: {
+						id: "unbound:raw_ilmenite"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "784FC1D59C51794E"
+					type: "item"
+					item: {
+						id: "unbound:selenite_shard"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "4D5DC9C9155B5BD8"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "767F92C3F304E219"
+			x: 3.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"1174DF0C8979FA71"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1AA450D05F13F73C"
+					type: "item"
+					item: {
+						id: "unbound:titanium_ingot"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "43CBA6854322A8C6"
+			x: 3.0d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"1174DF0C8979FA71"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "62C5825E65AF5147"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1BE5F89B1DA23067"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "06FB3D2285D3B9EB"
+			x: 6.0d
+			y: -3.75d
+			optional: false
+			dependencies: [
+				"767F92C3F304E219"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "5E739921F9F7D114"
+					type: "kill"
+					entity: "unbound:selenite_colossus"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "083BDF76E4A70F9C"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "3F9FD374DA4D884C"
+			x: 6.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"767F92C3F304E219"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "12A6C6D12BA7AAD1"
+					type: "item"
+					item: {
+						id: "unbound:reflector_telescope"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "31D63D62DA5C3DF9"
+			x: 9.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"3F9FD374DA4D884C"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1ADCCEDD9985E010"
+					type: "checkmark"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "277D7FFD91CD81C0"
+			x: 3.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"1174DF0C8979FA71"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7CE976D6BBA0DA1D"
+					type: "item"
+					item: {
+						id: "unbound:navigation_crystal"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "704F99EE812A407E"
+			x: 6.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"767F92C3F304E219"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1C6B750A41A9D29C"
+					type: "item"
+					item: {
+						id: "unbound:heat_shield"
+						count: 1
+					}
+					count: 3L
+					consume_items: false
+				}
+				{
+					id: "62D8BA77055D5593"
+					type: "item"
+					item: {
+						id: "unbound:booster"
+						count: 1
+					}
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "690D04F2766FB952"
+					type: "item"
+					item: {
+						id: "unbound:fuel_tank"
+						count: 1
+					}
+					count: 3L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "5E7417A30A21CC30"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"06FB3D2285D3B9EB"
+				"31D63D62DA5C3DF9"
+				"277D7FFD91CD81C0"
+				"704F99EE812A407E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1B0F7EEAE9D9FF49"
+					type: "item"
+					item: {
+						id: "unbound:interplanetary_rocket"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "63693FE7D70239EE"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "00D651ACE949850E"
+			linked_quest: "6B98564942D35DBA"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "1174DF0C8979FA71"
+}

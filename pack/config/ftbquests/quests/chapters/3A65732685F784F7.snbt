@@ -1,0 +1,409 @@
+{
+	id: "3A65732685F784F7"
+	filename: "3A65732685F784F7"
+	group: "7DDF1CF2FD89626A"
+	order_index: 1
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "0FEEF4A808631B7E"
+			x: 0.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"5E7417A30A21CC30"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2FF813061C720C55"
+					type: "dimension"
+					dimension: "unbound:mars"
+				}
+			]
+			rewards: [
+				{
+					id: "1A5FA83334C61664"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "0C002EBD860620E4"
+			x: 3.0d
+			y: -5.0d
+			optional: false
+			dependencies: [
+				"0FEEF4A808631B7E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0A2D9A1C077C645D"
+					type: "item"
+					item: {
+						id: "unbound:perchlorate_salt"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "295CEF08D628005F"
+					type: "item"
+					item: {
+						id: "unbound:dry_ice"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "74813554055EF8F5"
+			x: 3.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"0FEEF4A808631B7E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "64F14D9A402ADB61"
+					type: "kill"
+					entity: "unbound:hematite_tyrant"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "65A229AC5B4AA94A"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "44A2404B3BDF8A36"
+			x: 3.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"0FEEF4A808631B7E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "230577FB7B81EDC9"
+					type: "item"
+					item: {
+						id: "unbound:suit_coating"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "41CDFEC8105E2FAE"
+					type: "item"
+					item: {
+						id: "unbound:acid_scrubber_mk1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "54F072737CE38467"
+			x: 6.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"44A2404B3BDF8A36"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "553BAC63137CF0ED"
+					type: "dimension"
+					dimension: "unbound:venus"
+				}
+			]
+			rewards: [
+				{
+					id: "7C46FD007950E5E2"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "22C7729A455BE89B"
+			x: 9.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"54F072737CE38467"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0DC9B1921F515763"
+					type: "item"
+					item: {
+						id: "unbound:sulfur"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "2A60C7095725E460"
+					type: "item"
+					item: {
+						id: "unbound:raw_galena"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "4A985D91233CEE5D"
+					type: "item"
+					item: {
+						id: "unbound:bismuth_crystal"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+				{
+					id: "686DD5059C5E8B46"
+					type: "item"
+					item: {
+						id: "unbound:metal_frost"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "2414475CCAECD0AC"
+			x: 9.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"54F072737CE38467"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "08D4A3FC89D6B109"
+					type: "kill"
+					entity: "unbound:acid_matriarch"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1E9FBA7F37F6BEF1"
+					type: "xp"
+					xp: 600
+				}
+			]
+		}
+		{
+			id: "760092E44DF27A5E"
+			x: 0.0d
+			y: 1.25d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3074E8D01E3DBA02"
+					type: "item"
+					item: {
+						id: "unbound:helium_canister"
+						count: 1
+					}
+					count: 28L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "6AF079D0BBADD1F2"
+			x: 6.0d
+			y: -5.0d
+			optional: false
+			dependencies: [
+				"0C002EBD860620E4"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "4E7F3C62440BD088"
+					type: "item"
+					item: {
+						id: "unbound:cryo_lining"
+						count: 1
+					}
+					count: 6L
+					consume_items: false
+				}
+				{
+					id: "7FE90A2D1EB6D348"
+					type: "item"
+					item: {
+						id: "unbound:helium_tank"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "71BCEB7617F740B4"
+			x: 12.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"22C7729A455BE89B"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "73DF59BE5C643498"
+					type: "item"
+					item: {
+						id: "unbound:fusion_coil"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+				{
+					id: "134913A02B7E6B32"
+					type: "item"
+					item: {
+						id: "unbound:fusion_engine"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "7D969618E4DDF65C"
+			x: 3.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"0FEEF4A808631B7E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "5A59DD2EB2B8B84D"
+					type: "item"
+					item: {
+						id: "unbound:launch_pad"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "236E6B2C96A8B311"
+					type: "item"
+					item: {
+						id: "unbound:booster"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "0AA9313B68102B6C"
+					type: "item"
+					item: {
+						id: "unbound:rocket_hull"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+				{
+					id: "12C759EA0FDDF4D6"
+					type: "item"
+					item: {
+						id: "unbound:heat_shield"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "247B93CC2E02BFB1"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"74813554055EF8F5"
+				"2414475CCAECD0AC"
+				"760092E44DF27A5E"
+				"6AF079D0BBADD1F2"
+				"71BCEB7617F740B4"
+				"7D969618E4DDF65C"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "70B6A2A61EEA43A5"
+					type: "item"
+					item: {
+						id: "unbound:heavy_rocket"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "17013ED88290673D"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "5A7AFF034275BB66"
+			linked_quest: "5E7417A30A21CC30"
+			x: -3.0d
+			y: -1.25d
+		}
+	]
+	autofocus_id: "0FEEF4A808631B7E"
+}

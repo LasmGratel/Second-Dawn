@@ -1,5 +1,7 @@
 {
 	chapter_group.35AF15DADBF1F652.title: "Act I: Escape the Wasteland \\& Settle the Sea of Tranquility"
+	chapter_group.7DDF1CF2FD89626A.title: "Act II: The Inner Worlds"
+	chapter_group.2E58609D4800B470.title: "Act III: Second Dawn"
 	chapter.6902D5A505A9EC12.title: "The Last Shelter"
 	chapter.6902D5A505A9EC12.chapter_subtitle: [
 		"Act I · Chapter 1 (0-3 h): seal Outpost-07, restore power and scrub the air."
@@ -59,13 +61,18 @@
 	quest.68A044618097D331.quest_desc: [
 		"The archive says the old water-treatment plant froze kelp spores before the end. Find Dormant Kelp Samples in its ruins, in the outpost archive, or rarely in scrap piles."
 	]
+	quest.2D4EE021D57AC753.title: "Every Drop"
+	quest.2D4EE021D57AC753.quest_desc: [
+		"The sea out there isn't water. It's &ccorium&r, molten reactor fuel, and it will kill you. There are no lakes and no rain."
+		"Pull water out of the air with an Industrial Foregoing &eWater Condensator&r. A NuclearCraft Infinite Water Source works too, once you can afford one. Kelp, hydroponics and the Dissolution Chamber all need it."
+	]
 	quest.33C1055BF4E38402.title: "Synthetic Polymers"
 	quest.33C1055BF4E38402.quest_desc: [
-		"Industrial Foregoing turns tree latex into plastic. Plant the saplings from the greenhouse locker, tap the logs with a &eFluid Extractor&r, and run the latex through a &eLatex Processing Unit&r."
+		"Industrial Foregoing turns tree latex into plastic. Plant the saplings from the greenhouse locker on dirt dug from underground, tap the logs with a &eFluid Extractor&r, and run the latex through a &eLatex Processing Unit&r."
 	]
 	quest.6CB3307194669DFE.title: "Reviving the Samples"
 	quest.6CB3307194669DFE.quest_desc: [
-		"A NuclearCraft &eFluid Infuser&r soaks a dormant sample in water until it grows again. Plant the kelp in a sealed pool and let it spread."
+		"A NuclearCraft &eFluid Infuser&r soaks a dormant sample in condensed water until it grows again. Plant the kelp in a sealed, roofed pool and let it spread."
 	]
 	quest.47310770BEB8AF71.title: "Chemical Iodine Extraction"
 	quest.47310770BEB8AF71.quest_desc: [
@@ -73,7 +80,7 @@
 	]
 	quest.4C3FC7E9E9E76C78.title: "Underground Greenhouse"
 	quest.4C3FC7E9E9E76C78.quest_desc: [
-		"The outpost greenhouse kept a few clean seed potatoes. Zombies sometimes carry them too."
+		"The outpost greenhouse kept a few clean seed potatoes, and the Greenhouse Bunker ruins hold more. Nothing else grows out there: no animals, no wild crops."
 	]
 	quest.4772BC30D9F0A612.title: "Hydroponics"
 	quest.4772BC30D9F0A612.quest_desc: [
@@ -90,11 +97,12 @@
 	]
 	chapter.6052FDBF6057BF8E.title: "Heavy Industry \\& Exodus"
 	chapter.6052FDBF6057BF8E.chapter_subtitle: [
-		"Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon."
+		"Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to the Moon."
 	]
 	quest.366DF649DE0D10E1.title: "Industrial Backbone"
 	quest.366DF649DE0D10E1.quest_desc: [
 		"RTGs can't run aerospace manufacturing. Mekanism can: an Enrichment Chamber doubles your ore, a Metallurgic Infuser makes steel."
+		"Steel matters for space: every Unbound &eHull Plate&r is pressed from IE steel plates in this world."
 	]
 	quest.76A52DFD9E6EB710.title: "Deep Core Extraction"
 	quest.76A52DFD9E6EB710.quest_desc: [
@@ -102,54 +110,455 @@
 	]
 	quest.1C7F0DCEAFCEDD6D.title: "Splitting the Atom"
 	quest.1C7F0DCEAFCEDD6D.quest_desc: [
-		"Rocket fuel and high-tier alloys need megawatts. Build a small NuclearCraft solid-fuel fission reactor and make its first LEU-235 oxide fuel."
+		"High-tier alloys and rocket parts need megawatts. Build a small NuclearCraft solid-fuel fission reactor and make its first LEU-235 oxide fuel."
 		"Watch your heat: this planet has already had one meltdown."
 	]
 	quest.5BB09FF70ED68294.title: "Warning from Above"
 	quest.5BB09FF70ED68294.quest_desc: [
 		"Your reactor's neutron signature reached an orbital satellite. Incoming transmission from &cThe Silent Protocol&r: shut it down, or be shut down."
-		"Build a &eSignal Beacon&r and answer them. &7(The Orbital Enforcer fight isn't in yet. For now, hand in the beacon to receive its Orbital Guidance Core.)&r"
+		"Build a &eSignal Beacon&r and answer them. The Orbital Enforcer carries an &eOrbital Guidance Core&r with decrypted trajectory keys; the lunar rocket's cabin can't be built without it."
+		"&7(The Orbital Enforcer fight isn't in yet. For now, hand in the beacon to receive the core.)&r"
+	]
+	quest.7EE86877C6392106.title: "The Star Journal"
+	quest.7EE86877C6392106.quest_desc: [
+		"Unbound's guide is the &eStar Journal&r (a book and lapis). It explains every instrument, rocket and world, and it's where you'll read up on anything this book only mentions."
+		"One rule shapes everything: you can only fly to worlds you have discovered yourself."
+	]
+	quest.405890D89E4463AA.title: "Grinding Glass"
+	quest.405890D89E4463AA.quest_desc: [
+		"Telescopes need real optics. Mix a &eGlass Blend&r from sand, amethyst and clay, smelt it into &eOptical Glass&r, ring it into a lens blank and polish it with grinding paste and wool."
+		"None of it lies on the surface here: crush gravel into sand in a Mekanism Crusher, find amethyst geodes deep underground, make clay from dirt and water in a Fluid Infuser, and pull wool out of wreck seats with the crowbar."
 	]
 	quest.4D3C9EB2C8593C0A.title: "Eyes on the Sky"
 	quest.4D3C9EB2C8593C0A.quest_desc: [
-		"In Unbound you can only fly to worlds you've found through a telescope. Even before the factories are up, find the Moon through the ash on a clear night."
+		"Build a &eRefractor Telescope&r. It needs a clear view of the night sky: no blocks above it, though glass is fine."
+	]
+	quest.145C35EE041A01E6.title: "First Light"
+	quest.145C35EE041A01E6.quest_desc: [
+		"On a clear night, connect the bright constellations (Ursa Major, Scorpius, Orion), then hold attack on the Moon for about a second and a half to focus on it. Hints cost 2 Stardust."
+		"Until you've focused on the Moon, it isn't on your rocket's star map. Tick this off once it is."
 	]
 	quest.533CB5076FBFEC09.title: "Propellant"
 	quest.533CB5076FBFEC09.quest_desc: [
-		"The Fuel Plant fills canisters with rocket fuel."
+		"The &eFuel Plant&r needs no power: 2 coal or charcoal make 1 fuel canister in 10 seconds (a coal block counts as 9)."
+		"The lunar rocket holds 10 canisters. The Moon costs 4 each way, so 8 gets you there and back."
 	]
-	quest.4BB0A4EFDB9CEFA1.title: "Charging Station"
+	quest.4BB0A4EFDB9CEFA1.title: "Charged Batteries"
 	quest.4BB0A4EFDB9CEFA1.quest_desc: [
-		"Every flight drains a rocket battery."
+		"Every launch uses up one &eCharged Battery&r (8,000 ⚡)."
+		"Unbound's Charging Station runs on daylight, and under the ash it can't even be placed. Charge batteries in a &eBattery Block&r instead. Unbound machines take FE straight from your Mekanism, IE or NC cables (1 ⚡ = 1 FE). Bring a second battery for the trip home."
 	]
 	quest.04DB99C96A8FF0D4.title: "Life Support"
 	quest.04DB99C96A8FF0D4.quest_desc: [
-		"Put the spacesuit on at a Dressing Table, then fill the torso with oxygen. Fit a cooler and a heater at the Suit Station: lunar days burn and lunar nights freeze."
+		"Spacesuits don't go in your armour slots. Put all four pieces into a &eDressing Table&r and they're worn under your armour. A bare suit holds 5 minutes of oxygen."
+		"Make oxygen from your kelp: a &eBioreactor&r turns each kelp into 1,200 O₂. Pipe it into an &eOxygen Tank&r and a &eSuit Rack&r, which refills oxygen and power and fits chest modules. Lunar days burn and lunar nights freeze: fit a cooler and a heater."
+		"On Earth the suit doesn't filter the ash. Keep a respirator in your helmet slot; the two don't conflict."
 	]
 	quest.75D1475BCE4635FF.title: "Launch Pad"
 	quest.75D1475BCE4635FF.quest_desc: [
-		"A new world has no launch pad, so bring a &eReturn Stage&r. &eLanding Gear&r keeps your stages from burning up."
+		"A lunar rocket stands on a 3 × 3 &eLaunch Pad&r with clear sky above."
+		"It has two module slots, and you need both. Without &eLanding Gear&r every stage burns up on the way down and only the empty cabin lands. Without a &eReturn Stage&r you can't take off again from the Moon until you build a pad there."
 	]
 	quest.0EF807D6FD463C30.title: "Rocket Parts"
 	quest.0EF807D6FD463C30.quest_desc: [
-		"Hull, engine and fins from laser-drilled metal."
+		"Bottom to top on the centre plate: engine, two fuel tanks, instrument bay, cabin, nose cone. The four fins go on the sides of the engine."
+		"Hull plates come from laser-drilled iron pressed into steel."
 	]
 	quest.4C8141D03465AB14.title: "Piercing the Ash Veil"
 	quest.4C8141D03465AB14.quest_desc: [
-		"The Orbital Guidance Core replaces the rocket's avionics: it holds the decrypted trajectory keys you need to get through the ash."
-	]
-	quest.52B4C3E16407F192.title: "Low Earth Orbit"
-	quest.52B4C3E16407F192.quest_desc: [
-		"Above the ash the sun never stops. An orbital station is the ideal zero-radiation workshop and logistics hub."
-		"&7Optional for now: how Unbound station cores are built hasn't been checked in-game yet.&r"
+		"The cabin takes the &eOrbital Guidance Core&r, one avionics unit and NuclearCraft basic plating. Placing it last assembles the rocket; right-click it empty-handed to highlight any missing block."
+		"Fuel it, put the battery in, fit the two modules, and go. Breaking any block of an assembled rocket destroys its fuel and charge."
 	]
 	quest.7FE944131291D41E.title: "The Sea of Tranquility"
 	quest.7FE944131291D41E.quest_desc: [
-		"Zero radiation, full sunlight, no ash."
+		"Zero radiation, full sunlight, no ash. One-sixth gravity."
+		"Water boils away when you pour it here. Feed ice or water buckets straight into machines instead."
 	]
 	quest.6B98564942D35DBA.title: "Tranquility Base"
 	quest.6B98564942D35DBA.quest_desc: [
-		"Move the main base to the Moon: an oxygen dome for air, solar panels that finally work, and mail stations to ship goods back to Earth, which is now just a scrap and wasteland outpost."
-		"This is the end of Act I."
+		"Move the main base to the Moon. Seal a room: full blocks and glass hold air; slabs, stairs, chests and ordinary doors leak. Put the &eAir Blower&r inside the room, never in the wall, and hang an &eAirlock Door&r in a 2 × 3 doorway. A Mk1 blower fills 300 blocks."
+		"Solar panels finally work: 100% sunlight. &eHydroponic Beds&r grow food without soil, water or light."
+		"Earth is now a scrap and wasteland outpost. Ferry goods home in a rocket's cargo bay until you have better logistics. This is the end of Act I."
+	]
+	chapter.7165CB6C95DE6EE1.title: "Lunar Frontier"
+	chapter.7165CB6C95DE6EE1.chapter_subtitle: [
+		"Act II · Chapter 4 (32-42 h): mine the Moon, beat its guardian and build the interplanetary rocket."
+	]
+	quest.1174DF0C8979FA71.title: "Grey Harvest"
+	quest.1174DF0C8979FA71.quest_desc: [
+		"The Moon is your quarry now. Regolith is the ground itself. &eIlmenite&r ore smelts into titanium, and &eSelenite&r ore gives shards."
+		"Regolith matters later: the Fuel Plant turns 4 of it into one canister of Helium-3."
+	]
+	quest.767F92C3F304E219.title: "Lunar Titanium"
+	quest.767F92C3F304E219.quest_desc: [
+		"Titanium is lighter and stronger than anything you could make on Earth."
+	]
+	quest.43CBA6854322A8C6.title: "The Lunarians"
+	quest.43CBA6854322A8C6.quest_desc: [
+		"You're not alone up here. The &eLunarians&r trade with anyone who helps them. Take contracts from their Order Board and run errands for their Elders."
+		"Trust grows in steps: Acquainted (60), Friend (180), Kin (420), Sworn (720). It brings dungeon maps, discounts, vault keys and, eventually, crew for your station."
+	]
+	quest.06FB3D2285D3B9EB.title: "The Selenite Colossus"
+	quest.06FB3D2285D3B9EB.quest_desc: [
+		"Something old guards the selenite fields. Its &eSelenite Heart&r is the core of the interplanetary rocket's cabin."
+	]
+	quest.3F9FD374DA4D884C.title: "Reflector Telescope"
+	quest.3F9FD374DA4D884C.quest_desc: [
+		"The refractor only reaches the Moon and Mars. A &eReflector Telescope&r zooms 3×: Taurus, Gemini and Leo, and the planets out to Jupiter, Venus included. Hints cost 3 Stardust."
+	]
+	quest.31D63D62DA5C3DF9.title: "New Targets"
+	quest.31D63D62DA5C3DF9.quest_desc: [
+		"Focus on &cMars&r and &6Venus&r so they appear on the star map. Tick this off when both are charted."
+	]
+	quest.277D7FFD91CD81C0.title: "Navigation Crystal"
+	quest.277D7FFD91CD81C0.quest_desc: [
+		"Beyond the Moon, a rocket needs a &eNavigation Crystal&r: 4 Stardust, 4 gold and a moonstone."
+	]
+	quest.704F99EE812A407E.title: "Re-entry"
+	quest.704F99EE812A407E.quest_desc: [
+		"Mars and Venus have air, and air burns. The interplanetary rocket needs heat shields (two in the cabin, one in the stack) and six boosters."
+	]
+	quest.5E7417A30A21CC30.title: "Interplanetary Rocket"
+	quest.5E7417A30A21CC30.quest_desc: [
+		"Stack on the centre plate: engine, three fuel tanks, heat shield, instrument bay, cabin, nose cone. Put two stacks of three boosters on opposite sides of the stack and fins on the other two sides."
+		"It burns 20 canisters of rocket fuel and has three module slots. Mars costs 8 each way, Venus 7."
+		"In this world the cabin needs NuclearCraft advanced plating instead of hull plates."
+	]
+	chapter.3A65732685F784F7.title: "Red Dust, Acid Clouds"
+	chapter.3A65732685F784F7.chapter_subtitle: [
+		"Act II · Chapter 5 (42-55 h): Mars and Venus, their guardians, and a fusion-driven heavy rocket."
+	]
+	quest.0FEEF4A808631B7E.title: "Red Dust"
+	quest.0FEEF4A808631B7E.quest_desc: [
+		"Mars: 0.38 G, dust storms, and nights cold enough to need the suit heater. The Martians live here."
+	]
+	quest.0C002EBD860620E4.title: "Salts and Dry Ice"
+	quest.0C002EBD860620E4.quest_desc: [
+		"&ePerchlorate salt&r makes oxygen candles and the Martian oxidizer. &eDry ice&r lines helium tanks."
+	]
+	quest.74813554055EF8F5.title: "The Hematite Tyrant"
+	quest.74813554055EF8F5.quest_desc: [
+		"Mars has a guardian too. Its &eHematite Heart&r goes into the heavy rocket's cabin."
+	]
+	quest.44A2404B3BDF8A36.title: "Acid-Proof"
+	quest.44A2404B3BDF8A36.quest_desc: [
+		"Venus rains acid, and it's hot enough to cook you. Fit a &eSuit Coating&r (acid) next to the cooler. An &eAcid Scrubber&r keeps a sealed room clean."
+	]
+	quest.54F072737CE38467.title: "Under the Acid Clouds"
+	quest.54F072737CE38467.quest_desc: [
+		"Venus: acid, heat and fast lava. The Cloud Dwellers live above it all."
+	]
+	quest.22C7729A455BE89B.title: "Venusian Minerals"
+	quest.22C7729A455BE89B.quest_desc: [
+		"Galena is lead ore, brimstone is sulfur, bismuth grows in crystals. &eMetal frost&r goes into fusion coils."
+	]
+	quest.2414475CCAECD0AC.title: "The Acid Matriarch"
+	quest.2414475CCAECD0AC.quest_desc: [
+		"The Matriarch rules the acid seas. Her &eCaustic Heart&r is the other half of the heavy rocket's cabin."
+	]
+	quest.760092E44DF27A5E.title: "Helium-3"
+	quest.760092E44DF27A5E.quest_desc: [
+		"Fusion rockets burn Helium-3. The Fuel Plant makes one canister from 4 Moon regolith. The heavy rocket holds 28; start the stockpile at Tranquility Base."
+	]
+	quest.6AF079D0BBADD1F2.title: "Helium Tanks"
+	quest.6AF079D0BBADD1F2.quest_desc: [
+		"Helium-3 has to stay cold. Line tanks with dry ice: 6 cryo linings and 2 fuel tanks make 2 helium tanks."
+	]
+	quest.71BCEB7617F740B4.title: "Fusion Engine"
+	quest.71BCEB7617F740B4.quest_desc: [
+		"A fusion engine needs fusion coils, made with metal frost from Venus."
+	]
+	quest.7D969618E4DDF65C.title: "Heavy Lift"
+	quest.7D969618E4DDF65C.quest_desc: [
+		"The heavy rocket stands on a 5 × 5 pad, so widen yours. It carries four stacks of four boosters, one on each side."
+	]
+	quest.247B93CC2E02BFB1.title: "Heavy Rocket"
+	quest.247B93CC2E02BFB1.quest_desc: [
+		"Stack: fusion engine, four helium tanks, heat shield, two instrument bays, cabin, nose cone, with a booster stack on every side."
+		"It burns 28 canisters of Helium-3 and has four module slots. Mercury costs 10 each way, Jupiter 12."
+		"In this world the cabin needs NuclearCraft elite plating instead of hull plates."
+	]
+	chapter.5CBD51CDED1FBB0C.title: "Starward"
+	chapter.5CBD51CDED1FBB0C.chapter_subtitle: [
+		"Act II · Chapter 6 (55-68 h): Mercury's twilight, your first starship, the asteroid belt and an orbital station."
+	]
+	quest.7890612DA7936BDD.title: "Twilight World"
+	quest.7890612DA7936BDD.quest_desc: [
+		"Mercury: 430 °C by day, -180 °C by night. Fit both the cooler and the heater and live on the terminator line."
+		"Solar panels give 258% here. If you ever need a solar farm, this is the place."
+	]
+	quest.65B4F234C917FFE3.title: "Iridium"
+	quest.65B4F234C917FFE3.quest_desc: [
+		"Iridium ore needs a diamond pickaxe. Starship parts need the ingots."
+	]
+	quest.07FD13C2E1F26F4E.title: "The Terminator Warden"
+	quest.07FD13C2E1F26F4E.quest_desc: [
+		"The Warden patrols the line between day and night. Its &eTwilight Core&r unlocks the blueprint for the &eSwift&r, a scout starship, and goes into the shipyard console."
+	]
+	quest.43548778706BEC1B.title: "Shipyard"
+	quest.43548778706BEC1B.quest_desc: [
+		"Put the &eShipyard Console&r down facing you. Behind it, lay a 9 × 5 slipway (45 plates) with the console at the middle of a long edge. Build two 4-high crane pillars on the back-left and front-right corners. No power needed."
+	]
+	quest.0131172EEBAD3D33.title: "The Swift"
+	quest.0131172EEBAD3D33.quest_desc: [
+		"Feed the shipyard two frames, two drives, a cockpit and a core, and wait 45 to 120 seconds."
+		"A starship flies from a planet's sky straight into open space. It's the only way to reach the asteroid belts, the outer moons and the dwarf planets, but it can only enter the sky of a world you've already landed on."
+	]
+	quest.08BBE4B0AC41F571.title: "Open Space"
+	quest.08BBE4B0AC41F571.quest_desc: [
+		"Fly up out of a planet's sky into the Solar System. Each 20,000 blocks of jump costs a bucket of fuel."
+	]
+	quest.2A0206DA78F94641.title: "The Main Belt"
+	quest.2A0206DA78F94641.quest_desc: [
+		"Mine the asteroids: &eTetrataenite&r and &ePallasite olivine&r. An orbital station takes a lot of tetrataenite."
+	]
+	quest.048620EB55C0DE08.title: "The Trojans"
+	quest.048620EB55C0DE08.quest_desc: [
+		"Jupiter's Trojan swarms hold &eOsmiridium&r."
+	]
+	quest.5073AAF375E5DED2.title: "Belt Devourer"
+	quest.5073AAF375E5DED2.quest_desc: [
+		"Something big eats its way through the belt. It drops a &eMillstone Heart&r."
+	]
+	quest.0207923255D02462.title: "Above the Ash"
+	quest.0207923255D02462.quest_desc: [
+		"Build an &eOrbital Emitter&r on Earth, under open sky: the heart in the centre, a 7 × 7 square of 48 plates around it, and 3-high pylon columns on the four corner plates."
+		"Load the heart with a &eStation Seed&r, 64 Stardust and 16 tetrataenite, hold Launch for 10 seconds, and a station condenses in orbit about 30 seconds later. Stand still on the heart to beam up."
+		"It has air, Earth gravity and an indestructible hull. From up here you can watch the ash clouds. The Silent Protocol's relay satellites drift past, dark."
+	]
+	chapter.240B61967CBBA6B6.title: "Air and Rain"
+	chapter.240B61967CBBA6B6.chapter_subtitle: [
+		"Act II · Chapter 7 (alongside 4-6): the first two restoration projects give Earth back its air and its rain."
+	]
+	quest.333C847AD880C19A.title: "Fallen Satellites"
+	quest.333C847AD880C19A.quest_desc: [
+		"The Silent Protocol kept hundreds of satellites up. The dead ones fell on the Moon and Mars: look for sky-stone craters."
+		"Their cores still hold &eInscriber presses&r, and the craters grow &eCertus Quartz&r. This is Applied Energistics tech, and Earth has none of it."
+	]
+	quest.59DA802ED82A7C8C.title: "Salvaged Logic"
+	quest.59DA802ED82A7C8C.quest_desc: [
+		"Press &eEngineering Processors&r in an Inscriber. The atmospheric processor needs two."
+	]
+	quest.2EB696335851A04F.title: "Lunar Filter Matrix"
+	quest.2EB696335851A04F.quest_desc: [
+		"Restoration project 1, part 1: lunar minerals, HDPE sheet and IE electronics make a filter that can scrub a planet's air."
+	]
+	quest.5792535D5695823C.title: "Martian Oxidizer Core"
+	quest.5792535D5695823C.quest_desc: [
+		"Restoration project 1, part 2: Martian salts split oxygen out of the ash."
+	]
+	quest.3E6972D26779EA75.title: "Breathable Air"
+	quest.3E6972D26779EA75.quest_desc: [
+		"Build the &eAtmospheric Processor Array&r and hand it in. Earth's air stops burning: no more poison or hunger under open sky."
+		"The ash is still there, and so is the radiation. But you can walk outside without a mask."
+	]
+	quest.24123F90D84FE6E4.title: "Acid Neutralizer"
+	quest.24123F90D84FE6E4.quest_desc: [
+		"Restoration project 2, part 1: Venusian minerals neutralize the acid in Earth's clouds. Now that the air is clean, the rain has to be."
+	]
+	quest.0885240A9A52154C.title: "Europa"
+	quest.0885240A9A52154C.quest_desc: [
+		"Fly the starship to Jupiter's orbit and land on &bEuropa&r. Under its ice there's an ocean, and the water doesn't boil away."
+	]
+	quest.046E45B117A16262.title: "Europan Ice Core"
+	quest.046E45B117A16262.quest_desc: [
+		"Restoration project 2, part 2: Europan ice holds clean water and the seed of a weather system."
+	]
+	quest.38F0B808A103B3BF.title: "Rain"
+	quest.38F0B808A103B3BF.quest_desc: [
+		"Build the &eHydro-Condenser&r and hand it in. Weather comes back to Earth: clouds, rain, and soil that takes a hoe again."
+		"This is the end of Act II."
+	]
+	chapter.5F4A007925F0E383.title: "The Giants"
+	chapter.5F4A007925F0E383.chapter_subtitle: [
+		"Act III · Chapter 8 (75-92 h): Jupiter, the deep-space rocket, and the ice and gas giants beyond."
+	]
+	quest.75D409B762534668.title: "Antigravity"
+	quest.75D409B762534668.quest_desc: [
+		"Jupiter pulls at 2.5 G and has no ground, only cloud. An &eAntigravity&r suit module (1 ⚡/tick) makes it survivable."
+	]
+	quest.54A39EB1684F10CC.title: "The Storm Giant"
+	quest.54A39EB1684F10CC.quest_desc: [
+		"Land in Jupiter's clouds. Lightning, cold, and the Belt Riders."
+	]
+	quest.7984C2FB25CDBDD8.title: "Spot Leviathan"
+	quest.7984C2FB25CDBDD8.quest_desc: [
+		"Something lives in the Great Red Spot. Its &eStorm Heart&r goes into the deep-space rocket's cabin."
+	]
+	quest.2EB5161572295ECE.title: "Astrograph"
+	quest.2EB5161572295ECE.quest_desc: [
+		"The outer planets are too dim for a reflector. Build an &eAstrograph&r: a telescope pier in the middle of a 3 × 3 base of observatory plating. 4.5× zoom; hints cost 4 Stardust."
+	]
+	quest.235C1B1C9D9718E6.title: "The Outer Planets"
+	quest.235C1B1C9D9718E6.quest_desc: [
+		"Focus on Saturn, Uranus and Neptune so they appear on the star map. Tick this off when all three are charted."
+	]
+	quest.7D4AE6AF16E6111B.title: "Deep-Space Stack"
+	quest.7D4AE6AF16E6111B.quest_desc: [
+		"The deep-space rocket is five rockets in one. Centre: fusion engine, five helium tanks, heat shield, two habitat modules, instrument bay, cabin, nose cone. Each corner: fusion engine, three helium tanks, heat shield."
+	]
+	quest.107DCB286B174B59.title: "Deep-Space Rocket"
+	quest.107DCB286B174B59.quest_desc: [
+		"It burns 40 canisters of Helium-3 and has six module slots. Saturn costs 14 each way, Uranus 16, Neptune 18."
+		"In this world the cabin needs Mekanism ultimate control circuits instead of avionics."
+	]
+	quest.6EB1F27D791024A8.title: "The Ringed World"
+	quest.6EB1F27D791024A8.quest_desc: [
+		"Saturn: a gas giant, a little over 1 G, and very cold. The Ring Keepers live here."
+	]
+	quest.26DF70FAD3547927.title: "The Hexagon Sovereign"
+	quest.26DF70FAD3547927.quest_desc: [
+		"Saturn's north pole has a hexagon-shaped storm, and something rules it."
+	]
+	quest.3F5277B4890A0C25.title: "Titan"
+	quest.3F5277B4890A0C25.quest_desc: [
+		"Take the starship from Saturn's orbit down to &6Titan&r: orange haze and seas of liquid methane."
+	]
+	quest.70A5AEA3D18618A1.title: "Methane and Nitrogen"
+	quest.70A5AEA3D18618A1.quest_desc: [
+		"Titan's ices hold the nitrogen Earth's new biosphere will need."
+	]
+	quest.3A1EDA47B2221635.title: "The Tilted Giant"
+	quest.3A1EDA47B2221635.quest_desc: [
+		"Uranus: an ice giant, extreme cold. The Frostwalkers live here."
+	]
+	quest.1E534B799FBCBD6F.title: "The Cryo Monarch"
+	quest.1E534B799FBCBD6F.quest_desc: [
+		"The cold has a ruler."
+	]
+	quest.0AA884AA25C11E34.title: "The Windy Giant"
+	quest.0AA884AA25C11E34.quest_desc: [
+		"Neptune: the strongest winds in the system, extreme cold, a bit over 1 G. The Windbearers live here."
+	]
+	quest.68A590F77959963F.title: "The Abyssal Gale"
+	quest.68A590F77959963F.quest_desc: [
+		"Neptune's storm has a mind of its own."
+	]
+	quest.3926428C0E4BD146.title: "Black Diamonds"
+	quest.3926428C0E4BD146.quest_desc: [
+		"Neptune's black diamond ore needs a diamond pickaxe. The Bio-Seeder needs two."
+	]
+	quest.7CD4E05A58B03081.title: "The Outer Dark, Charted"
+	quest.7CD4E05A58B03081.quest_desc: [
+		"Every planet in the system has been walked, or at least flown through. Tick this off and start listening beyond them."
+	]
+	chapter.49864BD0630F9EBA.title: "Thalassia"
+	chapter.49864BD0630F9EBA.chapter_subtitle: [
+		"Act III · Chapter 9 (92-100 h): a radio signal from another star leads to a second Earth."
+	]
+	quest.0BBD7E8C24BF7D29.title: "Radio Telescope"
+	quest.0BBD7E8C24BF7D29.quest_desc: [
+		"Stack three radio masts with a &eRadio Receiver&r on top, then ring it with 48 radio dishes in a 7 × 7 square at receiver height."
+		"It works day or night, in any weather, but it needs open sky above the receiver. Nearby machines (24 blocks) and thunderstorms slow it down."
+	]
+	quest.1505BC1D7D093F55.title: "Parallax on Pontus"
+	quest.1505BC1D7D093F55.quest_desc: [
+		"Your receiver picks up something that isn't in the Solar System: &bPontus&r. Measure its parallax with two radio telescopes far apart (see the Star Journal). The way there is the &ePontus Mouth&r, in Jupiter's L4 Trojans."
+		"Tick this off once Pontus is on your map."
+	]
+	quest.23C60F7E9763DBA9.title: "Thalassia"
+	quest.23C60F7E9763DBA9.quest_desc: [
+		"Fly the starship through the Pontus Mouth and land on &bThalassia&r: breathable air, 0.9 G, full sunlight, water that stays where you pour it, and beds that work."
+		"A second Earth. It's what Earth could be again."
+	]
+	quest.4AD9BEED5BF47F33.title: "The Thalassians"
+	quest.4AD9BEED5BF47F33.quest_desc: [
+		"The Thalassians farm sea barley and press Hemera oil, which burns in a furnace for 32,000 ticks. Earn their trust like the other peoples'."
+	]
+	quest.63575841A8EB49BD.title: "Crew"
+	quest.63575841A8EB49BD.quest_desc: [
+		"At Kin trust (420) a people will sign on with you. A &eCrew Contract&r brings one of them aboard your station."
+	]
+	quest.1195CB1860517016.title: "Living Samples"
+	quest.1195CB1860517016.quest_desc: [
+		"Thalassia's soil, seeds and sea life are what Earth's dead ground needs. Bring back saplings and bone blocks, and the planet's own minerals, for a &eThalassian Biosample&r."
+	]
+	chapter.425BD7F97503AD3E.title: "Beyond the Threshold"
+	chapter.425BD7F97503AD3E.chapter_subtitle: [
+		"Act III · Chapter 10 (100-115 h): Pluto's gate, a black hole, and the first jump to another star."
+	]
+	quest.6DB5D93FF1E64FBE.title: "Jump Drive"
+	quest.6DB5D93FF1E64FBE.quest_desc: [
+		"The Kuiper Belt is a long way out. Fit a &eJump Drive&r to the starship."
+	]
+	quest.0BDF9734E68BBD45.title: "Pluto"
+	quest.0BDF9734E68BBD45.quest_desc: [
+		"Pluto is cold beyond cold. Around it hangs the &eThreshold Ring&r, and nobody knows who built it."
+	]
+	quest.6EA634A7F0593E07.title: "The Gatekeeper"
+	quest.6EA634A7F0593E07.quest_desc: [
+		"The ring has a keeper. Its &eThreshold Key&r is the heart of an interstellar drive."
+	]
+	quest.2D6897273021945D.title: "Heart Ice"
+	quest.2D6897273021945D.quest_desc: [
+		"Pluto's heart-shaped plain is made of &eHeart Ice&r."
+	]
+	quest.32C00AA11DC4AE33.title: "The Wanderer"
+	quest.32C00AA11DC4AE33.quest_desc: [
+		"A rogue planet passes through the Kuiper Belt for two days every 10 to 14 days. Its Orphan Hall holds five logs from whoever came before. You'll need the Astrograph to see it coming."
+	]
+	quest.1E813408B39C80C2.title: "Graviscope"
+	quest.1E813408B39C80C2.quest_desc: [
+		"Put a &eGravity Pylon&r on each corner plate of the Astrograph's base. At 6× zoom it sees light bending around things that give off none: black holes. Hints cost 5 Stardust."
+	]
+	quest.1B531B7238EDB410.title: "Hawking Sparks"
+	quest.1B531B7238EDB410.quest_desc: [
+		"A black hole sheds &eHawking Sparks&r. The Star Journal tells you where to catch them."
+	]
+	quest.1345B93BA2B9B7A7.title: "Interstellar Drive"
+	quest.1345B93BA2B9B7A7.quest_desc: [
+		"Threshold Key, two Hawking Sparks, Heart Ice, tetrataenite and osmiridium make &eInterstellar Drive I&r."
+		"Only an A-class planetary starship can carry it: upgrade yours C → B → A at the shipyard first."
+	]
+	quest.110B18A48E99516E.title: "Between the Stars"
+	quest.110B18A48E99516E.quest_desc: [
+		"Jump out of the Solar System. The Pleiades, Orion, the Crab Nebula, Cygnus X-1: all of them are within reach now."
+	]
+	quest.5CC5D31F003EFBE0.title: "A Seed of a Star"
+	quest.5CC5D31F003EFBE0.quest_desc: [
+		"Orion's stellar nursery makes &eStar Seeds&r. The Terraforming Core needs one to light Earth's sky again."
+	]
+	chapter.1D451A805E7AC412.title: "Second Dawn"
+	chapter.1D451A805E7AC412.chapter_subtitle: [
+		"Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land and bring Earth back."
+	]
+	quest.0FA9A0560BEC06B6.title: "Titan Nitrogen Cell"
+	quest.0FA9A0560BEC06B6.quest_desc: [
+		"Restoration project 3, part 1: Titan's nitrogen, sealed in elite plating."
+	]
+	quest.0A22D38CEFD5C9D5.title: "Biosphere Seeding"
+	quest.0A22D38CEFD5C9D5.quest_desc: [
+		"Build the &eBio-Seeder&r from the nitrogen cell, Thalassian biosamples, Neptune's black diamonds and atomic alloy, and hand it in."
+		"Earth can hold life again: animals come back wherever there's living land for them."
+	]
+	quest.6EB4FDD0FB061D7D.title: "Polonium"
+	quest.6EB4FDD0FB061D7D.quest_desc: [
+		"Mekanism makes polonium by irradiating a nuclear waste stream. Gaia Seeds need it, and so does antimatter."
+	]
+	quest.1E89012A5F142F3A.title: "Biome Reclamation"
+	quest.1E89012A5F142F3A.quest_desc: [
+		"Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them in the wasteland. Each one turns the land around it back into grassland, chunk by chunk."
+	]
+	quest.14D4E54109CDD86B.title: "The First Meadow"
+	quest.14D4E54109CDD86B.quest_desc: [
+		"Plant a Gaia Seed by Outpost-07 and watch the first grass come back where you woke up. Tick this off when it's green."
+	]
+	quest.7EE30568D91B814B.title: "Antimatter"
+	quest.7EE30568D91B814B.quest_desc: [
+		"A Mekanism &eSupercritical Phase Shifter&r turns polonium into antimatter, a little at a time. You need four pellets."
+	]
+	quest.01C5821A12E2F254.title: "Exotic Matter"
+	quest.01C5821A12E2F254.quest_desc: [
+		"QMD: Decay's particle accelerators make the exotic cells: antihydrogen, antihelium-3 or positronium all work in the catalyst. The quest tracks antihydrogen."
+	]
+	quest.2831443FB4C46550.title: "Gaia Catalyst"
+	quest.2831443FB4C46550.quest_desc: [
+		"Four antimatter pellets and four exotic cells around a Gaia Seed."
+	]
+	quest.132339AA1C892C04.title: "Second Dawn"
+	quest.132339AA1C892C04.quest_desc: [
+		"Build the &eTerraforming Core&r around the catalyst and the Star Seed from Orion, and hand it in."
+		"The ash falls out of the sky. The sun comes up over Outpost-07."
+		"The Silent Protocol was afraid of what high-energy tech would do to Earth. You used it to bring Earth back. This is the end of Act III."
 	]
 }

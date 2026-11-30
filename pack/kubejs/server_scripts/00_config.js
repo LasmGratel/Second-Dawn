@@ -59,7 +59,9 @@ global.SD = {
       'nuclearcraftneohaul:solar_panel_basic', 'nuclearcraftneohaul:solar_panel_advanced',
       'nuclearcraftneohaul:solar_panel_du', 'nuclearcraftneohaul:solar_panel_elite',
       'pneumaticcraft:solar_compressor',
-      'unbound:solar_panel_mk1', 'unbound:solar_panel_mk2', 'unbound:solar_panel_mk3', 'unbound:solar_panel_mk4'
+      'unbound:solar_panel_mk1', 'unbound:solar_panel_mk2', 'unbound:solar_panel_mk3', 'unbound:solar_panel_mk4',
+      // Charges rocket batteries from daylight with no power input (integration guide 4.2.2)
+      'unbound:charging_station'
     ],
     salvage: {
       tool: 'seconddawn:salvage_crowbar',
@@ -72,7 +74,7 @@ global.SD = {
     }
   },
 
-  // --- Stage gates (restoration system: paused, no Act I quest changes the stage) ---
+  // --- Stage gates (restoration stages are raised by Act II and III quest rewards) ---
   stageAllowTilling: 2,
   stageWeatherCycle: 2,
   stagePassiveSpawns: 3,

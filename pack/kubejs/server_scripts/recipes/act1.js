@@ -69,6 +69,29 @@ ServerEvents.recipes(event => {
     S: 'mekanism:ingot_steel',
     L: 'minecraft:lightning_rod'
   }).id('seconddawn:signal_beacon')
-  // The core only comes from quest "Warning from Above". VERIFY in JEI that the lunar rocket recipe uses avionics.
-  event.replaceInput({ output: 'unbound:lunar_rocket' }, 'unbound:avionics', 'seconddawn:orbital_guidance_core')
+  // Lunar rocket cabin (quests-work/unbound_integration_guide.md, Fix 2). Unbound's recipe is PGP / AHA / PWP with
+  // two avionics; one becomes the Orbital Guidance Core (only quest "Warning from Above" gives one) and the leather
+  // becomes NC basic plating.
+  event.remove({ output: 'unbound:lunar_rocket' })
+  event.shaped('unbound:lunar_rocket', ['PGP', 'OHA', 'PWP'], {
+    P: 'unbound:hull_plate',
+    G: 'unbound:optical_glass',
+    O: 'seconddawn:orbital_guidance_core',
+    H: 'nuclearcraftneohaul:basic_plating',
+    A: 'unbound:avionics',
+    W: 'unbound:wiring'
+  }).id('seconddawn:lunar_rocket_gated')
+
+  // --- Earth supplies for Unbound (the wasteland has no clay disks under the corium sea, and no moss) ---
+  // Clay for Unbound's glass blend: dirt soaked in condensed water.
+  event.custom({
+    type: 'nuclearcraftneohaul:infuser_recipe',
+    fluidIngredients: [{ amount: 1000, ingredient: { fluid: 'minecraft:water' } }],
+    itemIngredients: [{ count: 1, ingredient: { item: 'minecraft:dirt' } }],
+    itemProducts: [{ count: 1, ingredient: { item: 'minecraft:clay' } }],
+    powerModifier: 1.0, radiation: 0.0, timeModifier: 1.0
+  }).id('seconddawn:fluid_infuser/clay')
+  // Moss for Unbound's hydroponic bed (and later the Gaia Seed): dirt, revived kelp and bone meal (compost the kelp).
+  event.shapeless('minecraft:moss_block', ['minecraft:dirt', 'minecraft:kelp', 'minecraft:kelp', 'minecraft:bone_meal'])
+    .id('seconddawn:moss_block')
 })

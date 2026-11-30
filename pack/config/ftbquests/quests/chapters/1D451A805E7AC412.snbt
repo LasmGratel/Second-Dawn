@@ -1,0 +1,275 @@
+{
+	id: "1D451A805E7AC412"
+	filename: "1D451A805E7AC412"
+	group: "2E58609D4800B470"
+	order_index: 3
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "0FA9A0560BEC06B6"
+			x: 0.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"70A5AEA3D18618A1"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "515264036B5C4F81"
+					type: "item"
+					item: {
+						id: "seconddawn:titan_nitrogen_cell"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "0A22D38CEFD5C9D5"
+			x: 3.0d
+			y: -3.75d
+			optional: false
+			dependencies: [
+				"0FA9A0560BEC06B6"
+				"23C60F7E9763DBA9"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "613DAE2020525067"
+					type: "item"
+					item: {
+						id: "seconddawn:bio_seeder"
+						count: 1
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "60E8D602A3501CB1"
+					type: "command"
+					command: "/restoration reach 3"
+					permission_level: 2
+				}
+				{
+					id: "6FCC8D152F26FB63"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+		{
+			id: "6EB4FDD0FB061D7D"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "00D17337F8895094"
+					type: "item"
+					item: {
+						id: "mekanism:pellet_polonium"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1E89012A5F142F3A"
+			x: 6.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"0A22D38CEFD5C9D5"
+				"6EB4FDD0FB061D7D"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1C9F036F59A84180"
+					type: "item"
+					item: {
+						id: "seconddawn:gaia_seed"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5AE86794905F3803"
+					type: "command"
+					command: "/restoration reach 4"
+					permission_level: 2
+				}
+				{
+					id: "219D72FCA4F6847F"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+		{
+			id: "14D4E54109CDD86B"
+			x: 9.0d
+			y: -1.25d
+			optional: true
+			dependencies: [
+				"1E89012A5F142F3A"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "16347E29BE968AE1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "55B3EA1C414051AE"
+					type: "command"
+					command: "/restoration bonus grant first_meadow"
+					permission_level: 2
+				}
+			]
+		}
+		{
+			id: "7EE30568D91B814B"
+			x: 3.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"6EB4FDD0FB061D7D"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "748DA72CFA2C69B0"
+					type: "item"
+					item: {
+						id: "mekanism:pellet_antimatter"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "01C5821A12E2F254"
+			x: 0.0d
+			y: 2.5d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "10511B379A47805F"
+					type: "item"
+					item: {
+						id: "qmd:cell_antihydrogen"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "2831443FB4C46550"
+			x: 9.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"1E89012A5F142F3A"
+				"7EE30568D91B814B"
+				"01C5821A12E2F254"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "55CFE43AE1055391"
+					type: "item"
+					item: {
+						id: "seconddawn:gaia_catalyst"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "132339AA1C892C04"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"2831443FB4C46550"
+				"5CC5D31F003EFBE0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "049375695C31688D"
+					type: "item"
+					item: {
+						id: "seconddawn:terraforming_core"
+						count: 1
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "41D6B1F6A6B90BA8"
+					type: "command"
+					command: "/restoration reach 5"
+					permission_level: 2
+				}
+				{
+					id: "673ED27FA4BFC6E5"
+					type: "xp"
+					xp: 5000
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1A4FE150328C7A77"
+			linked_quest: "23C60F7E9763DBA9"
+			x: -3.0d
+			y: -4.583333333333333d
+		}
+		{
+			id: "22DECA901B80DE3E"
+			linked_quest: "70A5AEA3D18618A1"
+			x: -3.0d
+			y: -2.0833333333333335d
+		}
+		{
+			id: "42C721C533DFAB28"
+			linked_quest: "5CC5D31F003EFBE0"
+			x: -3.0d
+			y: 0.41666666666666663d
+		}
+	]
+	autofocus_id: "0FA9A0560BEC06B6"
+}

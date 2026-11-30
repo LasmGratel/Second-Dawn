@@ -1,0 +1,217 @@
+{
+  "key": "lunar-frontier",
+  "name": "Lunar Frontier",
+  "description": "Act II · Chapter 4 (32-42 h): mine the Moon, beat its guardian and build the interplanetary rocket.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "regolith",
+      "title": "Grey Harvest",
+      "description": [
+        "The Moon is your quarry now. Regolith is the ground itself. &eIlmenite&r ore smelts into titanium, and &eSelenite&r ore gives shards.",
+        "Regolith matters later: the Fuel Plant turns 4 of it into one canister of Helium-3."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:moon_regolith",
+          "count": 64,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:raw_ilmenite",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:selenite_shard",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "key": "titanium",
+      "title": "Lunar Titanium",
+      "description": [
+        "Titanium is lighter and stronger than anything you could make on Earth."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:titanium_ingot",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "regolith"
+      ]
+    },
+    {
+      "key": "lunarians",
+      "title": "The Lunarians",
+      "description": [
+        "You're not alone up here. The &eLunarians&r trade with anyone who helps them. Take contracts from their Order Board and run errands for their Elders.",
+        "Trust grows in steps: Acquainted (60), Friend (180), Kin (420), Sworn (720). It brings dungeon maps, discounts, vault keys and, eventually, crew for your station."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "regolith"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "colossus",
+      "title": "The Selenite Colossus",
+      "description": [
+        "Something old guards the selenite fields. Its &eSelenite Heart&r is the core of the interplanetary rocket's cabin."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:selenite_colossus",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "titanium"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "key": "reflector",
+      "title": "Reflector Telescope",
+      "description": [
+        "The refractor only reaches the Moon and Mars. A &eReflector Telescope&r zooms 3×: Taurus, Gemini and Leo, and the planets out to Jupiter, Venus included. Hints cost 3 Stardust."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:reflector_telescope",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "titanium"
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "New Targets",
+      "description": [
+        "Focus on &cMars&r and &6Venus&r so they appear on the star map. Tick this off when both are charted."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "reflector"
+      ]
+    },
+    {
+      "key": "navigation",
+      "title": "Navigation Crystal",
+      "description": [
+        "Beyond the Moon, a rocket needs a &eNavigation Crystal&r: 4 Stardust, 4 gold and a moonstone."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:navigation_crystal",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "regolith"
+      ]
+    },
+    {
+      "key": "heat-shields",
+      "title": "Re-entry",
+      "description": [
+        "Mars and Venus have air, and air burns. The interplanetary rocket needs heat shields (two in the cabin, one in the stack) and six boosters."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:heat_shield",
+          "count": 3,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:booster",
+          "count": 6,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:fuel_tank",
+          "count": 3,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "titanium"
+      ]
+    },
+    {
+      "key": "interplanetary",
+      "title": "Interplanetary Rocket",
+      "description": [
+        "Stack on the centre plate: engine, three fuel tanks, heat shield, instrument bay, cabin, nose cone. Put two stacks of three boosters on opposite sides of the stack and fins on the other two sides.",
+        "It burns 20 canisters of rocket fuel and has three module slots. Mars costs 8 each way, Venus 7.",
+        "In this world the cabin needs NuclearCraft advanced plating instead of hull plates."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:interplanetary_rocket",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "colossus",
+        "targets",
+        "navigation",
+        "heat-shields"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    }
+  ],
+  "entry": "regolith"
+}

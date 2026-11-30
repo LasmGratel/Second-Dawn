@@ -1,0 +1,311 @@
+{
+  "key": "red-dust",
+  "name": "Red Dust, Acid Clouds",
+  "description": "Act II · Chapter 5 (42-55 h): Mars and Venus, their guardians, and a fusion-driven heavy rocket.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "mars-landing",
+      "title": "Red Dust",
+      "description": [
+        "Mars: 0.38 G, dust storms, and nights cold enough to need the suit heater. The Martians live here."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:mars"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "key": "mars-resources",
+      "title": "Salts and Dry Ice",
+      "description": [
+        "&ePerchlorate salt&r makes oxygen candles and the Martian oxidizer. &eDry ice&r lines helium tanks."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:perchlorate_salt",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:dry_ice",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "mars-landing"
+      ]
+    },
+    {
+      "key": "tyrant",
+      "title": "The Hematite Tyrant",
+      "description": [
+        "Mars has a guardian too. Its &eHematite Heart&r goes into the heavy rocket's cabin."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:hematite_tyrant",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "mars-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "key": "acid-gear",
+      "title": "Acid-Proof",
+      "description": [
+        "Venus rains acid, and it's hot enough to cook you. Fit a &eSuit Coating&r (acid) next to the cooler. An &eAcid Scrubber&r keeps a sealed room clean."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:suit_coating",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:acid_scrubber_mk1",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "mars-landing"
+      ]
+    },
+    {
+      "key": "venus-landing",
+      "title": "Under the Acid Clouds",
+      "description": [
+        "Venus: acid, heat and fast lava. The Cloud Dwellers live above it all."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:venus"
+        }
+      ],
+      "dependencies": [
+        "acid-gear"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "key": "venus-resources",
+      "title": "Venusian Minerals",
+      "description": [
+        "Galena is lead ore, brimstone is sulfur, bismuth grows in crystals. &eMetal frost&r goes into fusion coils."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:sulfur",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:raw_galena",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:bismuth_crystal",
+          "count": 8,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:metal_frost",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "venus-landing"
+      ]
+    },
+    {
+      "key": "matriarch",
+      "title": "The Acid Matriarch",
+      "description": [
+        "The Matriarch rules the acid seas. Her &eCaustic Heart&r is the other half of the heavy rocket's cabin."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:acid_matriarch",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "venus-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ]
+    },
+    {
+      "key": "helium-3",
+      "title": "Helium-3",
+      "description": [
+        "Fusion rockets burn Helium-3. The Fuel Plant makes one canister from 4 Moon regolith. The heavy rocket holds 28; start the stockpile at Tranquility Base."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:helium_canister",
+          "count": 28,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "cryo",
+      "title": "Helium Tanks",
+      "description": [
+        "Helium-3 has to stay cold. Line tanks with dry ice: 6 cryo linings and 2 fuel tanks make 2 helium tanks."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:cryo_lining",
+          "count": 6,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:helium_tank",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "mars-resources"
+      ]
+    },
+    {
+      "key": "fusion",
+      "title": "Fusion Engine",
+      "description": [
+        "A fusion engine needs fusion coils, made with metal frost from Venus."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:fusion_coil",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:fusion_engine",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "venus-resources"
+      ]
+    },
+    {
+      "key": "heavy-parts",
+      "title": "Heavy Lift",
+      "description": [
+        "The heavy rocket stands on a 5 × 5 pad, so widen yours. It carries four stacks of four boosters, one on each side."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:launch_pad",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:booster",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:rocket_hull",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:heat_shield",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "mars-landing"
+      ]
+    },
+    {
+      "key": "heavy-rocket",
+      "title": "Heavy Rocket",
+      "description": [
+        "Stack: fusion engine, four helium tanks, heat shield, two instrument bays, cabin, nose cone, with a booster stack on every side.",
+        "It burns 28 canisters of Helium-3 and has four module slots. Mercury costs 10 each way, Jupiter 12.",
+        "In this world the cabin needs NuclearCraft elite plating instead of hull plates."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:heavy_rocket",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "tyrant",
+        "matriarch",
+        "helium-3",
+        "cryo",
+        "fusion",
+        "heavy-parts"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 800
+        }
+      ]
+    }
+  ],
+  "entry": "mars-landing"
+}

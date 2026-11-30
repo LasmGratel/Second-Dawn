@@ -1,0 +1,389 @@
+{
+  "key": "giants",
+  "name": "The Giants",
+  "description": "Act III · Chapter 8 (75-92 h): Jupiter, the deep-space rocket, and the ice and gas giants beyond.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "jupiter-gear",
+      "title": "Antigravity",
+      "description": [
+        "Jupiter pulls at 2.5 G and has no ground, only cloud. An &eAntigravity&r suit module (1 ⚡/tick) makes it survivable."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:suit_antigrav",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "starward/orbital-station"
+      ]
+    },
+    {
+      "key": "jupiter-landing",
+      "title": "The Storm Giant",
+      "description": [
+        "Land in Jupiter's clouds. Lightning, cold, and the Belt Riders."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:jupiter"
+        }
+      ],
+      "dependencies": [
+        "jupiter-gear"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "key": "leviathan",
+      "title": "Spot Leviathan",
+      "description": [
+        "Something lives in the Great Red Spot. Its &eStorm Heart&r goes into the deep-space rocket's cabin."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:spot_leviathan",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "jupiter-landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "key": "astrograph",
+      "title": "Astrograph",
+      "description": [
+        "The outer planets are too dim for a reflector. Build an &eAstrograph&r: a telescope pier in the middle of a 3 × 3 base of observatory plating. 4.5× zoom; hints cost 4 Stardust."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:astrograph",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:observatory_plating",
+          "count": 9,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:telescope_pier",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "giants-sighted",
+      "title": "The Outer Planets",
+      "description": [
+        "Focus on Saturn, Uranus and Neptune so they appear on the star map. Tick this off when all three are charted."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "astrograph"
+      ]
+    },
+    {
+      "key": "deep-parts",
+      "title": "Deep-Space Stack",
+      "description": [
+        "The deep-space rocket is five rockets in one. Centre: fusion engine, five helium tanks, heat shield, two habitat modules, instrument bay, cabin, nose cone. Each corner: fusion engine, three helium tanks, heat shield."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:fusion_engine",
+          "count": 5,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:helium_tank",
+          "count": 17,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:heat_shield",
+          "count": 5,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:habitat_module",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:reactor_shielding",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "giants-sighted"
+      ]
+    },
+    {
+      "key": "deep-space-rocket",
+      "title": "Deep-Space Rocket",
+      "description": [
+        "It burns 40 canisters of Helium-3 and has six module slots. Saturn costs 14 each way, Uranus 16, Neptune 18.",
+        "In this world the cabin needs Mekanism ultimate control circuits instead of avionics."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:deep_space_rocket",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:helium_canister",
+          "count": 40,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "deep-parts",
+        "leviathan"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "key": "saturn",
+      "title": "The Ringed World",
+      "description": [
+        "Saturn: a gas giant, a little over 1 G, and very cold. The Ring Keepers live here."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:saturn"
+        }
+      ],
+      "dependencies": [
+        "deep-space-rocket"
+      ]
+    },
+    {
+      "key": "sovereign",
+      "title": "The Hexagon Sovereign",
+      "description": [
+        "Saturn's north pole has a hexagon-shaped storm, and something rules it."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:hexagon_sovereign",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "saturn"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1200
+        }
+      ]
+    },
+    {
+      "key": "titan",
+      "title": "Titan",
+      "description": [
+        "Take the starship from Saturn's orbit down to &6Titan&r: orange haze and seas of liquid methane."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:titan"
+        }
+      ],
+      "dependencies": [
+        "saturn"
+      ]
+    },
+    {
+      "key": "titan-resources",
+      "title": "Methane and Nitrogen",
+      "description": [
+        "Titan's ices hold the nitrogen Earth's new biosphere will need."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:methane_crystal",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:titan_ice",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "titan"
+      ]
+    },
+    {
+      "key": "uranus",
+      "title": "The Tilted Giant",
+      "description": [
+        "Uranus: an ice giant, extreme cold. The Frostwalkers live here."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:uranus"
+        }
+      ],
+      "dependencies": [
+        "deep-space-rocket"
+      ]
+    },
+    {
+      "key": "monarch",
+      "title": "The Cryo Monarch",
+      "description": [
+        "The cold has a ruler."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:cryo_monarch",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "uranus"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1200
+        }
+      ]
+    },
+    {
+      "key": "neptune",
+      "title": "The Windy Giant",
+      "description": [
+        "Neptune: the strongest winds in the system, extreme cold, a bit over 1 G. The Windbearers live here."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:neptune"
+        }
+      ],
+      "dependencies": [
+        "deep-space-rocket"
+      ]
+    },
+    {
+      "key": "gale",
+      "title": "The Abyssal Gale",
+      "description": [
+        "Neptune's storm has a mind of its own."
+      ],
+      "objectives": [
+        {
+          "type": "kill",
+          "entity": "unbound:abyssal_gale",
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "neptune"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1200
+        }
+      ]
+    },
+    {
+      "key": "black-diamond",
+      "title": "Black Diamonds",
+      "description": [
+        "Neptune's black diamond ore needs a diamond pickaxe. The Bio-Seeder needs two."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:black_diamond",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "neptune"
+      ]
+    },
+    {
+      "key": "outer-charted",
+      "title": "The Outer Dark, Charted",
+      "description": [
+        "Every planet in the system has been walked, or at least flown through. Tick this off and start listening beyond them."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "sovereign",
+        "titan-resources",
+        "monarch",
+        "gale",
+        "black-diamond"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ]
+    }
+  ],
+  "entry": "jupiter-gear"
+}

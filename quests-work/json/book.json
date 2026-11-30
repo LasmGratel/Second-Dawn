@@ -2,7 +2,7 @@
   "title": "Second Dawn",
   "minecraftVersion": "1.21.1",
   "locale": "en_us",
-  "description": "Act I: escape the wasteland and settle the Sea of Tranquility.",
+  "description": "Escape the wasteland, settle the planets, and bring Earth back.",
   "groups": [
     {
       "key": "act-1",
@@ -12,6 +12,28 @@
         "01-the-last-shelter.json",
         "02-lifeline.json",
         "03-exodus.json"
+      ]
+    },
+    {
+      "key": "act-2",
+      "title": "Act II: The Inner Worlds",
+      "description": "From Tranquility Base to Mars, Venus and Mercury: a starship, an orbital station, and Earth's air and rain back.",
+      "chapters": [
+        "04-lunar-frontier.json",
+        "05-red-dust.json",
+        "06-starward.json",
+        "07-air-and-rain.json"
+      ]
+    },
+    {
+      "key": "act-3",
+      "title": "Act III: Second Dawn",
+      "description": "The giants, a second Earth, the first jump to another star, and the end of the long winter.",
+      "chapters": [
+        "08-the-giants.json",
+        "09-thalassia.json",
+        "10-threshold.json",
+        "11-second-dawn.json"
       ]
     }
   ]

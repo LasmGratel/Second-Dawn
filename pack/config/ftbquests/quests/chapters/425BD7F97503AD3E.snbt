@@ -1,0 +1,275 @@
+{
+	id: "425BD7F97503AD3E"
+	filename: "425BD7F97503AD3E"
+	group: "2E58609D4800B470"
+	order_index: 2
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "6DB5D93FF1E64FBE"
+			x: 0.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"1195CB1860517016"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2C1ABF6E66207E5E"
+					type: "item"
+					item: {
+						id: "unbound:ship_module_jump_1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "0BDF9734E68BBD45"
+			x: 3.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"6DB5D93FF1E64FBE"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2204AFD922003618"
+					type: "dimension"
+					dimension: "unbound:pluto"
+				}
+			]
+			rewards: [
+				{
+					id: "695146659D34104D"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "6EA634A7F0593E07"
+			x: 6.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"0BDF9734E68BBD45"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "00F4A6A08B4EA0BC"
+					type: "kill"
+					entity: "unbound:gatekeeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6211AA612A7A928F"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+		{
+			id: "2D6897273021945D"
+			x: 6.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"0BDF9734E68BBD45"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6319D2AC0B0DE39D"
+					type: "item"
+					item: {
+						id: "unbound:heart_ice"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "32C00AA11DC4AE33"
+			x: 3.0d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"6DB5D93FF1E64FBE"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "748AC1F9F9074305"
+					type: "dimension"
+					dimension: "unbound:wanderer"
+				}
+			]
+			rewards: [
+				{
+					id: "42C3EE721A4DC205"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+		{
+			id: "1E813408B39C80C2"
+			x: 0.0d
+			y: 1.25d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "08707FA45BD9FD8B"
+					type: "item"
+					item: {
+						id: "unbound:graviscope"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "07E82DCA8357A84A"
+					type: "item"
+					item: {
+						id: "unbound:gravity_pylon"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1B531B7238EDB410"
+			x: 3.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"1E813408B39C80C2"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2FC45DB8E68064AD"
+					type: "item"
+					item: {
+						id: "unbound:hawking_spark"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1345B93BA2B9B7A7"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"6EA634A7F0593E07"
+				"2D6897273021945D"
+				"1B531B7238EDB410"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "72DA83792EB3EDE8"
+					type: "item"
+					item: {
+						id: "unbound:ship_module_star_drive_1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "75CA61CEFA0EF6BB"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+		{
+			id: "110B18A48E99516E"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"1345B93BA2B9B7A7"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "51631FDF41C5D36E"
+					type: "dimension"
+					dimension: "unbound:interstellar"
+				}
+			]
+			rewards: [
+				{
+					id: "43E158BC6A739988"
+					type: "xp"
+					xp: 2000
+				}
+			]
+		}
+		{
+			id: "5CC5D31F003EFBE0"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"110B18A48E99516E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0753E3DE3B764228"
+					type: "item"
+					item: {
+						id: "unbound:star_seed"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2C89146C0C492E7A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1101454AA784A354"
+			linked_quest: "1195CB1860517016"
+			x: -3.0d
+			y: -1.25d
+		}
+	]
+	autofocus_id: "6DB5D93FF1E64FBE"
+}

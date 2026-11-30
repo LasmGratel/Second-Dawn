@@ -1,0 +1,225 @@
+{
+  "key": "air-and-rain",
+  "name": "Air and Rain",
+  "description": "Act II · Chapter 7 (alongside 4-6): the first two restoration projects give Earth back its air and its rain.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "satellites",
+      "title": "Fallen Satellites",
+      "description": [
+        "The Silent Protocol kept hundreds of satellites up. The dead ones fell on the Moon and Mars: look for sky-stone craters.",
+        "Their cores still hold &eInscriber presses&r, and the craters grow &eCertus Quartz&r. This is Applied Energistics tech, and Earth has none of it."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "ae2:sky_stone_block",
+          "count": 8,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "ae2:certus_quartz_crystal",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "lunar-frontier/regolith"
+      ],
+      "start": true
+    },
+    {
+      "key": "processors",
+      "title": "Salvaged Logic",
+      "description": [
+        "Press &eEngineering Processors&r in an Inscriber. The atmospheric processor needs two."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "ae2:inscriber",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "ae2:engineering_processor",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "satellites"
+      ]
+    },
+    {
+      "key": "filter-matrix",
+      "title": "Lunar Filter Matrix",
+      "description": [
+        "Restoration project 1, part 1: lunar minerals, HDPE sheet and IE electronics make a filter that can scrub a planet's air."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:lunar_filter_matrix",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "lunar-frontier/regolith"
+      ],
+      "start": true
+    },
+    {
+      "key": "oxidizer",
+      "title": "Martian Oxidizer Core",
+      "description": [
+        "Restoration project 1, part 2: Martian salts split oxygen out of the ash."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:martian_oxidizer_core",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "red-dust/mars-resources"
+      ],
+      "start": true
+    },
+    {
+      "key": "stage-1",
+      "title": "Breathable Air",
+      "description": [
+        "Build the &eAtmospheric Processor Array&r and hand it in. Earth's air stops burning: no more poison or hunger under open sky.",
+        "The ash is still there, and so is the radiation. But you can walk outside without a mask."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:atmospheric_processor_array",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "dependencies": [
+        "filter-matrix",
+        "oxidizer",
+        "processors"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration reach 1",
+          "permissionLevel": 2
+        },
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    },
+    {
+      "key": "neutralizer",
+      "title": "Acid Neutralizer",
+      "description": [
+        "Restoration project 2, part 1: Venusian minerals neutralize the acid in Earth's clouds. Now that the air is clean, the rain has to be."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:acid_neutralizer",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "stage-1"
+      ]
+    },
+    {
+      "key": "europa",
+      "title": "Europa",
+      "description": [
+        "Fly the starship to Jupiter's orbit and land on &bEuropa&r. Under its ice there's an ocean, and the water doesn't boil away."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:europa"
+        }
+      ],
+      "dependencies": [
+        "starward/space"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "europa-core",
+      "title": "Europan Ice Core",
+      "description": [
+        "Restoration project 2, part 2: Europan ice holds clean water and the seed of a weather system."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:europa_ice",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "seconddawn:europan_ice_core",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "europa"
+      ]
+    },
+    {
+      "key": "stage-2",
+      "title": "Rain",
+      "description": [
+        "Build the &eHydro-Condenser&r and hand it in. Weather comes back to Earth: clouds, rain, and soil that takes a hoe again.",
+        "This is the end of Act II."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:hydro_condenser",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "dependencies": [
+        "stage-1",
+        "neutralizer",
+        "europa-core"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration reach 2",
+          "permissionLevel": 2
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+	id: "49864BD0630F9EBA"
+	filename: "49864BD0630F9EBA"
+	group: "2E58609D4800B470"
+	order_index: 1
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "0BBD7E8C24BF7D29"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"7CD4E05A58B03081"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1F02271123E15041"
+					type: "item"
+					item: {
+						id: "unbound:radio_receiver"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "2D7A15D30275F3EB"
+					type: "item"
+					item: {
+						id: "unbound:radio_mast"
+						count: 1
+					}
+					count: 3L
+					consume_items: false
+				}
+				{
+					id: "18E8444DBFEB6B45"
+					type: "item"
+					item: {
+						id: "unbound:radio_dish"
+						count: 1
+					}
+					count: 48L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1505BC1D7D093F55"
+			x: 3.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"0BBD7E8C24BF7D29"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6A4F5D72059C2043"
+					type: "checkmark"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "23C60F7E9763DBA9"
+			x: 6.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"1505BC1D7D093F55"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "4C9CAB4FB2312F25"
+					type: "dimension"
+					dimension: "unbound:thalassia"
+				}
+			]
+			rewards: [
+				{
+					id: "6BB9C59B5405C6A9"
+					type: "xp"
+					xp: 1500
+				}
+			]
+		}
+		{
+			id: "4AD9BEED5BF47F33"
+			x: 9.0d
+			y: -1.25d
+			optional: true
+			dependencies: [
+				"23C60F7E9763DBA9"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1A9780AE1139E861"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2CEDCAF16C3AE2C6"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "63575841A8EB49BD"
+			x: 12.0d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"4AD9BEED5BF47F33"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "67B29F18B0CEE88C"
+					type: "item"
+					item: {
+						id: "unbound:crew_contract"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "216EA11B64134D0D"
+					type: "command"
+					command: "/restoration bonus grant thalassian_crew"
+					permission_level: 2
+				}
+			]
+		}
+		{
+			id: "1195CB1860517016"
+			x: 9.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"23C60F7E9763DBA9"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0E621710D4B7E02A"
+					type: "item"
+					item: {
+						id: "seconddawn:thalassian_biosample"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3939088D089ED7D6"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "201B567A39592CB9"
+			linked_quest: "7CD4E05A58B03081"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "0BBD7E8C24BF7D29"
+}

@@ -8,7 +8,7 @@
 		{
 			id: "4CA852E56FDA42F0"
 			x: 0.0d
-			y: 1.25d
+			y: -3.75d
 			optional: false
 			dependencies: [
 				"179A8BCACD81976D"
@@ -31,7 +31,7 @@
 		{
 			id: "7841F427E2443717"
 			x: 0.0d
-			y: -3.75d
+			y: 3.75d
 			optional: false
 			dependencies: []
 			dependency_requirement: "all_completed"
@@ -52,7 +52,7 @@
 		{
 			id: "6C979357D319D6E3"
 			x: 3.0d
-			y: -3.75d
+			y: 5.0d
 			optional: false
 			dependencies: [
 				"7841F427E2443717"
@@ -95,7 +95,7 @@
 		{
 			id: "61742B05201C4B35"
 			x: 6.0d
-			y: -2.5d
+			y: 3.75d
 			optional: false
 			dependencies: [
 				"6C979357D319D6E3"
@@ -147,9 +147,32 @@
 			rewards: []
 		}
 		{
+			id: "2D4EE021D57AC753"
+			x: 3.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"4CA852E56FDA42F0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "050632482568080D"
+					type: "item"
+					item: {
+						id: "industrialforegoing:water_condensator"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
 			id: "33C1055BF4E38402"
 			x: 3.0d
-			y: 1.25d
+			y: -5.0d
 			optional: false
 			dependencies: [
 				"4CA852E56FDA42F0"
@@ -191,11 +214,12 @@
 		}
 		{
 			id: "6CB3307194669DFE"
-			x: 3.0d
+			x: 6.0d
 			y: -1.25d
 			optional: false
 			dependencies: [
 				"68A044618097D331"
+				"2D4EE021D57AC753"
 			]
 			dependency_requirement: "all_completed"
 			tasks: [
@@ -224,8 +248,8 @@
 		}
 		{
 			id: "47310770BEB8AF71"
-			x: 6.0d
-			y: 0.0d
+			x: 9.0d
+			y: -2.5d
 			optional: false
 			dependencies: [
 				"6CB3307194669DFE"
@@ -269,7 +293,7 @@
 		{
 			id: "4C3FC7E9E9E76C78"
 			x: 0.0d
-			y: 3.75d
+			y: 1.25d
 			optional: false
 			dependencies: []
 			dependency_requirement: "all_completed"
@@ -290,11 +314,12 @@
 		{
 			id: "4772BC30D9F0A612"
 			x: 6.0d
-			y: 2.5d
+			y: 1.25d
 			optional: false
 			dependencies: [
 				"4C3FC7E9E9E76C78"
 				"33C1055BF4E38402"
+				"2D4EE021D57AC753"
 			]
 			dependency_requirement: "all_completed"
 			tasks: [
@@ -314,7 +339,7 @@
 		{
 			id: "14B134B726A37908"
 			x: 9.0d
-			y: 2.5d
+			y: 0.0d
 			optional: false
 			dependencies: [
 				"4772BC30D9F0A612"
@@ -390,7 +415,7 @@
 			id: "0AEAFA6C77F66A4B"
 			linked_quest: "179A8BCACD81976D"
 			x: -3.0d
-			y: 1.25d
+			y: -3.75d
 		}
 	]
 	autofocus_id: "4CA852E56FDA42F0"

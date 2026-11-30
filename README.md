@@ -1,22 +1,25 @@
 # Second Dawn (working title)
 
-A NeoForge 1.21.1 wasteland-survival modpack. **Act I** (built): wake in Outpost-07 on a dead Earth, scavenge the
-ruins, build a RadAway lifeline with NuclearCraft Neohaul, Industrial Foregoing and IE, industrialize with Mekanism, and
-leave with **Unbound** to make the Moon your new main base. Later acts are not designed yet. Quests use FTB Quests.
+A NeoForge 1.21.1 wasteland-survival modpack in three acts. **Act I**: wake in Outpost-07 on a dead Earth, scavenge
+the ruins, build a RadAway lifeline with NuclearCraft Neohaul, Industrial Foregoing and IE, industrialize with Mekanism,
+and leave with **Unbound** to make the Moon your new main base. **Act II**: Mars, Venus, Mercury, a starship and an
+orbital station; Earth gets its air and rain back. **Act III**: the giants, Thalassia, the stars, and Earth reborn.
+Quests use FTB Quests.
 
 Design: [docs/DESIGN.md](docs/DESIGN.md) · quest book design: [quests-work/design.md](quests-work/design.md)
 
 ## Layout
 ```
 pack/                         packwiz root (everything that ships)
-  kubejs/startup_scripts/       act1.js (Act I items/blocks), items.js (restoration items, paused)
-  kubejs/server_scripts/        00_config.js (tunables), act1/, hazards/, recipes/, restoration/ (paused), tags.js
+  kubejs/startup_scripts/       act1.js (Act I items/blocks), items.js (restoration project items)
+  kubejs/server_scripts/        00_config.js (tunables), act1/, hazards/, recipes/, restoration/, tags.js
   kubejs/data/                  world preset, biome modifiers (ores, feature removal), loot tables, scrap piles, intro cutscene,
                                 structure/outpost_07.nbt.md (build spec for the spawn shelter)
   kubejs/assets/seconddawn/     lang + placeholder textures
   config/ftbquests/quests/      GENERATED quest book (do not hand-edit; see below)
 quests-work/                  quest book source (ftb-quests skill workflow)
   design.md, chapters/*.md      design docs
+  unbound_integration_guide.md  Unbound 0.17 reference: every Unbound quest step follows it
   json/book.json, json/*.json   authoring source of truth
   id-map.json                   stable FTB IDs (keep it, or player progress breaks)
 tools/
@@ -44,7 +47,7 @@ Uses the `ftb-quests` skill (`.claude/skills/ftb-quests`; helper deps: `npm inst
    ```sh
    cd .claude/skills/ftb-quests
    node ftbquests-helper/convert.mjs ../../../quests-work/json/book.json --out ../../../quests-work/generated/run-N/ftbquests \
-        --version 1.21.1 --preview ../../../quests-work/layout-act1.svg
+        --version 1.21.1 --preview ../../../quests-work/layout-acts.svg
    node ftbquests-helper/validate.mjs ../../../quests-work/generated/run-N/ftbquests --version 1.21.1
    rm -rf ../../../pack/config/ftbquests/quests && cp -r ../../../quests-work/generated/run-N/ftbquests/quests ../../../pack/config/ftbquests/
    ```
@@ -52,7 +55,7 @@ In game: `/ftbquests reload`. If the "Awakening in the Ash" quest ID ever change
 `global.SD.act1.intro.awakeningQuestId` in `00_config.js` (look it up in `id-map.json`).
 
 ## Admin and testing commands
-The restoration system is paused (no Act I quest uses it), but its commands still work for testing.
+Quest rewards in Acts II and III raise the restoration stage. The commands also work for testing.
 | Command | Effect |
 |---|---|
 | `/restoration` | Show the current stage |

@@ -1,0 +1,213 @@
+{
+  "key": "second-dawn",
+  "name": "Second Dawn",
+  "description": "Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land and bring Earth back.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "nitrogen-cell",
+      "title": "Titan Nitrogen Cell",
+      "description": [
+        "Restoration project 3, part 1: Titan's nitrogen, sealed in elite plating."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:titan_nitrogen_cell",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "giants/titan-resources"
+      ],
+      "start": true
+    },
+    {
+      "key": "stage-3",
+      "title": "Biosphere Seeding",
+      "description": [
+        "Build the &eBio-Seeder&r from the nitrogen cell, Thalassian biosamples, Neptune's black diamonds and atomic alloy, and hand it in.",
+        "Earth can hold life again: animals come back wherever there's living land for them."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:bio_seeder",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "dependencies": [
+        "nitrogen-cell",
+        "thalassia/thalassia-landing"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration reach 3",
+          "permissionLevel": 2
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "key": "polonium",
+      "title": "Polonium",
+      "description": [
+        "Mekanism makes polonium by irradiating a nuclear waste stream. Gaia Seeds need it, and so does antimatter."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "mekanism:pellet_polonium",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "gaia-seeds",
+      "title": "Biome Reclamation",
+      "description": [
+        "Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them in the wasteland. Each one turns the land around it back into grassland, chunk by chunk."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:gaia_seed",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "stage-3",
+        "polonium"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration reach 4",
+          "permissionLevel": 2
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ]
+    },
+    {
+      "key": "first-meadow",
+      "title": "The First Meadow",
+      "description": [
+        "Plant a Gaia Seed by Outpost-07 and watch the first grass come back where you woke up. Tick this off when it's green."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "gaia-seeds"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration bonus grant first_meadow",
+          "permissionLevel": 2
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "antimatter",
+      "title": "Antimatter",
+      "description": [
+        "A Mekanism &eSupercritical Phase Shifter&r turns polonium into antimatter, a little at a time. You need four pellets."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "mekanism:pellet_antimatter",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "polonium"
+      ]
+    },
+    {
+      "key": "exotic",
+      "title": "Exotic Matter",
+      "description": [
+        "QMD: Decay's particle accelerators make the exotic cells: antihydrogen, antihelium-3 or positronium all work in the catalyst. The quest tracks antihydrogen."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "qmd:cell_antihydrogen",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "catalyst",
+      "title": "Gaia Catalyst",
+      "description": [
+        "Four antimatter pellets and four exotic cells around a Gaia Seed."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:gaia_catalyst",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "gaia-seeds",
+        "antimatter",
+        "exotic"
+      ]
+    },
+    {
+      "key": "stage-5",
+      "title": "Second Dawn",
+      "description": [
+        "Build the &eTerraforming Core&r around the catalyst and the Star Seed from Orion, and hand it in.",
+        "The ash falls out of the sky. The sun comes up over Outpost-07.",
+        "The Silent Protocol was afraid of what high-energy tech would do to Earth. You used it to bring Earth back. This is the end of Act III."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:terraforming_core",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "dependencies": [
+        "catalyst",
+        "threshold/star-seed"
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "/restoration reach 5",
+          "permissionLevel": 2
+        },
+        {
+          "type": "xp",
+          "amount": 5000
+        }
+      ]
+    }
+  ]
+}

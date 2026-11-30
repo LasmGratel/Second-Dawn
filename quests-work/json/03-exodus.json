@@ -1,14 +1,15 @@
 {
   "key": "exodus",
   "name": "Heavy Industry & Exodus",
-  "description": "Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon.",
+  "description": "Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to the Moon.",
   "kind": "progression",
   "quests": [
     {
       "key": "backbone",
       "title": "Industrial Backbone",
       "description": [
-        "RTGs can't run aerospace manufacturing. Mekanism can: an Enrichment Chamber doubles your ore, a Metallurgic Infuser makes steel."
+        "RTGs can't run aerospace manufacturing. Mekanism can: an Enrichment Chamber doubles your ore, a Metallurgic Infuser makes steel.",
+        "Steel matters for space: every Unbound &eHull Plate&r is pressed from IE steel plates in this world."
       ],
       "objectives": [
         {
@@ -59,7 +60,7 @@
       "key": "fission",
       "title": "Splitting the Atom",
       "description": [
-        "Rocket fuel and high-tier alloys need megawatts. Build a small NuclearCraft solid-fuel fission reactor and make its first LEU-235 oxide fuel.",
+        "High-tier alloys and rocket parts need megawatts. Build a small NuclearCraft solid-fuel fission reactor and make its first LEU-235 oxide fuel.",
         "Watch your heat: this planet has already had one meltdown."
       ],
       "objectives": [
@@ -91,7 +92,8 @@
       "title": "Warning from Above",
       "description": [
         "Your reactor's neutron signature reached an orbital satellite. Incoming transmission from &cThe Silent Protocol&r: shut it down, or be shut down.",
-        "Build a &eSignal Beacon&r and answer them. &7(The Orbital Enforcer fight isn't in yet. For now, hand in the beacon to receive its Orbital Guidance Core.)&r"
+        "Build a &eSignal Beacon&r and answer them. The Orbital Enforcer carries an &eOrbital Guidance Core&r with decrypted trajectory keys; the lunar rocket's cabin can't be built without it.",
+        "&7(The Orbital Enforcer fight isn't in yet. For now, hand in the beacon to receive the core.)&r"
       ],
       "objectives": [
         {
@@ -113,10 +115,52 @@
       ]
     },
     {
+      "key": "star-journal",
+      "title": "The Star Journal",
+      "description": [
+        "Unbound's guide is the &eStar Journal&r (a book and lapis). It explains every instrument, rocket and world, and it's where you'll read up on anything this book only mentions.",
+        "One rule shapes everything: you can only fly to worlds you have discovered yourself."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:star_journal",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "start": true
+    },
+    {
+      "key": "optics",
+      "title": "Grinding Glass",
+      "description": [
+        "Telescopes need real optics. Mix a &eGlass Blend&r from sand, amethyst and clay, smelt it into &eOptical Glass&r, ring it into a lens blank and polish it with grinding paste and wool.",
+        "None of it lies on the surface here: crush gravel into sand in a Mekanism Crusher, find amethyst geodes deep underground, make clay from dirt and water in a Fluid Infuser, and pull wool out of wreck seats with the crowbar."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:optical_glass",
+          "count": 4,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:polished_lens",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "star-journal"
+      ]
+    },
+    {
       "key": "telescope",
       "title": "Eyes on the Sky",
       "description": [
-        "In Unbound you can only fly to worlds you've found through a telescope. Even before the factories are up, find the Moon through the ash on a clear night."
+        "Build a &eRefractor Telescope&r. It needs a clear view of the night sky: no blocks above it, though glass is fine."
       ],
       "objectives": [
         {
@@ -126,13 +170,32 @@
           "consume": false
         }
       ],
-      "start": true
+      "dependencies": [
+        "optics"
+      ]
+    },
+    {
+      "key": "moon-sighted",
+      "title": "First Light",
+      "description": [
+        "On a clear night, connect the bright constellations (Ursa Major, Scorpius, Orion), then hold attack on the Moon for about a second and a half to focus on it. Hints cost 2 Stardust.",
+        "Until you've focused on the Moon, it isn't on your rocket's star map. Tick this off once it is."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "telescope"
+      ]
     },
     {
       "key": "propellant",
       "title": "Propellant",
       "description": [
-        "The Fuel Plant fills canisters with rocket fuel."
+        "The &eFuel Plant&r needs no power: 2 coal or charcoal make 1 fuel canister in 10 seconds (a coal block counts as 9).",
+        "The lunar rocket holds 10 canisters. The Moon costs 4 each way, so 8 gets you there and back."
       ],
       "objectives": [
         {
@@ -144,44 +207,46 @@
         {
           "type": "item",
           "item": "unbound:fuel_canister",
-          "count": 8,
+          "count": 10,
           "consume": false
         }
       ],
       "dependencies": [
-        "telescope",
-        "fission"
+        "backbone"
       ]
     },
     {
       "key": "charging",
-      "title": "Charging Station",
+      "title": "Charged Batteries",
       "description": [
-        "Every flight drains a rocket battery."
+        "Every launch uses up one &eCharged Battery&r (8,000 ⚡).",
+        "Unbound's Charging Station runs on daylight, and under the ash it can't even be placed. Charge batteries in a &eBattery Block&r instead. Unbound machines take FE straight from your Mekanism, IE or NC cables (1 ⚡ = 1 FE). Bring a second battery for the trip home."
       ],
       "objectives": [
-        {
-          "type": "item",
-          "item": "unbound:charging_station",
-          "count": 1,
-          "consume": false
-        },
         {
           "type": "item",
           "item": "unbound:battery_mk1",
           "count": 1,
           "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:charged_battery",
+          "count": 2,
+          "consume": false
         }
       ],
       "dependencies": [
-        "telescope"
+        "backbone"
       ]
     },
     {
       "key": "life-support",
       "title": "Life Support",
       "description": [
-        "Put the spacesuit on at a Dressing Table, then fill the torso with oxygen. Fit a cooler and a heater at the Suit Station: lunar days burn and lunar nights freeze."
+        "Spacesuits don't go in your armour slots. Put all four pieces into a &eDressing Table&r and they're worn under your armour. A bare suit holds 5 minutes of oxygen.",
+        "Make oxygen from your kelp: a &eBioreactor&r turns each kelp into 1,200 O₂. Pipe it into an &eOxygen Tank&r and a &eSuit Rack&r, which refills oxygen and power and fits chest modules. Lunar days burn and lunar nights freeze: fit a cooler and a heater.",
+        "On Earth the suit doesn't filter the ash. Keep a respirator in your helmet slot; the two don't conflict."
       ],
       "objectives": [
         {
@@ -216,6 +281,12 @@
         },
         {
           "type": "item",
+          "item": "unbound:bioreactor_mk1",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
           "item": "unbound:oxygen_tank_mk1",
           "count": 1,
           "consume": false
@@ -240,19 +311,26 @@
         }
       ],
       "dependencies": [
-        "telescope"
+        "backbone"
       ]
     },
     {
       "key": "pad",
       "title": "Launch Pad",
       "description": [
-        "A new world has no launch pad, so bring a &eReturn Stage&r. &eLanding Gear&r keeps your stages from burning up."
+        "A lunar rocket stands on a 3 × 3 &eLaunch Pad&r with clear sky above.",
+        "It has two module slots, and you need both. Without &eLanding Gear&r every stage burns up on the way down and only the empty cabin lands. Without a &eReturn Stage&r you can't take off again from the Moon until you build a pad there."
       ],
       "objectives": [
         {
           "type": "item",
           "item": "unbound:launch_pad",
+          "count": 9,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:module_landing_gear",
           "count": 1,
           "consume": false
         },
@@ -261,31 +339,20 @@
           "item": "unbound:module_return_stage",
           "count": 1,
           "consume": false
-        },
-        {
-          "type": "item",
-          "item": "unbound:module_landing_gear",
-          "count": 1,
-          "consume": false
         }
       ],
       "dependencies": [
-        "telescope"
+        "backbone"
       ]
     },
     {
       "key": "rocket-parts",
       "title": "Rocket Parts",
       "description": [
-        "Hull, engine and fins from laser-drilled metal."
+        "Bottom to top on the centre plate: engine, two fuel tanks, instrument bay, cabin, nose cone. The four fins go on the sides of the engine.",
+        "Hull plates come from laser-drilled iron pressed into steel."
       ],
       "objectives": [
-        {
-          "type": "item",
-          "item": "unbound:rocket_hull",
-          "count": 1,
-          "consume": false
-        },
         {
           "type": "item",
           "item": "unbound:rocket_engine",
@@ -294,21 +361,39 @@
         },
         {
           "type": "item",
-          "item": "unbound:rocket_fin",
+          "item": "unbound:fuel_tank",
+          "count": 2,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:rocket_hull",
           "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:nose_cone",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:rocket_fin",
+          "count": 4,
           "consume": false
         }
       ],
       "dependencies": [
-        "laser-drill",
-        "telescope"
+        "laser-drill"
       ]
     },
     {
       "key": "ash-veil",
       "title": "Piercing the Ash Veil",
       "description": [
-        "The Orbital Guidance Core replaces the rocket's avionics: it holds the decrypted trajectory keys you need to get through the ash."
+        "The cabin takes the &eOrbital Guidance Core&r, one avionics unit and NuclearCraft basic plating. Placing it last assembles the rocket; right-click it empty-handed to highlight any missing block.",
+        "Fuel it, put the battery in, fit the two modules, and go. Breaking any block of an assembled rocket destroys its fuel and charge."
       ],
       "objectives": [
         {
@@ -324,7 +409,8 @@
         "propellant",
         "charging",
         "life-support",
-        "warning"
+        "warning",
+        "moon-sighted"
       ],
       "rewards": [
         {
@@ -334,30 +420,11 @@
       ]
     },
     {
-      "key": "orbit",
-      "title": "Low Earth Orbit",
-      "description": [
-        "Above the ash the sun never stops. An orbital station is the ideal zero-radiation workshop and logistics hub.",
-        "&7Optional for now: how Unbound station cores are built hasn't been checked in-game yet.&r"
-      ],
-      "objectives": [
-        {
-          "type": "item",
-          "item": "unbound:station_core",
-          "count": 1,
-          "consume": false
-        }
-      ],
-      "dependencies": [
-        "ash-veil"
-      ],
-      "optional": true
-    },
-    {
       "key": "landing",
       "title": "The Sea of Tranquility",
       "description": [
-        "Zero radiation, full sunlight, no ash."
+        "Zero radiation, full sunlight, no ash. One-sixth gravity.",
+        "Water boils away when you pour it here. Feed ice or water buckets straight into machines instead."
       ],
       "objectives": [
         {
@@ -373,13 +440,20 @@
       "key": "tranquility-base",
       "title": "Tranquility Base",
       "description": [
-        "Move the main base to the Moon: an oxygen dome for air, solar panels that finally work, and mail stations to ship goods back to Earth, which is now just a scrap and wasteland outpost.",
-        "This is the end of Act I."
+        "Move the main base to the Moon. Seal a room: full blocks and glass hold air; slabs, stairs, chests and ordinary doors leak. Put the &eAir Blower&r inside the room, never in the wall, and hang an &eAirlock Door&r in a 2 × 3 doorway. A Mk1 blower fills 300 blocks.",
+        "Solar panels finally work: 100% sunlight. &eHydroponic Beds&r grow food without soil, water or light.",
+        "Earth is now a scrap and wasteland outpost. Ferry goods home in a rocket's cargo bay until you have better logistics. This is the end of Act I."
       ],
       "objectives": [
         {
           "type": "item",
-          "item": "unbound:oxygen_dome_mk1",
+          "item": "unbound:oxygen_vent_mk1",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:airlock_door",
           "count": 1,
           "consume": false
         },
@@ -391,7 +465,7 @@
         },
         {
           "type": "item",
-          "item": "unbound:mail_station_mk1",
+          "item": "unbound:hydroponics",
           "count": 2,
           "consume": false
         }

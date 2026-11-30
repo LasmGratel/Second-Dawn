@@ -1,0 +1,352 @@
+{
+	id: "5CBD51CDED1FBB0C"
+	filename: "5CBD51CDED1FBB0C"
+	group: "7DDF1CF2FD89626A"
+	order_index: 2
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "7890612DA7936BDD"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"247B93CC2E02BFB1"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2077FF5A8D7F8D0D"
+					type: "dimension"
+					dimension: "unbound:mercury"
+				}
+			]
+			rewards: [
+				{
+					id: "5F607067703EC697"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "65B4F234C917FFE3"
+			x: 3.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"7890612DA7936BDD"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7A63013EDFDC2E39"
+					type: "item"
+					item: {
+						id: "unbound:iridium_ingot"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "07FD13C2E1F26F4E"
+			x: 3.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"7890612DA7936BDD"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "037D86D88F2ECCA5"
+					type: "kill"
+					entity: "unbound:terminator_warden"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "60B769C75737E449"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "43548778706BEC1B"
+			x: 6.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"07FD13C2E1F26F4E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1D46A8EEA16E3AC5"
+					type: "item"
+					item: {
+						id: "unbound:shipyard_console"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "030638C3B640CD02"
+					type: "item"
+					item: {
+						id: "unbound:shipyard_slip"
+						count: 1
+					}
+					count: 45L
+					consume_items: false
+				}
+				{
+					id: "3AFCDB884B6D3DA8"
+					type: "item"
+					item: {
+						id: "unbound:shipyard_crane"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "0131172EEBAD3D33"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"43548778706BEC1B"
+				"65B4F234C917FFE3"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2875984EA79FF85B"
+					type: "item"
+					item: {
+						id: "unbound:ship_frame"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+				{
+					id: "28A25171DB932BF7"
+					type: "item"
+					item: {
+						id: "unbound:ship_drive"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+				{
+					id: "2C45A1A045599AF7"
+					type: "item"
+					item: {
+						id: "unbound:ship_cockpit"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5AED0CA7A4C73457"
+					type: "item"
+					item: {
+						id: "unbound:ship_core"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "08BBE4B0AC41F571"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"0131172EEBAD3D33"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "420786B2D862C15D"
+					type: "dimension"
+					dimension: "unbound:solar_system"
+				}
+			]
+			rewards: [
+				{
+					id: "371221FE0227C0E9"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "2A0206DA78F94641"
+			x: 15.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"08BBE4B0AC41F571"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3C0D8C4421FEC6F1"
+					type: "item"
+					item: {
+						id: "unbound:tetrataenite_ingot"
+						count: 1
+					}
+					count: 32L
+					consume_items: false
+				}
+				{
+					id: "4FF0C7CC82B6B597"
+					type: "item"
+					item: {
+						id: "unbound:pallasite_olivine"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "048620EB55C0DE08"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"08BBE4B0AC41F571"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "28C62446005FBF2B"
+					type: "item"
+					item: {
+						id: "unbound:osmiridium_ingot"
+						count: 1
+					}
+					count: 12L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "5073AAF375E5DED2"
+			x: 15.0d
+			y: 2.5d
+			optional: true
+			dependencies: [
+				"08BBE4B0AC41F571"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "39C9B906FB285C64"
+					type: "kill"
+					entity: "unbound:belt_devourer"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "28FFB70D50F57E3C"
+					type: "xp"
+					xp: 800
+				}
+			]
+		}
+		{
+			id: "0207923255D02462"
+			x: 18.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"2A0206DA78F94641"
+				"048620EB55C0DE08"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "50FA42CD6E76DF94"
+					type: "item"
+					item: {
+						id: "unbound:orbital_heart"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "2D280C279ACF96E2"
+					type: "item"
+					item: {
+						id: "unbound:orbital_plate"
+						count: 1
+					}
+					count: 48L
+					consume_items: false
+				}
+				{
+					id: "788A88703FFFD1CF"
+					type: "item"
+					item: {
+						id: "unbound:orbital_pylon"
+						count: 1
+					}
+					count: 12L
+					consume_items: false
+				}
+				{
+					id: "78B7C22FC5343C7F"
+					type: "item"
+					item: {
+						id: "unbound:station_seed"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "13F82A44CBB5AC12"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "2D06CD78E17FFF90"
+			linked_quest: "247B93CC2E02BFB1"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "7890612DA7936BDD"
+}
