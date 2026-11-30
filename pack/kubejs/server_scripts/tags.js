@@ -38,22 +38,10 @@ ServerEvents.tags('item', event => {
   event.add('seconddawn:materials/exotic', ['qmd:cell_antihydrogen', 'qmd:cell_antihelium3', 'qmd:cell_positronium'])
 })
 
-// The overworld is a single nuclearcraftneohaul:nuclear_wasteland biome (see kubejs/data world presets).
-// That biome isn't tagged as overworld, so mods that place ores or structures by
-// #minecraft:is_overworld / #c:is_overworld would skip it. AE2 meteorites (certus quartz) use
-// is_overworld. Tag it so the dead Earth still has its resources and ruins.
-ServerEvents.tags('worldgen/biome', event => {
-  const wasteland = 'nuclearcraftneohaul:nuclear_wasteland'
-  ;[
-    'minecraft:is_overworld',
-    'c:is_overworld',
-    // Ruins of the old world. Ancient cities also hold Deeper Darker's portal to the Otherside.
-    'minecraft:has_structure/mineshaft',
-    'minecraft:has_structure/ancient_city',
-    'minecraft:has_structure/ruined_portal_desert',
-    'minecraft:has_structure/desert_pyramid',
-    'minecraft:has_structure/pillager_outpost',
-    'minecraft:has_structure/trail_ruins',
-    'minecraft:stronghold_biased_to'
-  ].forEach(tag => event.add(tag, wasteland))
-})
+// The overworld is a single nuclearcraftneohaul:nuclear_wasteland biome with NC's own terrain (kubejs/data world preset).
+// The biome is deliberately NOT tagged #minecraft:is_overworld / #c:is_overworld: mods use those tags to add
+// structures, plants, lakes and mobs. Only terrain, the corium sea and ores generate:
+//  - data/seconddawn/neoforge/biome_modifier/strip_wasteland.json removes NC's portal lakes, lava lakes,
+//    geodes, fossils, dungeons and glow lichen
+//  - data/seconddawn/neoforge/biome_modifier/wasteland_ores.json adds Mekanism, IE and NC ores explicitly
+//  - data/seconddawn/neoforge/biome_modifier/scrap_piles.json adds the salvage scrap piles

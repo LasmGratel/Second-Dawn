@@ -25,8 +25,8 @@ const sdFindLand = (level, cfg) => {
     const x = spawn.x + i * cfg.landSearchStep
     const z = spawn.z
     const y = level.getHeight($HeightmapTypes.WORLD_SURFACE, x, z)
-    const below = String(level.getBlock(x, y - 1, z).id)
-    if (below !== 'minecraft:water' && below !== 'minecraft:lava' && below !== 'minecraft:ice') return { x: x, y: y, z: z }
+    // The wasteland sea is corium, not water: reject any fluid surface.
+    if (level.getBlock(x, y - 1, z).blockState.fluidState.isEmpty()) return { x: x, y: y, z: z }
   }
   return { x: spawn.x, y: level.getHeight($HeightmapTypes.WORLD_SURFACE, spawn.x, spawn.z), z: spawn.z }
 }

@@ -22,13 +22,17 @@ Designed with the `ftb-quests` agent skill. Source of truth: `quests-work/json/*
 
 ## World
 - **Wasteland overworld:** `pack/kubejs/data/minecraft/worldgen/world_preset/normal.json` overrides the default world
-  type: vanilla overworld terrain, but every column is the `nuclearcraftneohaul:nuclear_wasteland` biome. There's also an
-  experimental preset, **"Wasteland (NC terrain, experimental)"**, that uses NC's own wasteland noise settings. NC Neohaul
-  itself has no world type, only a portal dimension.
-- **Biome tags** (`server_scripts/tags.js`): the wasteland biome is added to `#minecraft:is_overworld` and `#c:is_overworld`,
-  which mods use to place ores and structures (for example, AE2 meteorites → certus quartz). It's also added to a few
-  ruin-type structure tags: mineshafts, ancient cities (Deeper Darker's Otherside portal), desert pyramids, pillager
-  outposts, trail ruins, strongholds.
+  type. Every column is the `nuclearcraftneohaul:nuclear_wasteland` biome, generated with NC's own
+  `nuclearcraftneohaul:nuclear_wasteland` noise settings: wasteland-earth surface, caves, and a **corium** sea at y 63
+  (NC's default fluid), not water. NC Neohaul itself has no world type, only a portal dimension.
+- **Only terrain, sea and ores.** The biome is not in `#minecraft:is_overworld`, `#c:is_overworld` or any structure tag,
+  so mods add no structures, villages, plants, lakes or mob spawns to it. That also means no strongholds (so no End
+  access), no AE2 meteorites and no ancient cities. Biome modifiers in `pack/kubejs/data/seconddawn/neoforge/biome_modifier/`:
+  - `strip_wasteland.json` removes NC's features: wasteland-portal lakes, lava lakes, amethyst geodes, fossils,
+    dungeons, glow lichen.
+  - `wasteland_ores.json` adds Mekanism, IE and NC ores explicitly. Vanilla ores, stone blobs and sand/clay/gravel disks
+    come from NC's biome itself.
+  - `scrap_piles.json` adds the salvage scrap piles.
 - **Outpost-07** spawn shelter: placed at world spawn on new worlds by `server_scripts/act1/outpost.js` once
   `kubejs/data/seconddawn/structure/outpost_07.nbt` exists. Build spec: `outpost_07.nbt.md` in the same folder.
 - **Scrap piles** (`seconddawn:scrap_pile`) scattered on the wasteland surface: the Act I salvage targets.
@@ -42,9 +46,9 @@ weather, no passive spawns, no hoe tilling. The stage items and recipes (`recipe
 ## Still to check in-game
 | # | Check | Where to fix |
 |---|---|---|
-| 1 | Default world is the wasteland biome; what the surface looks like under overworld noise (grass vs wasteland earth); whether the experimental NC-terrain preset generates without errors | `kubejs/data/.../world_preset/*.json` |
+| 1 | Default world is the wasteland with NC terrain and a corium sea; no structures, lakes or dungeons | `kubejs/data/minecraft/worldgen/world_preset/normal.json`, `kubejs/data/seconddawn/neoforge/biome_modifier/` |
 | 2 | KubeJS `kubejs/data` is applied at world creation (preset override visible in Create World) | same |
-| 3 | AE2 meteorites, ores and tagged structures appear in the wasteland | `tags.js` (worldgen/biome) |
+| 3 | Mekanism, IE and NC ores generate (osmium, lead, uranium, …) | `biome_modifier/wasteland_ores.json` |
 | 4 | Unbound recipe types accept `replaceInput` (see the `[SD-DISCOVERY]` log) | `recipes/unbound_gating.js` |
 | 5 | Unbound 0.17: `unbound:thalassia` exists and Thalassia ore IDs match the wiki slugs used in `tags.js` | `tags.js`, `quests-work/design.md` |
 | 6 | Inferred roles: rocket parts (hull/engine/fin/avionics) feed the lunar rocket; helium canisters fuel the heavy rocket | quest text in chapter 7 / 11 |

@@ -11,7 +11,7 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · quest book design: [quests-work/desi
 pack/                         packwiz root (everything that ships)
   kubejs/startup_scripts/       act1.js (Act I items/blocks), items.js (restoration items, paused)
   kubejs/server_scripts/        00_config.js (tunables), act1/, hazards/, recipes/, restoration/ (paused), tags.js
-  kubejs/data/                  world presets, loot tables, scrap-pile worldgen, intro cutscene,
+  kubejs/data/                  world preset, biome modifiers (ores, feature removal), loot tables, scrap piles, intro cutscene,
                                 structure/outpost_07.nbt.md (build spec for the spawn shelter)
   kubejs/assets/seconddawn/     lang + placeholder textures
   config/ftbquests/quests/      GENERATED quest book (do not hand-edit; see below)
@@ -33,8 +33,8 @@ paru -S packwiz-bin                                  # once
 cd pack && packwiz refresh                           # after any change in pack/
 ```
 Test with [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/) in a NeoForge 1.21.1
-instance, or with `packwiz curseforge export`. New worlds default to the wasteland. "Wasteland (NC terrain, experimental)"
-is an alternative world type.
+instance, or with `packwiz curseforge export`. New worlds default to the wasteland: NuclearCraft's wasteland terrain,
+a corium sea, ores, and no structures or other features.
 
 ## Editing quests
 Uses the `ftb-quests` skill (`.claude/skills/ftb-quests`; helper deps: `npm install` in its `ftbquests-helper/`).
