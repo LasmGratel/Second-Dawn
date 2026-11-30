@@ -81,7 +81,8 @@ test('converts every supported objective/reward, lossless totals, links, IDs and
   assert.ok(native('collection').quests.every(q => q.optional));
   assert.ok(native('tips').quests.every(q => q.optional && q.dependencies.length === 0));
   const locale = documents.find(({ file }) => file.includes('/lang/')).data;
-  assert.equal(locale[`quest.${intro.quests[0].id}.title`], '开始 "探险" & 学习');
+  // A literal '&' is escaped for FTB Library's formatter; the SNBT source holds "\\&".
+  assert.equal(locale[`quest.${intro.quests[0].id}.title`], '开始 "探险" \\& 学习');
   assert.deepEqual(locale[`quest.${intro.quests[0].id}.quest_desc`], ['第一行', '第二行']);
   assert.deepEqual(locale[`chapter.${intro.id}.chapter_subtitle`], ['第一行', '第二行']);
   const allIds = [];
@@ -159,4 +160,42 @@ test('serializer rejects unsupported values and preserves typed numbers through 
   assert.throws(() => stringifySnbt({ value: '\uD800' }), /lone surrogates/);
   assert.throws(() => stringifySnbt({ value: '\uDC00' }), /lone surrogates/);
   assert.equal(parseSnbt(stringifySnbt({ value: '钻石 💎\t完成\n下一行' })).value, '钻石 💎\t完成\n下一行');
+});
+
+test('groups become native chapter groups; independent starts get no bridge and can take autofocus', async t => {
+  const root = await mkdtemp(path.join(tmpdir(), 'ftbquests-groups-'));
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const drafts = path.join(root, 'quests-work', 'json');
+  await mkdir(drafts, { recursive: true });
+  const chapters = [
+    { key: 'shelter', name: 'Shelter', kind: 'progression', quests: [quest('wake'), quest('sealed', ['wake'])] },
+    { key: 'lifeline', name: 'Lifeline', kind: 'progression', entry: 'dark',
+      quests: [quest('dark'), quest('soil', [], { start: true, title: 'Soil & Ash' }), quest('radaway', ['dark', 'soil'])] },
+    { key: 'moon', name: 'Moon', kind: 'progression', quests: [quest('land', [], { start: true }), quest('base', ['land'])] },
+  ];
+  for (const chapter of chapters) await writeFile(path.join(drafts, `${chapter.key}.json`), JSON.stringify(chapter));
+  const book = path.join(drafts, 'book.json');
+  await writeFile(book, JSON.stringify({ title: 'Book', minecraftVersion: '1.21.1', locale: 'en_us', groups: [
+    { key: 'act-1', title: 'Act I: Escape & Exodus', chapters: ['shelter.json', 'lifeline.json'] },
+    { key: 'act-2', title: 'Act II', chapters: ['moon.json'] },
+  ] }));
+  const out = path.join(root, 'ftbquests');
+  const result = await convertBook(book, { out });
+  const validation = await validateDirectory(out, { version: '1.21.1' });
+  assert.equal(validation.valid, true, JSON.stringify(validation.files));
+  const read = async file => parseSnbt(await readFile(path.join(out, file), 'utf8'));
+  const groups = (await read('quests/chapter_groups.snbt')).chapter_groups;
+  assert.deepEqual(groups.map(group => group.id), [result.ids['group:act-1'], result.ids['group:act-2']]);
+  const chapter = key => read(`quests/chapters/${result.ids[`chapter:${key}`]}.snbt`);
+  const [shelter, lifeline, moon] = await Promise.all(['shelter', 'lifeline', 'moon'].map(chapter));
+  assert.deepEqual([shelter.group, shelter.order_index, lifeline.order_index], [result.ids['group:act-1'], 0, 1]);
+  assert.deepEqual([moon.group, moon.order_index], [result.ids['group:act-2'], 0]);
+  const byId = (doc, key) => doc.quests.find(q => q.id === result.ids[`quest:${key}`]);
+  assert.deepEqual(byId(lifeline, 'lifeline/dark').dependencies, [result.ids['quest:shelter/sealed']]);
+  assert.deepEqual(byId(lifeline, 'lifeline/soil').dependencies, []);
+  assert.deepEqual(byId(moon, 'moon/land').dependencies, []);
+  assert.equal(moon.autofocus_id, result.ids['quest:moon/land']);
+  const locale = await read('quests/lang/en_us.snbt');
+  assert.equal(locale[`chapter_group.${result.ids['group:act-1']}.title`], 'Act I: Escape \\& Exodus');
+  assert.equal(locale[`quest.${result.ids['quest:lifeline/soil']}.title`], 'Soil \\& Ash');
 });

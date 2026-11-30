@@ -5,77 +5,293 @@
   "description": "One chapter with stable human-readable keys and content. No coordinates, hexadecimal IDs, or presentation settings are accepted.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["key", "name", "kind", "quests"],
+  "required": [
+    "key",
+    "name",
+    "kind",
+    "quests"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "key": { "$ref": "#/$defs/key" },
-    "name": { "type": "string", "minLength": 1 },
-    "description": { "$ref": "#/$defs/text" },
-    "kind": { "enum": ["progression", "collection", "tips"] },
-    "quests": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/quest" } }
+    "$schema": {
+      "type": "string"
+    },
+    "key": {
+      "$ref": "#/$defs/key"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "$ref": "#/$defs/text"
+    },
+    "kind": {
+      "enum": [
+        "progression",
+        "collection",
+        "tips"
+      ]
+    },
+    "quests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/quest"
+      }
+    },
+    "entry": {
+      "$ref": "#/$defs/key",
+      "description": "Progression only: the quest that continues from the previous progression chapter's exit. Needed when the chapter has more than one unmarked root."
+    }
   },
   "$defs": {
-    "key": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*$", "maxLength": 64 },
-    "text": { "oneOf": [ { "type": "string" }, { "type": "array", "items": { "type": "string" } } ] },
-    "resource": { "type": "string", "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$" },
-    "positiveCount": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
-    "positiveInt": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+    "key": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]*$",
+      "maxLength": 64
+    },
+    "text": {
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "resource": {
+      "type": "string",
+      "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$"
+    },
+    "positiveCount": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "positiveInt": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
     "quest": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["key", "title", "objectives"],
+      "required": [
+        "key",
+        "title",
+        "objectives"
+      ],
       "properties": {
-        "key": { "$ref": "#/$defs/key" },
-        "title": { "type": "string", "minLength": 1 },
-        "description": { "$ref": "#/$defs/text" },
+        "key": {
+          "$ref": "#/$defs/key"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "$ref": "#/$defs/text"
+        },
         "dependencies": {
           "type": "array",
           "uniqueItems": true,
-          "items": { "type": "string", "pattern": "^[a-z][a-z0-9_-]*(?:/[a-z][a-z0-9_-]*)?$" }
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_-]*(?:/[a-z][a-z0-9_-]*)?$"
+          }
         },
-        "objectives": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/objective" } },
-        "rewards": { "type": "array", "items": { "$ref": "#/$defs/reward" } },
-        "optional": { "type": "boolean" }
+        "objectives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/objective"
+          }
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reward"
+          }
+        },
+        "optional": {
+          "type": "boolean"
+        },
+        "start": {
+          "type": "boolean",
+          "description": "Progression only: an independent start. The quest has no local dependencies and is not linked to the previous chapter."
+        }
       }
     },
     "objective": {
       "oneOf": [
-        { "type": "object", "additionalProperties": false, "required": ["type"], "properties": { "type": { "const": "checkmark" } } },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "item", "count"],
-          "properties": { "type": { "const": "item" }, "item": { "$ref": "#/$defs/resource" }, "count": { "$ref": "#/$defs/positiveCount" }, "consume": { "type": "boolean" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "const": "checkmark"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "advancement"],
-          "properties": { "type": { "const": "advancement" }, "advancement": { "$ref": "#/$defs/resource" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "item",
+            "count"
+          ],
+          "properties": {
+            "type": {
+              "const": "item"
+            },
+            "item": {
+              "$ref": "#/$defs/resource"
+            },
+            "count": {
+              "$ref": "#/$defs/positiveCount"
+            },
+            "consume": {
+              "type": "boolean"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "entity", "count"],
-          "properties": { "type": { "const": "kill" }, "entity": { "$ref": "#/$defs/resource" }, "count": { "$ref": "#/$defs/positiveCount" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "advancement"
+          ],
+          "properties": {
+            "type": {
+              "const": "advancement"
+            },
+            "advancement": {
+              "$ref": "#/$defs/resource"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "dimension"],
-          "properties": { "type": { "const": "dimension" }, "dimension": { "$ref": "#/$defs/resource" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "entity",
+            "count"
+          ],
+          "properties": {
+            "type": {
+              "const": "kill"
+            },
+            "entity": {
+              "$ref": "#/$defs/resource"
+            },
+            "count": {
+              "$ref": "#/$defs/positiveCount"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "dimension"
+          ],
+          "properties": {
+            "type": {
+              "const": "dimension"
+            },
+            "dimension": {
+              "$ref": "#/$defs/resource"
+            }
+          }
         }
       ]
     },
     "reward": {
       "oneOf": [
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "item", "count"],
-          "properties": { "type": { "const": "item" }, "item": { "$ref": "#/$defs/resource" }, "count": { "$ref": "#/$defs/positiveInt" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "item",
+            "count"
+          ],
+          "properties": {
+            "type": {
+              "const": "item"
+            },
+            "item": {
+              "$ref": "#/$defs/resource"
+            },
+            "count": {
+              "$ref": "#/$defs/positiveInt"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "amount"],
-          "properties": { "type": { "const": "xp" }, "amount": { "$ref": "#/$defs/positiveInt" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "amount"
+          ],
+          "properties": {
+            "type": {
+              "const": "xp"
+            },
+            "amount": {
+              "$ref": "#/$defs/positiveInt"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "amount"],
-          "properties": { "type": { "const": "xp_levels" }, "amount": { "$ref": "#/$defs/positiveInt" } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "amount"
+          ],
+          "properties": {
+            "type": {
+              "const": "xp_levels"
+            },
+            "amount": {
+              "$ref": "#/$defs/positiveInt"
+            }
+          }
         },
         {
-          "type": "object", "additionalProperties": false, "required": ["type", "command"],
-          "properties": { "type": { "const": "command" }, "command": { "type": "string", "minLength": 1 }, "permissionLevel": { "type": "integer", "minimum": 0, "maximum": 4 } }
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "command"
+          ],
+          "properties": {
+            "type": {
+              "const": "command"
+            },
+            "command": {
+              "type": "string",
+              "minLength": 1
+            },
+            "permissionLevel": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            }
+          }
         }
       ]
     }

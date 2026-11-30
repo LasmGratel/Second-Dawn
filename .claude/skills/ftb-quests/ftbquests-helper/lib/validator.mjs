@@ -3,6 +3,7 @@ import path from 'node:path';
 import Ajv2020 from 'ajv/dist/2020.js';
 import { parseSnbt } from './snbt.mjs';
 import { findSharedQuestConflicts } from './chapter-sharing.mjs';
+import { ampersandIssues } from './text-format.mjs';
 
 // These are Minecraft/format targets, not the integer data.snbt migration version.
 // Add a distinct schema for each new supported target; never silently reuse one.
@@ -79,6 +80,39 @@ function visibleQuestIds(chapter) {
     ...(chapter.quests ?? []).map(quest => quest.id),
     ...(chapter.quest_links ?? []).map(link => link.linked_quest),
   ].map(questReferenceId).filter(id => id !== null);
+}
+
+// Player-facing text fields: every value in a lang file, and inline text in 1.20.1 chapters.
+const textFields = new Set(['title', 'subtitle', 'description', 'quest_subtitle', 'quest_desc', 'chapter_subtitle']);
+
+/** Find '&' sequences that FTB Library's formatter rejects (it replaces the whole line with an error). */
+export function formattingIssues(document, kind) {
+  const issues = [];
+  const check = (value, pointer) => {
+    if (typeof value === 'string') {
+      for (const issue of ampersandIssues(value)) {
+        issues.push({ stage: 'semantic', path: pointer, code: 'unescaped_ampersand', message: issue.message });
+      }
+    } else if (Array.isArray(value)) {
+      value.forEach((item, index) => check(item, `${pointer}/${index}`));
+    }
+  };
+  const escape = key => String(key).replaceAll('~', '~0').replaceAll('/', '~1');
+  if (kind === 'lang' && document && typeof document === 'object') {
+    for (const [key, value] of Object.entries(document)) check(value, `/${escape(key)}`);
+  } else if (kind === 'chapter') {
+    const walk = (node, pointer) => {
+      if (Array.isArray(node)) node.forEach((item, index) => walk(item, `${pointer}/${index}`));
+      else if (node && typeof node === 'object') {
+        for (const [key, value] of Object.entries(node)) {
+          if (textFields.has(key)) check(value, `${pointer}/${escape(key)}`);
+          else walk(value, `${pointer}/${escape(key)}`);
+        }
+      }
+    };
+    walk(document, '');
+  }
+  return issues;
 }
 
 export async function validateDocument(document, kind, { version = '1.21.1' } = {}) {
@@ -175,6 +209,7 @@ export async function validateDirectory(input, { version = '1.21.1' } = {}) {
     } else if (parsed) {
       const validate = validators[kind];
       if (!validate(document)) issues.push(...schemaIssues(validate));
+      issues.push(...formattingIssues(document, kind));
       if (kind === 'chapter' && Array.isArray(document?.quests)) {
         objects.quests += document.quests.length;
         for (const quest of document.quests) {

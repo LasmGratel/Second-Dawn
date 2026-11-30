@@ -31,7 +31,7 @@ Design the book in Markdown first under your target's `quests-work/`, then write
 }
 ```
 
-Chapter filenames are relative to the manifest and must stay inside its directory, including after symlink resolution. Their array order sets chapter order and progression bridges. The manifest's optional `description` is design metadata; player-facing introductions belong in chapter and quest descriptions.
+Chapter filenames are relative to the manifest and must stay inside its directory, including after symlink resolution. Their array order sets chapter order and progression bridges. To split the book into acts, replace `chapters` with `groups: [{ "key": "act-1", "title": "Act I", "chapters": [...] }, ...]`. Each group becomes a native chapter group (ID key `group:<key>`), and chapter `order_index` counts within its group. A flat manifest keeps a single implicit group (`group:book`). The manifest's optional `description` is design metadata; player-facing introductions belong in chapter and quest descriptions.
 
 `quests-work/json/introduction.json`:
 
@@ -76,17 +76,21 @@ The second chapter follows the same schema. `key` is a stable, lowercase semanti
 | `xp`, `xp_levels` | `amount` |
 | `command` | `command`, optional `permissionLevel` (0–4, defaults to 2) |
 
+Progression chapters accept a chapter-level `"entry": "<quest-key>"` and a quest-level `"start": true`; see the graph rules below.
+
+Player-facing text (chapter names and descriptions, quest titles and descriptions, group titles) goes through FTB Library's formatter in-game. Keep `&` formatting codes such as `&e…&r`. The converter escapes every other `&` to `\&`, because an unescaped `&` before a space or another non-code character breaks the whole line. Write `\&` yourself to force a literal ampersand before a code letter (`R\&D`).
+
 Command rewards are serialized as configured; the converter does not execute them. Add objective/reward types by updating both the authoring schema and the version-specific native mapping, with a conversion check.
 
 ### Graph rules and chapter connections
 
-- **`progression`:** At least two quests, one required entry that reaches every quest, and one required final goal. Every required quest must lead to that final goal. Optional side branches may end separately. A required quest cannot depend on an optional quest. Required quests default to `optional: false`.
+- **`progression`:** At least two quests and one required final goal. The *entry* (required) continues from the previous progression chapter; every other root must be marked `"start": true` as an *independent start* with no local dependencies. With several unmarked roots, name the entry in the chapter's `"entry"`. A chapter may be all independent starts and no entry. The entry and the starts together must reach every quest. Every required quest must lead to that final goal. Optional side branches may end separately. A required quest cannot depend on an optional quest. Required quests default to `optional: false`.
 - **`collection`:** A DAG with longest path of **one or two edges** (root → final is depth 1). Every node must participate in an edge; dependencies stay within the chapter. Quests default to optional.
 - **`tips`:** Isolated quests with no dependencies or incoming references. Quests default to optional.
 
 Native FTB `optional` excludes a quest from chapter-completion progress; it does not remove its unlock dependencies. A chapter with only optional quests can display 100% immediately. Set a collection's aggregate goal to `optional: false` when it should track that page's completion, and leave it disconnected from the main progression. The example uses this pattern.
 
-All references must resolve, keys must be unique, and cycles are rejected across the entire book. Explicit cross-chapter edges are allowed only between progression chapters. Before layout, the converter connects the required final goal of each progression chapter to the required entry of the next progression chapter in manifest order, skipping collections and tips. These are real unlock dependencies. The final progression chapter has no automatically added successor.
+All references must resolve, keys must be unique, and cycles are rejected across the entire book. Explicit cross-chapter edges are allowed only between progression chapters. Before layout, the converter connects the required final goal of each progression chapter to the required entry of the next progression chapter in manifest order, skipping collections and tips, and across chapter groups. These are real unlock dependencies. Independent starts never receive one, and a chapter without an entry receives none. The final progression chapter has no automatically added successor.
 
 Any two chapters may share **at most one quest**, used for continuation. Compare the quest identities visible in each chapter: its own quests plus the targets of its `quest_links`. Repeated links to the same quest count once; link marker IDs and matching titles do not establish quest identity. Authoring validation checks these sets after adding automatic chapter bridges, including intersections between chapters that have no direct dependency edge.
 
@@ -233,4 +237,4 @@ The 1.20.1 schema follows the [FTB Quests 1.20.1 source](https://github.com/FTBT
 npm test
 ```
 
-Tests use synthetic fixtures in temporary directories and the self-authored example. They cover content-only schemas, reachable progression and optional branches, shallow collections, isolated tips, chapter bridges, Sugiyama/grid placement, extensible layouts, native type mappings, signed-range unique IDs and regeneration, protected output, multilingual text, exact long values, SNBT parsing, version selection, and preservation of input contents. No existing modpack quest files are copied into this repository.
+Tests use synthetic fixtures in temporary directories and the self-authored example. They cover content-only schemas, reachable progression and optional branches, shallow collections, isolated tips, chapter bridges, chapter groups (acts), entries and independent starts, ampersand escaping, Sugiyama/grid placement, extensible layouts, native type mappings, signed-range unique IDs and regeneration, protected output, multilingual text, exact long values, SNBT parsing, version selection, and preservation of input contents. No existing modpack quest files are copied into this repository.

@@ -42,7 +42,7 @@ async function main() {
     await mkdir(path.dirname(previewPath), { recursive: true });
     await writeFile(previewPath, renderBookSvg(result.graph, result.layouts), { flag: 'wx' });
   }
-  console.log(`Generated ${result.chapters} chapters, ${result.quests} quests, ${result.files.length} SNBT files for Minecraft 1.21.1.`);
+  console.log(`Generated ${result.groups} chapter group(s), ${result.chapters} chapters, ${result.quests} quests, ${result.files.length} SNBT files for Minecraft 1.21.1.`);
   console.log(`Output: ${result.output}`);
   console.log(`ID map: ${result.idsPath}`);
 }

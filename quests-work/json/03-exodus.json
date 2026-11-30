@@ -116,7 +116,7 @@
       "key": "telescope",
       "title": "Eyes on the Sky",
       "description": [
-        "In Unbound you can only fly to worlds you've found through a telescope. Find the Moon through the ash on a clear night."
+        "In Unbound you can only fly to worlds you've found through a telescope. Even before the factories are up, find the Moon through the ash on a clear night."
       ],
       "objectives": [
         {
@@ -126,9 +126,7 @@
           "consume": false
         }
       ],
-      "dependencies": [
-        "backbone"
-      ]
+      "start": true
     },
     {
       "key": "propellant",
@@ -408,5 +406,6 @@
         }
       ]
     }
-  ]
+  ],
+  "entry": "backbone"
 }

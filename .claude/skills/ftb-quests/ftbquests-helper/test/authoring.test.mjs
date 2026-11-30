@@ -161,9 +161,72 @@ test('rejects local cycles and cycles created by backward cross-chapter dependen
 
 test('progression must have one entry and one required exit', () => {
   assert.throws(() => analyze([chapter('intro', 'progression', [quest('alone')])]), /at least two quests/);
-  assert.throws(() => analyze([chapter('intro', 'progression', [quest('start'), quest('finish', ['start']), quest('island')])]), /one entry/);
+  assert.throws(() => analyze([chapter('intro', 'progression', [quest('start'), quest('finish', ['start']), quest('island')])]), /unmarked roots/);
   assert.throws(() => analyze([chapter('intro', 'progression', [quest('start'), quest('left', ['start']), quest('right', ['start'])])]), /one required exit/);
-  assert.throws(() => analyze([chapter('intro', 'progression', [quest('left'), quest('right'), quest('finish', ['left', 'right'])])]), /one entry/);
+  assert.throws(() => analyze([chapter('intro', 'progression', [quest('left'), quest('right'), quest('finish', ['left', 'right'])])]), /unmarked roots/);
+});
+
+test('independent starts are extra roots that receive no bridge from the previous chapter', () => {
+  const second = {
+    ...chapter('second', 'progression', [
+      quest('continue'),
+      quest('scavenge', [], { start: true }),
+      quest('farm', [], { start: true }),
+      quest('finish', ['continue', 'scavenge', 'farm']),
+    ]),
+    entry: 'continue',
+  };
+  const graph = analyze([chapter('first'), second, chapter('third')]);
+  const g = graph.chapterGraphs.get('second');
+  assert.equal(g.entry, 'second/continue');
+  assert.deepEqual(g.starts, ['second/scavenge', 'second/farm']);
+  assert.deepEqual(graph.quests.get('second/continue').dependencies, ['first/finish']);
+  assert.deepEqual(graph.quests.get('second/scavenge').dependencies, []);
+  assert.deepEqual(graph.quests.get('second/farm').dependencies, []);
+  assert.deepEqual(graph.quests.get('third/start').dependencies, ['second/finish']);
+  // One unmarked root plus marked starts needs no explicit entry.
+  const implicit = analyze([chapter('first'), { ...second, entry: undefined }]);
+  assert.equal(implicit.chapterGraphs.get('second').entry, 'second/continue');
+});
+
+test('a chapter of only independent starts has no entry and no incoming bridge', () => {
+  const graph = analyze([
+    chapter('first'),
+    chapter('open', 'progression', [quest('a', [], { start: true }), quest('b', [], { start: true }), quest('done', ['a', 'b'])]),
+    chapter('last'),
+  ]);
+  assert.equal(graph.chapterGraphs.get('open').entry, null);
+  assert.ok(!graph.edges.some(edge => edge.automatic && edge.to.startsWith('open/')));
+  assert.deepEqual(graph.quests.get('last/start').dependencies, ['open/done']);
+});
+
+test('rejects misplaced entries and starts', () => {
+  const base = [quest('start'), quest('finish', ['start'])];
+  assert.throws(() => analyze([{ ...chapter('c', 'progression', base), entry: 'missing' }]), /unknown entry/);
+  assert.throws(() => analyze([{ ...chapter('c', 'progression', base), entry: 'finish' }]), /cannot depend on quests in its own chapter/);
+  assert.throws(() => analyze([chapter('c', 'progression', [quest('start'), quest('finish', ['start'], { start: true })])]), /independent start cannot depend/);
+  assert.throws(() => analyze([chapter('c', 'progression', [quest('start', [], { start: true }), quest('finish', ['start'])]), { ...chapter('d', 'progression', [quest('s', [], { start: true }), quest('f', ['s'])]), entry: 's' }]), /cannot also be an independent start/);
+  assert.throws(() => analyze([chapter('t', 'tips', [quest('a', [], { start: true })])]), /only progression chapters have independent starts/);
+  assert.throws(() => analyze([{ ...chapter('t', 'tips', [quest('a')]), entry: 'a' }]), /only progression chapters have an entry/);
+});
+
+test('groups become chapter groups in manifest order; a flat manifest keeps the implicit book group', () => {
+  const chapters = [chapter('one'), chapter('two'), chapter('three')];
+  const book = {
+    title: 'Book', minecraftVersion: '1.21.1', locale: 'en_us',
+    groups: [
+      { key: 'act-1', title: 'Act I', chapters: ['one.json', 'two.json'] },
+      { key: 'act-2', title: 'Act II', chapters: ['three.json'] },
+    ],
+  };
+  const graph = analyzeBook(book, chapters);
+  assert.deepEqual(graph.groups.map(group => [group.key, group.chapterKeys]), [['act-1', ['one', 'two']], ['act-2', ['three']]]);
+  // Progression continues across acts.
+  assert.deepEqual(graph.quests.get('three/start').dependencies, ['two/finish']);
+  assert.deepEqual(analyze(chapters).groups.map(group => group.key), ['book']);
+  assert.throws(() => analyzeBook({ ...book, chapters: ['one.json'] }, chapters), /Book/);
+  assert.throws(() => analyzeBook({ ...book, groups: [book.groups[0], { ...book.groups[1], key: 'act-1' }] }, chapters), /Duplicate group key/);
+  assert.throws(() => analyzeBook({ ...book, groups: [book.groups[0], { ...book.groups[1], chapters: ['one.json'] }] }, chapters), /listed more than once/);
 });
 
 test('reachable optional side quests do not gate the required exit or next chapter', () => {

@@ -696,6 +696,7 @@
     "task:exodus/tranquility-base:1": "7E7444F2DED05AB5",
     "task:exodus/tranquility-base:2": "2527F0A931ACAC7E",
     "reward:exodus/tranquility-base:0": "5B113B1D14E38168",
-    "link:exodus:lifeline/radaway": "1D835F0E4074CE72"
+    "link:exodus:lifeline/radaway": "1D835F0E4074CE72",
+    "group:act-1": "35AF15DADBF1F652"
   }
 }

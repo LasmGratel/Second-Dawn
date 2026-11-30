@@ -37,9 +37,7 @@
           "consume": false
         }
       ],
-      "dependencies": [
-        "darkness"
-      ]
+      "start": true
     },
     {
       "key": "isotopes",
@@ -110,9 +108,7 @@
           "consume": false
         }
       ],
-      "dependencies": [
-        "darkness"
-      ]
+      "start": true
     },
     {
       "key": "polymers",
@@ -213,9 +209,7 @@
           "consume": false
         }
       ],
-      "dependencies": [
-        "darkness"
-      ]
+      "start": true
     },
     {
       "key": "hydroponics",
@@ -292,5 +286,6 @@
         }
       ]
     }
-  ]
+  ],
+  "entry": "darkness"
 }

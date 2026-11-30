@@ -10,7 +10,17 @@ system, which is paused: no Act I quest changes the stage.
 | 2 · Self-Sustaining Lifeline | 3–14 | Darkness Over Earth → RadAway Mass Production | 12 | [chapters/02-lifeline.md](chapters/02-lifeline.md) |
 | 3 · Heavy Industry & Exodus | 14–32 | Industrial Backbone → Tranquility Base | 14 (1 optional) | [chapters/03-exodus.md](chapters/03-exodus.md) |
 
-Chapters chain automatically: each chapter's entry depends on the previous chapter's exit.
+The three chapters form the chapter group **Act I** (`groups` in `json/book.json`). Each later act will be its own group.
+Chapters chain automatically: each chapter's **entry** depends on the previous chapter's exit. Some quests are
+**independent starts** (`"start": true`): meaningful beginnings that need nothing from the earlier chapter.
+- Chapter 2: entry *Darkness Over Earth* (leads to Synthetic Polymers). Independent starts: *Harvesting the Poison*
+  (dig wasteland soil), *Ruined Waterworks* (kelp samples) and *Underground Greenhouse* (seed potatoes). All three can
+  be found or dug before the shelter is finished.
+- Chapter 3: entry *Industrial Backbone*. Independent start: *Eyes on the Sky*. The telescope recipe is still gated by
+  steel and Mekanism circuits (`unbound_gating.js`).
+
+Text: a literal `&` in titles is written `\&` in the SNBT. The converter does this automatically; the `&e…&r` color
+codes stay as they are.
 
 ## Survival pressure in Act I
 - **Toxic air** (KubeJS, `hazards/toxic_air.js`): under open sky in the overworld you get poison and hunger. Poison can't

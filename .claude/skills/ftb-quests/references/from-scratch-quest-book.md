@@ -63,7 +63,7 @@ Read and continue maintaining existing work files, preserving content unrelated 
 Write `.md` files first. Do not skip design and move directly to bulk JSON or SNBT generation. The Markdown stage should produce a complete, understandable design that can be reviewed:
 
 - **Overall architecture:** Chosen size, theme and end goal, Introduction and Getting Started pages, chapter order, main quest lines, relationships between chapters, and stage milestones.
-- **Chapter design:** Each chapter's name and purpose, entry requirements, all quests and their dependencies, and where the chapter leads next.
+- **Chapter design:** Each chapter's name and purpose, the act (chapter group) it belongs to, its entry from the previous chapter and any independent starts (meaningful beginnings that need nothing earlier), all quests and their dependencies, and where the chapter leads next.
 - **Individual quests:** What players do, why they do it, how completion is detected, required items or events and quantities, prerequisites, rewards, and necessary guidance. Distinguish informational quests, detection, and submission; make consumption behavior explicit.
 - **Collection completion for large packs:** Include the checklist, acquisition hints, and final completion objective in the chapter and quest designs, rather than mentioning them only in the overview.
 
@@ -77,7 +77,7 @@ Use stable semantic keys for chapters and quests so references can be tracked. T
 
 Once the Markdown architecture and quest content are complete, write the JSON against the implemented authoring schemas in the sibling `../ftbquests-helper/` project:
 
-- [Book manifest schema](../../ftbquests-helper/schemas/authoring/book.schema.json): the title, target version, locale, and ordered chapter filenames.
+- [Book manifest schema](../../ftbquests-helper/schemas/authoring/book.schema.json): the title, target version, locale, and ordered chapter filenames, either flat (`chapters`) or grouped into acts (`groups`).
 - [Chapter schema](../../ftbquests-helper/schemas/authoring/chapter.schema.json): one chapter's semantic key, name, kind, description, and all quests.
 
 These schemas are distinct from the helper's native SNBT schemas. Unknown fields are rejected. Keep the Markdown and JSON synchronized; preserve text, quantities, dependencies, rewards, and item-consumption behavior.
@@ -98,6 +98,22 @@ Create `quests-work/json/book.json`, for example:
   ]
 }
 ```
+
+For a book told in **acts**, group the chapters instead. Each group becomes an FTB Quests chapter group in the quest book's sidebar. Use `groups` *instead of* `chapters`:
+
+```json
+{
+  "title": "My Modpack",
+  "minecraftVersion": "1.21.1",
+  "locale": "en_us",
+  "groups": [
+    { "key": "act-1", "title": "Act I: Escape", "chapters": ["01-shelter.json", "02-lifeline.json"] },
+    { "key": "act-2", "title": "Act II: Expansion", "chapters": ["03-moon.json", "04-tips.json"] }
+  ]
+}
+```
+
+Group keys follow the same pattern as chapter keys and receive stable IDs (`group:<key>` in `id-map.json`). A flat `chapters` manifest gets one implicit group titled with the book title. Progression bridges continue across group boundaries in manifest order, so Act II's entry follows Act I's finale.
 
 `description` is optional on the book, chapter, and quest, and may be a string or an array of strings. Chapter paths must be relative to the manifest and stay inside its directory, including after resolving symbolic links. Manifest order determines chapter order and the automatic connections between progression chapters.
 
@@ -156,7 +172,7 @@ Choose each chapter's `kind` based on its function:
 
 | Kind | Graph rules | Generated layout |
 | --- | --- | --- |
-| `progression` | At least two quests and exactly one local entry, which must be required and reach every quest. The subgraph of required quests has exactly one exit, and every required quest leads to it. Optional branches may end independently. | Left-to-right Sugiyama layers |
+| `progression` | At least two quests. At most one **entry**, which must be required: the quest that continues from the previous progression chapter. Any other root quest must be marked `"start": true` as an **independent start**. The entry and the starts together reach every quest. The subgraph of required quests has exactly one exit, and every required quest leads to it. Optional branches may end independently. | Left-to-right Sugiyama layers; independent starts share the first column with the entry |
 | `collection` | Longest local dependency path is one or two edges. No isolated quests; for example, several item checks feed a collection-completion quest. | Grid with separate row bands for dependency ranks |
 | `tips` | All quests are isolated: no incoming or outgoing dependencies, including cross-chapter references. | Grid |
 
@@ -164,7 +180,17 @@ The converter rejects missing references, self-dependencies, cycles, and duplica
 
 Native FTB Quests excludes optional quests from chapter completion progress. An all-optional collection chapter can therefore display 100% before the challenge is completed. Keep individual collection checks optional when appropriate, but set the final aggregate quest to `optional: false` to track completion of that page. The required flag tracks the collection page; collection chapters remain independent of the main progression and do not gate its finale.
 
-The converter automatically connects the required exit of each progression chapter to the required entry of the next progression chapter in manifest order, skipping collection and tips chapters. Optional leaves do not become chapter bridges or block the next chapter. The last progression chapter's required exit is the pack's final goal and receives no automatic successor. Avoid adding backward cross-chapter dependencies that would create a cycle. Keep collections and tips separate from progression gates.
+#### Entries and independent starts
+
+A chapter rarely has only one sensible beginning. An entry continues the story from the previous chapter. An **independent start** is a meaningful beginning *inside* this chapter: a parallel track the player can pick up at any time because it needs nothing from earlier chapters. For example, digging radioactive soil or salvaging a potato from loot can begin as soon as the player finds them.
+
+- With exactly one unmarked root, that root is the entry. Mark every other root `"start": true`.
+- To name the entry explicitly, set the chapter's `"entry": "<quest-key>"`. Every other root must then be a start.
+- A chapter may consist only of independent starts (no entry). It then receives no bridge from the previous chapter, but the next chapter still continues from its exit.
+- A start has no dependencies inside its own chapter. It may still have an explicit cross-chapter dependency when the design really needs one.
+- Don't mark a quest as a start just to silence the validator. A root that should wait for earlier content needs a dependency.
+
+The converter automatically connects the required exit of each progression chapter to the required entry of the next progression chapter in manifest order, skipping collection and tips chapters. Independent starts never receive this bridge. Optional leaves do not become chapter bridges or block the next chapter. The last progression chapter's required exit is the pack's final goal and receives no automatic successor. Avoid adding backward cross-chapter dependencies that would create a cycle. Keep collections and tips separate from progression gates.
 
 Any two chapters may share **at most one quest**, used to continue progression. Count each chapter's own quests and the targets of its quest links as a set of quest identities; matching titles or different link-marker IDs do not create distinct quests. Authoring validation checks these chapter sets after automatic bridges are added, including pairs without a direct dependency edge. The converter places incoming links only: the next chapter displays the previous chapter's required exit, so that exit is the single shared quest. Do not also mirror the next chapter's entry into the previous chapter or add links that create a second shared quest.
 

@@ -1,14 +1,14 @@
 {
 	id: "435F64D73BEE3695"
 	filename: "435F64D73BEE3695"
-	group: "7872B0D031D4BF34"
+	group: "35AF15DADBF1F652"
 	order_index: 1
 	default_quest_shape: "circle"
 	quests: [
 		{
 			id: "4CA852E56FDA42F0"
 			x: 0.0d
-			y: 0.0d
+			y: 1.25d
 			optional: false
 			dependencies: [
 				"179A8BCACD81976D"
@@ -30,12 +30,10 @@
 		}
 		{
 			id: "7841F427E2443717"
-			x: 3.0d
+			x: 0.0d
 			y: -3.75d
 			optional: false
-			dependencies: [
-				"4CA852E56FDA42F0"
-			]
+			dependencies: []
 			dependency_requirement: "all_completed"
 			tasks: [
 				{
@@ -53,7 +51,7 @@
 		}
 		{
 			id: "6C979357D319D6E3"
-			x: 6.0d
+			x: 3.0d
 			y: -3.75d
 			optional: false
 			dependencies: [
@@ -96,7 +94,7 @@
 		}
 		{
 			id: "61742B05201C4B35"
-			x: 9.0d
+			x: 6.0d
 			y: -2.5d
 			optional: false
 			dependencies: [
@@ -129,12 +127,10 @@
 		}
 		{
 			id: "68A044618097D331"
-			x: 3.0d
+			x: 0.0d
 			y: -1.25d
 			optional: false
-			dependencies: [
-				"4CA852E56FDA42F0"
-			]
+			dependencies: []
 			dependency_requirement: "all_completed"
 			tasks: [
 				{
@@ -195,7 +191,7 @@
 		}
 		{
 			id: "6CB3307194669DFE"
-			x: 6.0d
+			x: 3.0d
 			y: -1.25d
 			optional: false
 			dependencies: [
@@ -228,7 +224,7 @@
 		}
 		{
 			id: "47310770BEB8AF71"
-			x: 9.0d
+			x: 6.0d
 			y: 0.0d
 			optional: false
 			dependencies: [
@@ -272,12 +268,10 @@
 		}
 		{
 			id: "4C3FC7E9E9E76C78"
-			x: 3.0d
+			x: 0.0d
 			y: 3.75d
 			optional: false
-			dependencies: [
-				"4CA852E56FDA42F0"
-			]
+			dependencies: []
 			dependency_requirement: "all_completed"
 			tasks: [
 				{
@@ -296,7 +290,7 @@
 		{
 			id: "4772BC30D9F0A612"
 			x: 6.0d
-			y: 3.75d
+			y: 2.5d
 			optional: false
 			dependencies: [
 				"4C3FC7E9E9E76C78"
@@ -396,7 +390,7 @@
 			id: "0AEAFA6C77F66A4B"
 			linked_quest: "179A8BCACD81976D"
 			x: -3.0d
-			y: 0.0d
+			y: 1.25d
 		}
 	]
 	autofocus_id: "4CA852E56FDA42F0"

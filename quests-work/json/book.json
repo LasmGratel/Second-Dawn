@@ -3,9 +3,16 @@
   "minecraftVersion": "1.21.1",
   "locale": "en_us",
   "description": "Act I: escape the wasteland and settle the Sea of Tranquility.",
-  "chapters": [
-    "01-the-last-shelter.json",
-    "02-lifeline.json",
-    "03-exodus.json"
+  "groups": [
+    {
+      "key": "act-1",
+      "title": "Act I: Escape the Wasteland & Settle the Sea of Tranquility",
+      "description": "Wake in Outpost-07, build a RadAway lifeline, industrialize, and move the main base to the Moon.",
+      "chapters": [
+        "01-the-last-shelter.json",
+        "02-lifeline.json",
+        "03-exodus.json"
+      ]
+    }
   ]
 }

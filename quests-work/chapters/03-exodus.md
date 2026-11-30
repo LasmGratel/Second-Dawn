@@ -1,8 +1,8 @@
 # Heavy Industry & Exodus
 
-Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon.
+Act I: Escape the Wasteland & Settle the Sea of Tranquility · Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon.
 
-Kind: progression. Generated from `json/03-exodus.json`; edit the JSON, not this file.
+Kind: progression. Entry: `backbone`. Generated from `json/03-exodus.json`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Kind: progression. Generated from `json/03-exodus.json`; edit the JSON, not this
 | `laser-drill` | Deep Core Extraction | industrialforegoing:ore_laser_base ×1, industrialforegoing:laser_drill ×1 | backbone | — |
 | `fission` | Splitting the Atom | nuclearcraftneohaul:solid_fuel_fission_controller ×1, nuclearcraftneohaul:fission_fuel_cell ×1, nuclearcraftneohaul:leu_235_ox ×1 | backbone | — |
 | `warning` | Warning from Above | seconddawn:signal_beacon ×1 (consumed) | fission | seconddawn:orbital_guidance_core ×1 |
-| `telescope` | Eyes on the Sky | unbound:refractor_telescope ×1 | backbone | — |
+| `telescope` | Eyes on the Sky **(independent start)** | unbound:refractor_telescope ×1 | — | — |
 | `propellant` | Propellant | unbound:refinery ×1, unbound:fuel_canister ×8 | telescope, fission | — |
 | `charging` | Charging Station | unbound:charging_station ×1, unbound:battery_mk1 ×1 | telescope | — |
 | `life-support` | Life Support | unbound:dressing_table ×1, unbound:spacesuit_helmet ×1, unbound:spacesuit_chestplate ×1, unbound:spacesuit_leggings ×1, unbound:spacesuit_boots ×1, unbound:oxygen_tank_mk1 ×1, unbound:suit_station_mk1 ×1, unbound:suit_cooler ×1, unbound:suit_heater ×1 | telescope | — |

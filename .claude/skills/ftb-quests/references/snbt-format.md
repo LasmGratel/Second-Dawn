@@ -126,6 +126,15 @@ The `lang/*.snbt` file has **unquoted keys** with colon-space (`: `) separator â
 ```
 
 ### Color Codes
-Use `&` prefix: `&0`-`&9`, `&a`-`&f` for colors. `&l` bold, `&n` underline, `&o` italic, `&m` strikethrough, `&r` reset.
+Use `&` prefix: `&0`-`&9`, `&a`-`&f` for colors. `&l` bold, `&n` underline, `&o` italic, `&m` strikethrough, `&k` obfuscated, `&r` reset, `&z` rainbow, `&#RRGGBB` hex color.
 
 Example: `"&4&lWARNING: &rThis quest is dangerous!"`
+
+### Literal ampersands: always `\&`
+FTB Library parses every `&` as the start of a formatting code. Any other character after an unescaped `&`, including a space, punctuation or the end of the string, makes the whole line render as a red error, for example *"Invalid formatting! You must escape whitespace after & with \&!"*. Write a literal ampersand as `\&`. The SNBT string escapes the backslash, so the file contains two:
+
+```snbt
+quest.7942A6A571A4C5EB.title: "Rations \\& Fermentation"
+```
+
+The parser also removes any other unescaped backslash, so a literal backslash is `\\` in the displayed text (four in SNBT source). `validate.mjs` reports unescaped ampersands in `lang/*.snbt` values and in inline chapter text (`unescaped_ampersand`).

@@ -72,17 +72,41 @@ function reachable(start, adjacent) {
   return seen;
 }
 
+/** Chapter file references in manifest order, flattened across groups. */
+export function chapterFiles(book) {
+  return book.groups ? book.groups.flatMap(group => group.chapters) : book.chapters;
+}
+
+/**
+ * Normalize chapter groups. A flat manifest gets one implicit group keyed "book" and titled with the
+ * book title, which keeps the `group:book` ID of books written before groups existed.
+ */
+function normalizeGroups(book, chapters) {
+  if (!book.groups) return [{ key: 'book', title: book.title, description: undefined, chapterKeys: chapters.map(chapter => chapter.key), implicit: true }];
+  const seen = new Set();
+  let offset = 0;
+  return book.groups.map(group => {
+    if (seen.has(group.key)) fail(`Duplicate group key: ${group.key}`);
+    seen.add(group.key);
+    const chapterKeys = chapters.slice(offset, offset + group.chapters.length).map(chapter => chapter.key);
+    offset += group.chapters.length;
+    return { key: group.key, title: group.title, description: group.description, chapterKeys, implicit: false };
+  });
+}
+
 /** Validate authored content and return a normalized DAG without changing input. */
 export function analyzeBook(book, chapters) {
   validate(book, validateBook, 'Book');
-  if (!Array.isArray(chapters) || chapters.length !== book.chapters.length) {
+  const files = chapterFiles(book);
+  if (new Set(files).size !== files.length) fail('Book: a chapter file is listed more than once');
+  if (!Array.isArray(chapters) || chapters.length !== files.length) {
     fail('Book: chapter count does not match the manifest');
   }
   const chapterByKey = new Map();
   const quests = new Map();
   const chapterGraphs = new Map();
   for (const [index, chapter] of chapters.entries()) {
-    validate(chapter, validateChapter, `Chapter ${book.chapters[index]}`);
+    validate(chapter, validateChapter, `Chapter ${files[index]}`);
     if (chapterByKey.has(chapter.key)) fail(`Duplicate chapter key: ${chapter.key}`);
     chapterByKey.set(chapter.key, chapter);
     const questKeys = [];
@@ -134,17 +158,42 @@ export function analyzeBook(book, chapters) {
     const incoming = new Map(questKeys.map(key => [key, []]));
     for (const edge of local) incoming.get(edge.to).push(edge.from);
     const roots = questKeys.filter(key => incoming.get(key).length === 0);
+    const starts = questKeys.filter(key => quests.get(key).start);
     let entry = null;
     let exit = null;
+    if (chapter.kind !== 'progression') {
+      if (chapter.entry !== undefined) fail(`Chapter ${chapter.key}: only progression chapters have an entry`);
+      if (starts.length) fail(`Chapter ${chapter.key}: only progression chapters have independent starts (${starts.join(', ')})`);
+    }
     if (chapter.kind === 'progression') {
       if (questKeys.length < 2) fail(`Chapter ${chapter.key}: progression needs at least two quests; isolated nodes belong in tips`);
-      if (roots.length !== 1) {
-        fail(`Chapter ${chapter.key}: progression needs one entry (found ${roots.length} entries)`);
+      for (const start of starts) {
+        if (incoming.get(start).length) fail(`${start}: an independent start cannot depend on quests in its own chapter`);
       }
-      [entry] = roots;
-      if (quests.get(entry).optional) fail(`Chapter ${chapter.key}: progression entry ${entry} must be required`);
-      if (reachable(entry, outgoing).size !== questKeys.length) {
-        fail(`Chapter ${chapter.key}: every progression quest must be reachable from the entry`);
+      // The entry continues from the previous progression chapter. Other roots must be marked as
+      // independent starts: meaningful beginnings inside this chapter that need nothing earlier.
+      const unmarked = roots.filter(key => !quests.get(key).start);
+      if (chapter.entry !== undefined) {
+        entry = `${chapter.key}/${chapter.entry}`;
+        if (!quests.has(entry) || quests.get(entry).chapterKey !== chapter.key) fail(`Chapter ${chapter.key}: unknown entry ${chapter.entry}`);
+        if (quests.get(entry).start) fail(`Chapter ${chapter.key}: entry ${chapter.entry} cannot also be an independent start`);
+        if (incoming.get(entry).length) fail(`Chapter ${chapter.key}: entry ${chapter.entry} cannot depend on quests in its own chapter`);
+        const others = unmarked.filter(key => key !== entry);
+        if (others.length) {
+          fail(`Chapter ${chapter.key}: roots ${others.join(', ')} have no local dependencies; add dependencies or mark them "start": true`);
+        }
+      } else if (unmarked.length === 1) {
+        [entry] = unmarked;
+      } else if (unmarked.length > 1) {
+        fail(`Chapter ${chapter.key}: progression has ${unmarked.length} unmarked roots (${unmarked.join(', ')}); `
+          + 'name the one that continues from the previous chapter in the chapter\'s "entry" and mark the others "start": true');
+      }
+      if (entry && quests.get(entry).optional) fail(`Chapter ${chapter.key}: progression entry ${entry} must be required`);
+      if (!entry && !starts.length) fail(`Chapter ${chapter.key}: progression needs an entry or at least one independent start`);
+      const seen = new Set();
+      for (const root of [entry, ...starts].filter(Boolean)) reachable(root, outgoing).forEach(key => seen.add(key));
+      if (seen.size !== questKeys.length) {
+        fail(`Chapter ${chapter.key}: every progression quest must be reachable from the entry or an independent start`);
       }
       const requiredKeys = questKeys.filter(key => !quests.get(key).optional);
       const requiredEdges = local.filter(edge => !quests.get(edge.from).optional && !quests.get(edge.to).optional);
@@ -167,13 +216,15 @@ export function analyzeBook(book, chapters) {
       if (isolated.length) fail(`Chapter ${chapter.key}: isolated collection quests belong in tips: ${isolated.join(', ')}`);
       if (depth < 1 || depth > 2) fail(`Chapter ${chapter.key}: collection depth must be 1 or 2 edges (found ${depth})`);
     }
-    Object.assign(graph, { entry, exit, order, depth });
+    Object.assign(graph, { entry, starts, exit, order, depth });
   }
 
   let previous = null;
   for (const graph of chapterGraphs.values()) {
     if (graph.chapter.kind !== 'progression') continue;
-    if (previous) {
+    // A chapter made only of independent starts has no entry and receives no bridge;
+    // the next chapter still continues from its exit.
+    if (previous && graph.entry) {
       const next = quests.get(graph.entry);
       if (!next.dependencies.includes(previous.exit)) {
         next.dependencies.push(previous.exit);
@@ -189,7 +240,8 @@ export function analyzeBook(book, chapters) {
     const optional = quest.dependencies.find(dependency => quests.get(dependency).optional);
     if (optional) fail(`${quest.fullKey}: required progression quest cannot depend on optional quest ${optional}`);
   }
-  const graph = { book, chapters, quests, chapterGraphs, edges, order };
+  const groups = normalizeGroups(book, chapters);
+  const graph = { book, chapters, groups, quests, chapterGraphs, edges, order };
   const conflicts = findSharedQuestConflicts(projectChapterQuests(graph));
   if (conflicts.length) {
     fail(conflicts.map(({ left, right, questKeys }) => `Chapters ${left} and ${right} share ${questKeys.length} quests (${questKeys.join(', ')}); at most one shared quest is allowed for continuation`).join('; '));
@@ -223,7 +275,7 @@ export async function loadBook(manifestPath) {
   validate(book, validateBook, `Book ${manifest}`);
   const root = await realpath(path.dirname(manifest));
   const chapters = [];
-  for (const reference of book.chapters) {
+  for (const reference of chapterFiles(book)) {
     if (path.isAbsolute(reference) || path.win32.isAbsolute(reference)) {
       fail(`Chapter path must be relative to the manifest directory: ${reference}`);
     }

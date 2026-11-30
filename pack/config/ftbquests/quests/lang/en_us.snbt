@@ -1,5 +1,5 @@
 {
-	chapter_group.7872B0D031D4BF34.title: "Second Dawn"
+	chapter_group.35AF15DADBF1F652.title: "Act I: Escape the Wasteland \\& Settle the Sea of Tranquility"
 	chapter.6902D5A505A9EC12.title: "The Last Shelter"
 	chapter.6902D5A505A9EC12.chapter_subtitle: [
 		"Act I · Chapter 1 (0-3 h): seal Outpost-07, restore power and scrub the air."
@@ -79,7 +79,7 @@
 	quest.4772BC30D9F0A612.quest_desc: [
 		"Dead soil won't take a hoe. Grow the potatoes indoors on &eHydroponic Beds&r instead: dirt on top, crop on the dirt, power and water below."
 	]
-	quest.14B134B726A37908.title: "Staple Rations & Fermentation"
+	quest.14B134B726A37908.title: "Staple Rations \\& Fermentation"
 	quest.14B134B726A37908.quest_desc: [
 		"Half the harvest feeds you. The other half goes into an Immersive Engineering &eFermenter&r, which turns potatoes into ethanol. Two baked potatoes and a nugget also make Canned Rations."
 	]
@@ -88,7 +88,7 @@
 		"Two iodine, one plastic and 250 mB of ethanol in the Dissolution Chamber make one RadAway. Automate it."
 		"With RadAway in stock, radiation stops being a wall. The terminal decodes orbital radar coordinates: there is clean sky above the ash."
 	]
-	chapter.6052FDBF6057BF8E.title: "Heavy Industry & Exodus"
+	chapter.6052FDBF6057BF8E.title: "Heavy Industry \\& Exodus"
 	chapter.6052FDBF6057BF8E.chapter_subtitle: [
 		"Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon."
 	]
@@ -112,7 +112,7 @@
 	]
 	quest.4D3C9EB2C8593C0A.title: "Eyes on the Sky"
 	quest.4D3C9EB2C8593C0A.quest_desc: [
-		"In Unbound you can only fly to worlds you've found through a telescope. Find the Moon through the ash on a clear night."
+		"In Unbound you can only fly to worlds you've found through a telescope. Even before the factories are up, find the Moon through the ash on a clear night."
 	]
 	quest.533CB5076FBFEC09.title: "Propellant"
 	quest.533CB5076FBFEC09.quest_desc: [

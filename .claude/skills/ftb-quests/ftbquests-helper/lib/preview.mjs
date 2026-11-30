@@ -55,7 +55,15 @@ export function renderBookSvg(graph, layouts, options = {}) {
   const panels = [];
   const box = { width: 190, height: 64 }, linkBox = { width: 170, height: 64 };
   let top = 92, svgWidth = 900;
+  const groupStarts = new Map();
+  for (const group of graph.groups ?? []) {
+    if (!group.implicit && group.chapterKeys.length) groupStarts.set(group.chapterKeys[0], group.title);
+  }
   for (const chapter of graph.chapters) {
+    if (groupStarts.has(chapter.key)) {
+      panels.push(`<text x="24" y="${top + 26}" font-size="23" font-weight="700" fill="#334155">${xml(groupStarts.get(chapter.key))}</text>`);
+      top += 44;
+    }
     const layout = layouts.get(chapter.key);
     if (!layout) throw new Error(`Missing preview layout for chapter ${chapter.key}.`);
     const all = [...layout.positions.values(), ...layout.links];
@@ -94,8 +102,8 @@ export function renderBookSvg(graph, layouts, options = {}) {
     for (const [key, position] of nodes) {
       const quest = graph.quests.get(key);
       const label = quest?.title ?? key;
-      content.push(`<g><title>${xml(label)}${quest?.optional ? ' (optional)' : ''}</title>`);
-      content.push(`<rect x="${position.x - box.width / 2}" y="${position.y - box.height / 2}" width="${box.width}" height="${box.height}" rx="9" fill="${colors.fill}" stroke="${colors.accent}" stroke-width="1.8"${quest?.optional ? ' stroke-dasharray="5 4"' : ''}/>`);
+      content.push(`<g><title>${xml(label)}${quest?.optional ? ' (optional)' : ''}${quest?.start ? ' (independent start)' : ''}</title>`);
+      content.push(`<rect x="${position.x - box.width / 2}" y="${position.y - box.height / 2}" width="${box.width}" height="${box.height}" rx="9" fill="${colors.fill}" stroke="${quest?.start ? '#16a34a' : colors.accent}" stroke-width="${quest?.start ? 3.2 : 1.8}"${quest?.optional ? ' stroke-dasharray="5 4"' : ''}/>`);
       content.push(svgText(label, position.x, position.y), '</g>');
     }
     for (const [key, position] of linkNodes) {
@@ -116,7 +124,7 @@ export function renderBookSvg(graph, layouts, options = {}) {
 <rect width="100%" height="100%" fill="#f1f5f9"/>
 <g font-family="'Segoe UI', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#0f172a">
 <text x="24" y="38" font-size="26" font-weight="700">${xml(title)}</text>
-<text x="24" y="64" font-size="13" fill="#475569">Arrows show prerequisites · dashed nodes are optional · rounded links lead to another chapter</text>
+<text x="24" y="64" font-size="13" fill="#475569">Arrows show prerequisites · dashed nodes are optional · green nodes are independent starts · rounded links lead to another chapter</text>
 ${panels.join('\n')}
 </g></svg>\n`;
 }

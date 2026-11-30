@@ -9,6 +9,7 @@ import { layoutBook } from './layout.mjs';
 import { stringifySnbt, double, long } from './serialize.mjs';
 import { parseSnbt } from './snbt.mjs';
 import { validateDocument } from './validator.mjs';
+import { escapeAmpersands } from './text-format.mjs';
 
 const runFile = promisify(execFile);
 const utility = fileURLToPath(new URL('./ftbq.mjs', import.meta.url));
@@ -16,7 +17,9 @@ const hexId = /^[0-9A-F]{16}$/;
 // 1.21.1 reads hexadecimal references via Java Long.parseLong(..., 16).
 // IDs 0 and 1 are reserved. Random bytes from ftbq.mjs need this extra filter.
 const compatibleId = id => typeof id === 'string' && hexId.test(id) && id[0] < '8' && BigInt(`0x${id}`) > 1n;
-const lines = value => value === undefined ? [] : (Array.isArray(value) ? value : [value]).flatMap(line => line.split(/\r?\n/));
+const lines = value => value === undefined ? [] : (Array.isArray(value) ? value : [value]).flatMap(line => line.split(/\r?\n/)).map(escapeAmpersands);
+// Player-facing text goes through FTB Library's formatter: a literal '&' must be written '\&'.
+const text = value => escapeAmpersands(value);
 
 async function loadIds(filename) {
   let source;
@@ -84,7 +87,7 @@ function rewardToNative(reward, id) {
 }
 
 function idKeys(graph, layouts) {
-  const keys = ['group:book'];
+  const keys = graph.groups.map(group => `group:${group.key}`);
   for (const chapter of graph.chapters) {
     keys.push(`chapter:${chapter.key}`);
     for (const quest of chapter.quests) {
@@ -101,28 +104,35 @@ function idKeys(graph, layouts) {
 async function makeDocuments(graph, layouts, ids) {
   const files = new Map();
   const locale = {};
-  const group = ids['group:book'];
-  locale[`chapter_group.${group}.title`] = graph.book.title;
+  const groupOf = new Map();
+  const orderInGroup = new Map();
+  for (const group of graph.groups) {
+    const groupId = ids[`group:${group.key}`];
+    locale[`chapter_group.${groupId}.title`] = text(group.title);
+    group.chapterKeys.forEach((key, index) => { groupOf.set(key, groupId); orderInGroup.set(key, index); });
+  }
   files.set('quests/data.snbt', { kind: 'data', document: {
     version: 13, fallback_locale: graph.book.locale, default_quest_shape: 'circle',
     default_consume_items: false, default_autoclaim_rewards: 'disabled',
     default_reward_team: false, progression_mode: 'linear',
   } });
-  files.set('quests/chapter_groups.snbt', { kind: 'chapterGroups', document: { chapter_groups: [{ id: group, order_index: 0 }] } });
-  for (const [index, chapter] of graph.chapters.entries()) {
+  files.set('quests/chapter_groups.snbt', { kind: 'chapterGroups', document: {
+    chapter_groups: graph.groups.map((group, index) => ({ id: ids[`group:${group.key}`], order_index: index })),
+  } });
+  for (const chapter of graph.chapters) {
     const id = ids[`chapter:${chapter.key}`];
     const layout = layouts.get(chapter.key);
-    locale[`chapter.${id}.title`] = chapter.name;
+    locale[`chapter.${id}.title`] = text(chapter.name);
     if (lines(chapter.description).length) locale[`chapter.${id}.chapter_subtitle`] = lines(chapter.description);
     const native = {
-      id, filename: id, group, order_index: index,
+      id, filename: id, group: groupOf.get(chapter.key), order_index: orderInGroup.get(chapter.key),
       default_quest_shape: chapter.kind === 'tips' ? 'square' : 'circle',
       quests: chapter.quests.map(raw => {
         const full = `${chapter.key}/${raw.key}`;
         const quest = graph.quests.get(full);
         const questId = ids[`quest:${full}`];
         const { x, y } = layout.positions.get(full);
-        locale[`quest.${questId}.title`] = quest.title;
+        locale[`quest.${questId}.title`] = text(quest.title);
         if (lines(quest.description).length) locale[`quest.${questId}.quest_desc`] = lines(quest.description);
         return {
           id: questId, x: double(x), y: double(y), optional: quest.optional,
@@ -137,8 +147,9 @@ async function makeDocuments(graph, layouts, ids) {
         x: double(link.x), y: double(link.y),
       })),
     };
-    const entry = graph.chapterGraphs.get(chapter.key).entry;
-    if (entry) native.autofocus_id = ids[`quest:${entry}`];
+    const { entry, starts } = graph.chapterGraphs.get(chapter.key);
+    const focus = entry ?? starts?.[0];
+    if (focus) native.autofocus_id = ids[`quest:${focus}`];
     files.set(`quests/chapters/${id}.snbt`, { kind: 'chapter', document: native });
   }
   files.set(`quests/lang/${graph.book.locale}.snbt`, { kind: 'lang', document: locale });
@@ -193,5 +204,5 @@ export async function convertBook(manifestPath, { out, version, ids: idsPath, la
     await mkdir(path.dirname(target), { recursive: true });
     await writeFile(target, source, { flag: 'wx' });
   }
-  return { graph, layouts, ids: state.ids, idsPath: statePath, output, files: [...files.keys()], chapters: graph.chapters.length, quests: graph.quests.size };
+  return { graph, layouts, ids: state.ids, idsPath: statePath, output, files: [...files.keys()], groups: graph.groups.length, chapters: graph.chapters.length, quests: graph.quests.size };
 }
