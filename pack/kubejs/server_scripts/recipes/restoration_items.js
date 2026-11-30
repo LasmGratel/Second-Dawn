@@ -1,23 +1,10 @@
-// Recipes for the restoration project chain. Each step pulls in at least two of the
-// four tech mods plus off-world materials (the #seconddawn:materials/* tags from tags.js).
-// pick() takes the first item ID that exists, so a renamed NC/QMD item never breaks loading;
-// a barrier in JEI means none of the candidates exist and the IDs need fixing (Phase 0).
-
-const sdPick = function () {
-  for (let i = 0; i < arguments.length; i++) {
-    try {
-      if (!Item.of(arguments[i]).isEmpty()) return arguments[i]
-    } catch (e) { /* unknown id */ }
-  }
-  console.warn(`[SecondDawn] none of [${Array.prototype.join.call(arguments, ', ')}] exist; using barrier`)
-  return 'minecraft:barrier'
-}
+// Recipes for the restoration project chain. Each step pulls in several tech/magic mods plus
+// off-world materials (the #seconddawn:materials/* tags from tags.js). All IDs verified in export/.
 
 ServerEvents.recipes(event => {
-  // VERIFY NuclearCraft Neohaul part IDs; Mekanism equivalents are the fallback.
-  const ncPlateBasic = sdPick('nuclearcraft:plate_basic', 'nuclearcraft:basic_plating', 'mekanism:alloy_infused')
-  const ncPlateAdv = sdPick('nuclearcraft:plate_advanced', 'nuclearcraft:advanced_plating', 'mekanism:alloy_reinforced')
-  const ncPlateElite = sdPick('nuclearcraft:plate_elite', 'nuclearcraft:elite_plating', 'mekanism:alloy_atomic')
+  const ncPlateBasic = 'nuclearcraftneohaul:basic_plating'
+  const ncPlateAdv = 'nuclearcraftneohaul:advanced_plating'
+  const ncPlateElite = 'nuclearcraftneohaul:elite_plating'
 
   // ---- Stage 1: Atmospheric Processor Array ----
   event.shaped('seconddawn:lunar_filter_matrix', ['RPR', 'PEP', 'RPR'], {
@@ -37,7 +24,7 @@ ServerEvents.recipes(event => {
     O: 'seconddawn:martian_oxidizer_core',
     C: 'mekanism:elite_control_circuit',
     H: 'immersiveengineering:heavy_engineering',
-    S: 'immersiveengineering:plate_steel'
+    S: 'ae2:engineering_processor'
   })
 
   // ---- Stage 2: Hydro-Condenser ----
@@ -75,7 +62,7 @@ ServerEvents.recipes(event => {
   event.shaped('seconddawn:bio_seeder', ['NBN', 'LXL', 'NBN'], {
     N: 'seconddawn:titan_nitrogen_cell',
     B: 'seconddawn:thalassian_biosample',
-    L: 'immersiveengineering:light_engineering',
+    L: 'botania:terrasteel_ingot',
     X: 'mekanism:alloy_atomic'
   })
 
@@ -96,6 +83,6 @@ ServerEvents.recipes(event => {
     C: 'seconddawn:gaia_catalyst',
     S: 'mekanism:ultimate_control_circuit',
     B: 'seconddawn:thalassian_biosample',
-    N: 'minecraft:nether_star'
+    N: 'draconicevolution:awakened_core'
   })
 })

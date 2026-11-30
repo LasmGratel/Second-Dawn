@@ -1,0 +1,301 @@
+{
+	id: "6902D5A505A9EC12"
+	filename: "6902D5A505A9EC12"
+	group: "7872B0D031D4BF34"
+	order_index: 0
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "2FFDE729BEB9EBD4"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: []
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "5C58A82165FC65B9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "07062A603673D11F"
+					type: "item"
+					item: {
+						id: "seconddawn:salvage_crowbar"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "381DF39A79DFEEE3"
+					type: "item"
+					item: {
+						id: "seconddawn:canned_rations"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "249CA752D1751D99"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:radaway"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "785614207169E0A2"
+			x: 3.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"2FFDE729BEB9EBD4"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3D9D34ABEAC7D1FE"
+					type: "item"
+					item: {
+						id: "seconddawn:scrap_metal"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "20CEEB9A87FBD855"
+					type: "item"
+					item: {
+						id: "seconddawn:rusted_circuitry"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+				{
+					id: "5A9316FACC18F548"
+					type: "item"
+					item: {
+						id: "immersiveengineering:plate_lead"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "2B41E07DF610CC6B"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:geiger_counter"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "5EC10A4F58B37A88"
+					type: "item"
+					item: {
+						id: "mekanism:hazmat_mask"
+						count: 1
+					}
+					count: 1
+				}
+			]
+		}
+		{
+			id: "4168FFB6185E3602"
+			x: 3.0d
+			y: 1.25d
+			optional: true
+			dependencies: [
+				"2FFDE729BEB9EBD4"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "02A3D76414EFC359"
+					type: "item"
+					item: {
+						id: "immersiveengineering:hammer"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "714D291118EA7171"
+					type: "item"
+					item: {
+						id: "immersiveengineering:manual"
+						count: 1
+					}
+					count: 1
+				}
+			]
+		}
+		{
+			id: "7B4D6D999C44DB1C"
+			x: 6.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"785614207169E0A2"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "4DB2A4AB87BB6D3E"
+					type: "item"
+					item: {
+						id: "immersiveengineering:concrete_leaded"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "010957429E9B3C52"
+					type: "item"
+					item: {
+						id: "minecraft:iron_door"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7AA2FFE4A23F4CC1"
+					type: "item"
+					item: {
+						id: "immersiveengineering:lantern"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "65D1D6C5A92461C9"
+					type: "item"
+					item: {
+						id: "immersiveengineering:crate"
+						count: 1
+					}
+					count: 2
+				}
+			]
+		}
+		{
+			id: "2DE036030689996B"
+			x: 6.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"785614207169E0A2"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1FEB3E6C06CC288D"
+					type: "item"
+					item: {
+						id: "mekanismgenerators:heat_generator"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "2AA714ABC4DF933E"
+					type: "item"
+					item: {
+						id: "immersiveengineering:capacitor_lv"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "1842C9C8098D63B8"
+					type: "item"
+					item: {
+						id: "immersiveengineering:wirecoil_copper"
+						count: 1
+					}
+					count: 8
+				}
+				{
+					id: "5BEA48731527F7C4"
+					type: "item"
+					item: {
+						id: "immersiveengineering:connector_lv"
+						count: 1
+					}
+					count: 4
+				}
+			]
+		}
+		{
+			id: "179A8BCACD81976D"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"7B4D6D999C44DB1C"
+				"2DE036030689996B"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "11C40F13F552C6FA"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:radiation_scrubber"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "42F2068BBC086236"
+					type: "item"
+					item: {
+						id: "minecraft:red_bed"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "05EB250DEBC7D0DB"
+					type: "item"
+					item: {
+						id: "seconddawn:dormant_kelp_sample"
+						count: 1
+					}
+					count: 1
+				}
+				{
+					id: "46575A9AA87ADF16"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+	quest_links: []
+	autofocus_id: "2FFDE729BEB9EBD4"
+}

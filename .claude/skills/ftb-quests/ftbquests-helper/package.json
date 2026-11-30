@@ -1,0 +1,21 @@
+{
+  "name": "ftbquests-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Content-only quest authoring, DAG layout, SNBT conversion and versioned validation for FTB Quests.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node validate.mjs",
+    "convert": "node convert.mjs",
+    "test": "node --test",
+    "questbrowser": "node lib/quest-browser.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "ajv": "^8.20.0",
+    "snbt-js": "^1.1.0"
+  }
+}

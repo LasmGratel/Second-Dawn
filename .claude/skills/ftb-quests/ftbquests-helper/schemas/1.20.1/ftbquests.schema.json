@@ -1,0 +1,1619 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ftbquests-helper.local/schemas/1.20.1/ftbquests.schema.json",
+  "title": "FTB Quests for Minecraft 1.20.1",
+  "description": "Minecraft 1.20.1 quest-book schemas, including legacy item stacks, inline chapter/quest text, item NBT matching, and lossless long projection. Select a $defs entry based on file location. Unknown registered extension types and properties remain extensible.",
+  "type": "object",
+  "$comment": "Source: https://github.com/FTBTeam/FTB-Quests/tree/a74ee04bf80e7fba2c8475112a07ace4a4abd0a6/common/src/main/java/dev/ftb/mods/ftbquests . Checked against Chapter.writeData/readData, Quest.writeData/readData, ItemTask, FluidTask, ObservationTask, and util/NBTUtils. This is a distinct 1.20.1 schema: chapter subtitles are string lists, item stacks use id/Count/tag, and item filters use match_nbt/weak_nbt_match. Static validation does not resolve game registries or cross-file references.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9A-Fa-f]{16}$",
+      "description": "Serialized FTB quest object ID. Case-insensitive hexadecimal; writers use uppercase."
+    },
+    "resourceLocation": {
+      "type": "string",
+      "pattern": "^(?:[a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+      "description": "Minecraft resource location; an omitted namespace is interpreted by Minecraft."
+    },
+    "type": {
+      "type": "string",
+      "pattern": "^[a-z0-9_.-]+(?::[a-z0-9_./-]+)?$",
+      "description": "Built-in type name or a namespaced extension type. Registered mod types cannot be enumerated offline."
+    },
+    "nbtLong": {
+      "type": "object",
+      "required": [
+        "$nbtLong"
+      ],
+      "properties": {
+        "$nbtLong": {
+          "type": "string",
+          "pattern": "^-?(?:0|[1-9][0-9]*)$"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Lossless projection of an explicit signed 64-bit SNBT L tag. The parser enforces the signed 64-bit range."
+    },
+    "nonNegativeLong": {
+      "type": "object",
+      "required": [
+        "$nbtLong"
+      ],
+      "properties": {
+        "$nbtLong": {
+          "type": "string",
+          "pattern": "^(?:0|[1-9][0-9]*)$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "integer": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "$ref": "#/$defs/nbtLong"
+        }
+      ]
+    },
+    "nonNegativeInteger": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "$ref": "#/$defs/nonNegativeLong"
+        }
+      ]
+    },
+    "number": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "$ref": "#/$defs/nbtLong"
+        }
+      ]
+    },
+    "boolean": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        }
+      ],
+      "description": "SNBT true/false or the equivalent NBT numeric byte 0/1."
+    },
+    "progressionMode": {
+      "type": "string",
+      "enum": [
+        "default",
+        "linear",
+        "flexible"
+      ]
+    },
+    "autoclaim": {
+      "type": "string",
+      "enum": [
+        "default",
+        "disabled",
+        "enabled",
+        "no_toast",
+        "invisible"
+      ]
+    },
+    "strings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "translation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "$ref": "#/$defs/strings"
+        }
+      ]
+    },
+    "vector3": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/integer"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "reference": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/id"
+        },
+        {
+          "type": "string",
+          "pattern": "^#[^\\s]+$"
+        },
+        {
+          "$ref": "#/$defs/integer"
+        }
+      ],
+      "description": "An object ID, #tag reference, or a legacy numeric ID accepted by BaseQuestFile.getID."
+    },
+    "optionalReference": {
+      "anyOf": [
+        {
+          "type": "string",
+          "const": ""
+        },
+        {
+          "$ref": "#/$defs/reference"
+        }
+      ]
+    },
+    "itemCompound": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/resourceLocation"
+        },
+        "Count": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "tag": {
+          "type": "object"
+        },
+        "count": false,
+        "components": false
+      },
+      "additionalProperties": true,
+      "description": "Minecraft 1.20.1 ItemStack compound. Use capital Count and an opaque tag compound; lowercase count and components belong to 1.20.5+ item serialization and are rejected here."
+    },
+    "item": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/resourceLocation"
+        },
+        {
+          "$ref": "#/$defs/itemCompound"
+        }
+      ],
+      "description": "Legacy 1.20.1 item representation accepted by FTB Quests NBTUtils.read: a resource-location string (implicit Count 1) or an id/Count/tag compound."
+    },
+    "object": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "icon": {
+          "$ref": "#/$defs/item"
+        },
+        "tags": {
+          "$ref": "#/$defs/strings"
+        },
+        "title": {
+          "type": "string"
+        },
+        "custom_id": {
+          "type": "string"
+        },
+        "disable_toast": {
+          "$ref": "#/$defs/boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "quest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "x": {
+          "$ref": "#/$defs/number"
+        },
+        "y": {
+          "$ref": "#/$defs/number"
+        },
+        "size": {
+          "$ref": "#/$defs/number"
+        },
+        "icon_scale": {
+          "$ref": "#/$defs/number"
+        },
+        "shape": {
+          "type": "string"
+        },
+        "guide_page": {
+          "type": "string"
+        },
+        "min_required_dependencies": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "min_width": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "invisible_until_tasks": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "max_completable_dependents": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "repeat_cooldown": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "hide_dependency_lines": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_dependent_lines": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_until_deps_visible": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_until_deps_complete": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_text_until_complete": {
+          "$ref": "#/$defs/boolean"
+        },
+        "disable_jei": {
+          "$ref": "#/$defs/boolean"
+        },
+        "optional": {
+          "$ref": "#/$defs/boolean"
+        },
+        "can_repeat": {
+          "$ref": "#/$defs/boolean"
+        },
+        "invisible": {
+          "$ref": "#/$defs/boolean"
+        },
+        "ignore_reward_blocking": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_details_until_startable": {
+          "$ref": "#/$defs/boolean"
+        },
+        "require_sequential_tasks": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_lock_icon": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide": {
+          "$ref": "#/$defs/boolean"
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        },
+        "dependency_requirement": {
+          "type": "string",
+          "enum": [
+            "all_completed",
+            "one_completed",
+            "all_started",
+            "one_started"
+          ]
+        },
+        "progression_mode": {
+          "$ref": "#/$defs/progressionMode"
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/task"
+          }
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reward"
+          }
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "description": {
+          "$ref": "#/$defs/strings"
+        },
+        "min_required_tasks": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "incompatible": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        }
+      },
+      "additionalProperties": true,
+      "required": [
+        "id"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ]
+    },
+    "task": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "$ref": "#/$defs/type"
+        },
+        "optional_task": {
+          "$ref": "#/$defs/boolean"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "item",
+                  "ftbquests:item"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "item": {
+                "$ref": "#/$defs/item"
+              },
+              "count": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "consume_items": {
+                "$ref": "#/$defs/boolean"
+              },
+              "only_from_crafting": {
+                "$ref": "#/$defs/boolean"
+              },
+              "task_screen_only": {
+                "$ref": "#/$defs/boolean"
+              },
+              "match_nbt": {
+                "$ref": "#/$defs/boolean"
+              },
+              "weak_nbt_match": {
+                "$ref": "#/$defs/boolean"
+              },
+              "match_components": false
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "kill",
+                  "ftbquests:kill"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "entity": {
+                "type": "string"
+              },
+              "entityTypeTag": {
+                "type": "string"
+              },
+              "custom_name": {
+                "type": "string"
+              },
+              "nbt_filter": {
+                "type": "string"
+              },
+              "value": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "location",
+                  "ftbquests:location"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "dimension": {
+                "type": "string"
+              },
+              "ignore_dimension": {
+                "$ref": "#/$defs/boolean"
+              },
+              "position": {
+                "$ref": "#/$defs/vector3"
+              },
+              "size": {
+                "$ref": "#/$defs/vector3"
+              },
+              "radius": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "advancement",
+                  "ftbquests:advancement"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "advancement": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "biome",
+                  "ftbquests:biome"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "biome": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "dimension",
+                  "ftbquests:dimension"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "dimension": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "structure",
+                  "ftbquests:structure"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "structure": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "stage",
+                  "ftbquests:stage"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "stage": {
+                "type": "string"
+              },
+              "team_stage": {
+                "$ref": "#/$defs/boolean"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "stat",
+                  "ftbquests:stat"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "stat": {
+                "type": "string"
+              },
+              "value": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "energy",
+                  "ftbquests:energy"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "max_input": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "forge_energy",
+                  "ftbquests:forge_energy"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "max_input": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "fluid",
+                  "ftbquests:fluid"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "fluid": {
+                "$ref": "#/$defs/resourceLocation"
+              },
+              "amount": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "nbt": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "xp",
+                  "ftbquests:xp"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "points": {
+                "$ref": "#/$defs/boolean"
+              },
+              "value": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "observation",
+                  "ftbquests:observation"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "timer": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "observe_type": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "to_observe": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "interaction",
+                  "ftbquests:interaction"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "interaction_type": {
+                "type": "string"
+              },
+              "to_interact": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "custom",
+                  "ftbquests:custom"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "recipe_focus": {
+                "$ref": "#/$defs/item"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": true,
+      "description": "Known task payloads are checked by type. Item tasks use 1.20.1 match_nbt/weak_nbt_match; unknown addon types keep their own payloads."
+    },
+    "reward": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "type": {
+          "$ref": "#/$defs/type"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/rewardPayload"
+        }
+      ],
+      "additionalProperties": true
+    },
+    "weightedReward": {
+      "type": "object",
+      "properties": {
+        "weight": {
+          "$ref": "#/$defs/number"
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/rewardPayload"
+        }
+      ],
+      "additionalProperties": true,
+      "description": "A table entry defaults to the item type. Legacy tables may omit entry IDs; the mod assigns them on load."
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "$ref": "#/$defs/number"
+        },
+        "y": {
+          "$ref": "#/$defs/number"
+        },
+        "width": {
+          "$ref": "#/$defs/number"
+        },
+        "height": {
+          "$ref": "#/$defs/number"
+        },
+        "rotation": {
+          "$ref": "#/$defs/number"
+        },
+        "image": {
+          "type": "string"
+        },
+        "alpha": {
+          "$ref": "#/$defs/integer"
+        },
+        "color": {
+          "$ref": "#/$defs/integer"
+        },
+        "order": {
+          "$ref": "#/$defs/integer"
+        },
+        "text_inset": {
+          "$ref": "#/$defs/integer"
+        },
+        "hover": {
+          "$ref": "#/$defs/strings"
+        },
+        "click": {
+          "type": "string"
+        },
+        "click_action": {
+          "type": "string"
+        },
+        "text_h_align": {
+          "type": "string"
+        },
+        "text_v_align": {
+          "type": "string"
+        },
+        "dev": {
+          "$ref": "#/$defs/boolean"
+        },
+        "corner": {
+          "$ref": "#/$defs/boolean"
+        },
+        "position_locked": {
+          "$ref": "#/$defs/boolean"
+        },
+        "text_on_image": {
+          "$ref": "#/$defs/boolean"
+        },
+        "text_shadow": {
+          "$ref": "#/$defs/boolean"
+        },
+        "dependency": {
+          "$ref": "#/$defs/optionalReference"
+        }
+      },
+      "additionalProperties": true
+    },
+    "questLink": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "linked_quest": {
+          "$ref": "#/$defs/reference"
+        },
+        "x": {
+          "$ref": "#/$defs/number"
+        },
+        "y": {
+          "$ref": "#/$defs/number"
+        },
+        "size": {
+          "$ref": "#/$defs/number"
+        },
+        "shape": {
+          "type": "string"
+        },
+        "hide_dependency_lines": {
+          "$ref": "#/$defs/boolean"
+        },
+        "dep_line_visibility": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/boolean"
+          }
+        }
+      },
+      "additionalProperties": true,
+      "required": [
+        "id",
+        "linked_quest"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ]
+    },
+    "chapter": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "filename": {
+          "type": "string"
+        },
+        "default_quest_shape": {
+          "type": "string"
+        },
+        "group": {
+          "$ref": "#/$defs/optionalReference"
+        },
+        "order_index": {
+          "$ref": "#/$defs/integer"
+        },
+        "default_quest_size": {
+          "$ref": "#/$defs/number"
+        },
+        "default_min_width": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "always_invisible": {
+          "$ref": "#/$defs/boolean"
+        },
+        "default_hide_dependency_lines": {
+          "$ref": "#/$defs/boolean"
+        },
+        "consume_items": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_quest_details_until_startable": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_quest_until_deps_visible": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_quest_until_deps_complete": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_text_until_complete": {
+          "$ref": "#/$defs/boolean"
+        },
+        "default_repeatable_quest": {
+          "$ref": "#/$defs/boolean"
+        },
+        "require_sequential_tasks": {
+          "$ref": "#/$defs/boolean"
+        },
+        "progression_mode": {
+          "$ref": "#/$defs/progressionMode"
+        },
+        "autofocus_id": {
+          "$ref": "#/$defs/optionalReference"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/image"
+          }
+        },
+        "quest_links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/questLink"
+          }
+        },
+        "quests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quest"
+          }
+        },
+        "subtitle": {
+          "$ref": "#/$defs/strings",
+          "description": "Chapter.writeData serializes rawSubtitle as a list of strings in 1.20.1; quest.subtitle is a single string."
+        }
+      },
+      "additionalProperties": true,
+      "required": [
+        "id"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ]
+    },
+    "chapterGroup": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "order_index": {
+          "$ref": "#/$defs/integer"
+        }
+      },
+      "additionalProperties": true,
+      "required": [
+        "id"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ]
+    },
+    "chapterGroups": {
+      "type": "object",
+      "properties": {
+        "chapter_groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/chapterGroup"
+          }
+        }
+      },
+      "additionalProperties": true,
+      "required": [
+        "chapter_groups"
+      ]
+    },
+    "entityWeights": {
+      "type": "object",
+      "properties": {
+        "boss": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "monster": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "passive": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        }
+      },
+      "additionalProperties": true
+    },
+    "lootCrate": {
+      "type": "object",
+      "properties": {
+        "string_id": {
+          "type": "string"
+        },
+        "item_name": {
+          "type": "string"
+        },
+        "color": {
+          "$ref": "#/$defs/integer"
+        },
+        "glow": {
+          "$ref": "#/$defs/boolean"
+        },
+        "drops": {
+          "$ref": "#/$defs/entityWeights"
+        }
+      },
+      "additionalProperties": true
+    },
+    "rewardTable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "allOf": [
+        {
+          "$ref": "#/$defs/rewardTablePayload"
+        }
+      ],
+      "additionalProperties": true
+    },
+    "embeddedRewardTable": {
+      "$ref": "#/$defs/rewardTablePayload"
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "default_reward_team": {
+          "$ref": "#/$defs/boolean"
+        },
+        "default_consume_items": {
+          "$ref": "#/$defs/boolean"
+        },
+        "default_quest_disable_jei": {
+          "$ref": "#/$defs/boolean"
+        },
+        "drop_loot_crates": {
+          "$ref": "#/$defs/boolean"
+        },
+        "disable_gui": {
+          "$ref": "#/$defs/boolean"
+        },
+        "pause_game": {
+          "$ref": "#/$defs/boolean"
+        },
+        "show_lock_icons": {
+          "$ref": "#/$defs/boolean"
+        },
+        "drop_book_on_death": {
+          "$ref": "#/$defs/boolean"
+        },
+        "hide_excluded_quests": {
+          "$ref": "#/$defs/boolean"
+        },
+        "default_autoclaim_rewards": {
+          "$ref": "#/$defs/autoclaim"
+        },
+        "default_quest_shape": {
+          "type": "string"
+        },
+        "lock_message": {
+          "type": "string"
+        },
+        "emergency_items_cooldown": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "detection_delay": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "version": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "emergency_items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          }
+        },
+        "loot_crate_no_drop": {
+          "$ref": "#/$defs/entityWeights"
+        },
+        "grid_scale": {
+          "$ref": "#/$defs/number"
+        },
+        "progression_mode": {
+          "$ref": "#/$defs/progressionMode"
+        }
+      },
+      "additionalProperties": true,
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ]
+    },
+    "lang": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/translation"
+      },
+      "description": "Locale tables (including splitter fragments): arbitrary translation keys map to a string or a list of strings."
+    },
+    "rewardPayload": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "type": {
+          "$ref": "#/$defs/type"
+        },
+        "team_reward": {
+          "$ref": "#/$defs/boolean"
+        },
+        "auto": {
+          "$ref": "#/$defs/autoclaim"
+        },
+        "exclude_from_claim_all": {
+          "$ref": "#/$defs/boolean"
+        },
+        "ignore_reward_blocking": {
+          "$ref": "#/$defs/boolean"
+        },
+        "disable_reward_screen_blur": {
+          "$ref": "#/$defs/boolean"
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "item",
+                  "ftbquests:item"
+                ]
+              }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "item": {
+                "$ref": "#/$defs/item"
+              },
+              "count": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "random_bonus": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              },
+              "only_one": {
+                "$ref": "#/$defs/boolean"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "command",
+                  "ftbquests:command"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "command": {
+                "type": "string"
+              },
+              "silent": {
+                "$ref": "#/$defs/boolean"
+              },
+              "elevate_perms": {
+                "$ref": "#/$defs/boolean"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "advancement",
+                  "ftbquests:advancement"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "advancement": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "stage",
+                  "ftbquests:stage"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "stage": {
+                "type": "string"
+              },
+              "remove": {
+                "$ref": "#/$defs/boolean"
+              },
+              "add": {
+                "$ref": "#/$defs/boolean"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "xp",
+                  "ftbquests:xp"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "xp": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "xp_levels",
+                  "ftbquests:xp_levels"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "xp_levels": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "currency",
+                  "ftbquests:currency"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "$ref": "#/$defs/nonNegativeInteger"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "random",
+                  "ftbquests:random"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "table_id": {
+                "$ref": "#/$defs/integer"
+              },
+              "table_data": {
+                "$ref": "#/$defs/embeddedRewardTable"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "choice",
+                  "ftbquests:choice"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "table_id": {
+                "$ref": "#/$defs/integer"
+              },
+              "table_data": {
+                "$ref": "#/$defs/embeddedRewardTable"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "all_table",
+                  "ftbquests:all_table"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "table_id": {
+                "$ref": "#/$defs/integer"
+              },
+              "table_data": {
+                "$ref": "#/$defs/embeddedRewardTable"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "loot",
+                  "ftbquests:loot"
+                ]
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "table_id": {
+                "$ref": "#/$defs/integer"
+              },
+              "table_data": {
+                "$ref": "#/$defs/embeddedRewardTable"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": true
+    },
+    "rewardTablePayload": {
+      "type": "object",
+      "properties": {
+        "order_index": {
+          "$ref": "#/$defs/integer"
+        },
+        "empty_weight": {
+          "$ref": "#/$defs/number"
+        },
+        "loot_size": {
+          "$ref": "#/$defs/nonNegativeInteger"
+        },
+        "hide_tooltip": {
+          "$ref": "#/$defs/boolean"
+        },
+        "use_title": {
+          "$ref": "#/$defs/boolean"
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/weightedReward"
+          }
+        },
+        "loot_crate": {
+          "$ref": "#/$defs/lootCrate"
+        },
+        "loot_table_id": {
+          "$ref": "#/$defs/resourceLocation"
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "#/$defs/object"
+        }
+      ],
+      "additionalProperties": true
+    }
+  }
+}

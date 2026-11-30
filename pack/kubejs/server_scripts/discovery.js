@@ -1,7 +1,7 @@
 // Phase 0 helper: writes the IDs needed to finish the pack to logs/kubejs/server.log.
 // Search the log for "[SD-DISCOVERY]". Turn this off with global.SD.debugDiscovery = false.
 
-const SD_DISCOVERY_MODS = ['unbound', 'nuclearcraft', 'qmd']
+const SD_DISCOVERY_MODS = ['unbound', 'nuclearcraftneohaul', 'qmd']
 
 ServerEvents.recipes(event => {
   if (!global.SD.debugDiscovery) return

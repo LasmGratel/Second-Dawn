@@ -1,0 +1,218 @@
+{
+  "key": "the-last-shelter",
+  "name": "The Last Shelter",
+  "description": "Act I · Chapter 1 (0-3 h): seal Outpost-07, restore power and scrub the air.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "awakening",
+      "title": "Awakening in the Ash",
+      "description": [
+        "Terminal log, Outpost-07: containment breach duration 4,382 days. Surface radiation lethal over time. Surface air toxic.",
+        "You're in the last sealed room. Out there, under the open sky, the air burns: poison and hunger until you're back under a roof or wearing a respirator.",
+        "Take the emergency kit. The crowbar is how you'll eat."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "seconddawn:salvage_crowbar",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "seconddawn:canned_rations",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:radaway",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "scavenging",
+      "title": "Scavenging the Old World",
+      "description": [
+        "Nothing grows and nothing is mined by hand here. The old world is your ore.",
+        "Right-click Scrap Piles, Rusted Wrecks and Broken Server Racks with the &eSalvage Crowbar&r to strip them for parts. Outpost lockers have more. Lead plates come from wrecks, or hammer them from lead ingots."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:scrap_metal",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "seconddawn:rusted_circuitry",
+          "count": 8,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "immersiveengineering:plate_lead",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "awakening"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:geiger_counter",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "mekanism:hazmat_mask",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "hammer",
+      "title": "Engineer's Hammer",
+      "description": [
+        "Two lead ingots and a hammer make a lead plate. The outpost workshop should still have a hammer lying around."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "immersiveengineering:hammer",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "awakening"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "immersiveengineering:manual",
+          "count": 1
+        }
+      ],
+      "optional": true
+    },
+    {
+      "key": "sealing",
+      "title": "Sealing the Breach",
+      "description": [
+        "The toxic air only reaches you where you can see the sky. Patch every hole in the breached wing with leaded concrete and hang an iron door in the empty main doorway.",
+        "Leaded concrete also stops some of the radiation."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "immersiveengineering:concrete_leaded",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "minecraft:iron_door",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "scavenging"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "immersiveengineering:lantern",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "immersiveengineering:crate",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "spark",
+      "title": "First Spark of Power",
+      "description": [
+        "No sun gets through the ash, so solar panels won't work on Earth. Burn what you have instead.",
+        "Build a &eHeat Generator&r in the generator bay, feed it coal, and charge an &eLV Capacitor&r to at least 10,000 FE. That's enough to wake the terminal."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "mekanismgenerators:heat_generator",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "immersiveengineering:capacitor_lv",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "scavenging"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "immersiveengineering:wirecoil_copper",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "immersiveengineering:connector_lv",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "key": "breathable-air",
+      "title": "Breathable Air",
+      "description": [
+        "Pack an Activated Carbon Filter into a &eRadiation Scrubber&r, put it in the alcove and give it power. It pulls the radiation out of the shelter's air, down to 0 Rad/t.",
+        "The mask can come off indoors now. The terminal's Central Database comes back online: Project Phoenix, and a water-treatment plant that kept kelp spores on ice."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:radiation_scrubber",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "sealing",
+        "spark"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:red_bed",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "seconddawn:dormant_kelp_sample",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    }
+  ]
+}

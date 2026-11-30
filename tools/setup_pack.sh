@@ -1,41 +1,35 @@
 #!/usr/bin/env bash
-# Initialise the packwiz pack (if needed) and add every mod in tools/mods.txt.
-# Requires packwiz: `paru -S packwiz-bin` (AUR) or a build from https://github.com/packwiz/packwiz
+# Build the packwiz pack from the reference Prism/MultiMC instance (the whole instance is the pack).
+#
+#   ./tools/setup_pack.sh <instance>/minecraft/mods
+#
+# Copies the instance's jars into pack/mods, then lets packwiz replace every jar it can match on
+# CurseForge with a .pw.toml metadata file (`packwiz curseforge detect`). Jars it can't match stay as
+# files; review them (Modrinth: `packwiz mr add <slug>`, or keep them bundled if their license allows).
+# Requires packwiz: `paru -S packwiz-bin` (AUR) or https://github.com/packwiz/packwiz
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PACK="$ROOT/pack"
-MODS="$ROOT/tools/mods.txt"
+MODS_SRC="${1:-}"
 
 command -v packwiz >/dev/null || { echo "packwiz not found (try: paru -S packwiz-bin)"; exit 1; }
+[[ -d "$MODS_SRC" ]] || { echo "usage: $0 <instance>/minecraft/mods"; exit 1; }
 cd "$PACK"
 
 if [[ ! -f pack.toml ]]; then
-  packwiz init \
-    --name "Second Dawn" \
-    --author "TBD" \
-    --version "0.1.0" \
-    --mc-version 1.21.1 \
-    --modloader neoforge \
-    --neoforge-latest \
-    -y
+  packwiz init --name "Second Dawn" --author "LasmGratel" --version "0.1.0" \
+    --mc-version 1.21.1 --modloader neoforge --neoforge-version 21.1.266 -y
 fi
 
-failed=()
-while read -r source slug _; do
-  [[ -z "${source:-}" || "$source" == \#* ]] && continue
-  echo ">> packwiz $source add $slug"
-  if ! packwiz -y "$source" add "$slug"; then
-    failed+=("$source $slug")
-  fi
-done < "$MODS"
-
+mkdir -p mods
+cp -n "$MODS_SRC"/*.jar mods/
+packwiz curseforge detect -y
 packwiz refresh
 
-if (( ${#failed[@]} )); then
-  echo
-  echo "These mods could not be added. Check the slug or the 1.21.1 NeoForge availability:"
-  printf '  %s\n' "${failed[@]}"
-  exit 1
-fi
-echo "Done. Import into Prism Launcher via packwiz-installer, or run: packwiz curseforge export"
+echo
+echo "Jars packwiz could not match (still bundled as files):"
+ls mods/*.jar 2>/dev/null || echo "  none"
+echo
+echo "Reminder: the reference instance runs Unbound 0.15.4, and the pack targets 0.17.0 (Thalassia)."
+echo "Update it with: packwiz update unbound   (and unbound_pack if it is a separate project)"

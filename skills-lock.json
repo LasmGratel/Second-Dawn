@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "ftb-quests": {
+      "source": "LasmGratel/ftbquests-skill",
+      "commit": "137de70c50729de145d5e7821065860d4aeafd90",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "5aa1e55af4e5377fa1c41e5fad9fd73e53a665d853d2208eb0ca64b8cb92aa92"
+    }
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "key": "exodus",
+  "name": "Heavy Industry & Exodus",
+  "description": "Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to orbit and the Moon.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "backbone",
+      "title": "Industrial Backbone",
+      "description": [
+        "RTGs can't run aerospace manufacturing. Mekanism can: an Enrichment Chamber doubles your ore, a Metallurgic Infuser makes steel."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "mekanism:enrichment_chamber",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "mekanism:metallurgic_infuser",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "mekanism:ingot_steel",
+          "count": 32,
+          "consume": false
+        }
+      ]
+    },
+    {
+      "key": "laser-drill",
+      "title": "Deep Core Extraction",
+      "description": [
+        "Mining by hand doesn't scale. An Industrial Foregoing &eLaser Drill&r on an &eOre Laser Base&r pulls ore from deep below, and lenses pick which ore."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "industrialforegoing:ore_laser_base",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "industrialforegoing:laser_drill",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "backbone"
+      ]
+    },
+    {
+      "key": "fission",
+      "title": "Splitting the Atom",
+      "description": [
+        "Rocket fuel and high-tier alloys need megawatts. Build a small NuclearCraft solid-fuel fission reactor and make its first LEU-235 oxide fuel.",
+        "Watch your heat: this planet has already had one meltdown."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:solid_fuel_fission_controller",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:fission_fuel_cell",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:leu_235_ox",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "backbone"
+      ]
+    },
+    {
+      "key": "warning",
+      "title": "Warning from Above",
+      "description": [
+        "Your reactor's neutron signature reached an orbital satellite. Incoming transmission from &cThe Silent Protocol&r: shut it down, or be shut down.",
+        "Build a &eSignal Beacon&r and answer them. &7(The Orbital Enforcer fight isn't in yet. For now, hand in the beacon to receive its Orbital Guidance Core.)&r"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:signal_beacon",
+          "count": 1,
+          "consume": true
+        }
+      ],
+      "dependencies": [
+        "fission"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "seconddawn:orbital_guidance_core",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "telescope",
+      "title": "Eyes on the Sky",
+      "description": [
+        "In Unbound you can only fly to worlds you've found through a telescope. Find the Moon through the ash on a clear night."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:refractor_telescope",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "backbone"
+      ]
+    },
+    {
+      "key": "propellant",
+      "title": "Propellant",
+      "description": [
+        "The Fuel Plant fills canisters with rocket fuel."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:refinery",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:fuel_canister",
+          "count": 8,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "telescope",
+        "fission"
+      ]
+    },
+    {
+      "key": "charging",
+      "title": "Charging Station",
+      "description": [
+        "Every flight drains a rocket battery."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:charging_station",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:battery_mk1",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "telescope"
+      ]
+    },
+    {
+      "key": "life-support",
+      "title": "Life Support",
+      "description": [
+        "Put the spacesuit on at a Dressing Table, then fill the torso with oxygen. Fit a cooler and a heater at the Suit Station: lunar days burn and lunar nights freeze."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:dressing_table",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:spacesuit_helmet",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:spacesuit_chestplate",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:spacesuit_leggings",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:spacesuit_boots",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:oxygen_tank_mk1",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:suit_station_mk1",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:suit_cooler",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:suit_heater",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "telescope"
+      ]
+    },
+    {
+      "key": "pad",
+      "title": "Launch Pad",
+      "description": [
+        "A new world has no launch pad, so bring a &eReturn Stage&r. &eLanding Gear&r keeps your stages from burning up."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:launch_pad",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:module_return_stage",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:module_landing_gear",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "telescope"
+      ]
+    },
+    {
+      "key": "rocket-parts",
+      "title": "Rocket Parts",
+      "description": [
+        "Hull, engine and fins from laser-drilled metal."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:rocket_hull",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:rocket_engine",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:rocket_fin",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "laser-drill",
+        "telescope"
+      ]
+    },
+    {
+      "key": "ash-veil",
+      "title": "Piercing the Ash Veil",
+      "description": [
+        "The Orbital Guidance Core replaces the rocket's avionics: it holds the decrypted trajectory keys you need to get through the ash."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:lunar_rocket",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "rocket-parts",
+        "pad",
+        "propellant",
+        "charging",
+        "life-support",
+        "warning"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "key": "orbit",
+      "title": "Low Earth Orbit",
+      "description": [
+        "Above the ash the sun never stops. An orbital station is the ideal zero-radiation workshop and logistics hub.",
+        "&7Optional for now: how Unbound station cores are built hasn't been checked in-game yet.&r"
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:station_core",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "ash-veil"
+      ],
+      "optional": true
+    },
+    {
+      "key": "landing",
+      "title": "The Sea of Tranquility",
+      "description": [
+        "Zero radiation, full sunlight, no ash."
+      ],
+      "objectives": [
+        {
+          "type": "dimension",
+          "dimension": "unbound:moon"
+        }
+      ],
+      "dependencies": [
+        "ash-veil"
+      ]
+    },
+    {
+      "key": "tranquility-base",
+      "title": "Tranquility Base",
+      "description": [
+        "Move the main base to the Moon: an oxygen dome for air, solar panels that finally work, and mail stations to ship goods back to Earth, which is now just a scrap and wasteland outpost.",
+        "This is the end of Act I."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "unbound:oxygen_dome_mk1",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:solar_panel_mk1",
+          "count": 4,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "unbound:mail_station_mk1",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "landing"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ]
+    }
+  ]
+}

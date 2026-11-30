@@ -1,0 +1,80 @@
+{
+  "durationSeconds": 12,
+  "curve": "CATMULLROM",
+  "easing": "EASE_IN_OUT",
+  "stopMode": "AUTOMATIC",
+  "skippable": true,
+  "anchor": "seconddawn:outpost_07",
+  "keyframes": [
+    [
+      0,
+      5.5,
+      -2,
+      0,
+      75
+    ],
+    [
+      0,
+      3.5,
+      1,
+      0,
+      40
+    ],
+    [
+      0,
+      1.7,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      2.2,
+      9,
+      0,
+      -4
+    ],
+    [
+      0,
+      4,
+      20,
+      0,
+      8
+    ],
+    [
+      0,
+      3,
+      6,
+      180,
+      10
+    ],
+    [
+      0,
+      1.62,
+      0,
+      180,
+      0
+    ]
+  ],
+  "screenEffects": [
+    {
+      "second": 0,
+      "type": "chromatic",
+      "fadeIn": 10,
+      "hold": 70,
+      "fadeOut": 20
+    }
+  ],
+  "sounds": [
+    {
+      "second": 0,
+      "sound": "mekanism:item.geiger_fast",
+      "volume": 0.8
+    },
+    {
+      "second": 0.5,
+      "sound": "immersiveengineering:klaxon",
+      "volume": 0.5
+    }
+  ]
+}

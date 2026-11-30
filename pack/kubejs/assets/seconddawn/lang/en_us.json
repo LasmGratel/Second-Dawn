@@ -10,5 +10,18 @@
   "item.seconddawn.hydro_condenser": "Hydro-Condenser",
   "item.seconddawn.bio_seeder": "Bio-Seeder",
   "item.seconddawn.terraforming_core": "Terraforming Core",
-  "block.seconddawn.gaia_seed": "Gaia Seed"
+  "block.seconddawn.gaia_seed": "Gaia Seed",
+  "generator.seconddawn.wasteland": "Wasteland (NC terrain, experimental)",
+  "item.seconddawn.salvage_crowbar": "Salvage Crowbar",
+  "item.seconddawn.scrap_metal": "Scrap Metal",
+  "item.seconddawn.rusted_circuitry": "Rusted Circuitry",
+  "item.seconddawn.canned_rations": "Canned Rations",
+  "item.seconddawn.activated_carbon_filter": "Activated Carbon Filter",
+  "item.seconddawn.dormant_kelp_sample": "Dormant Kelp Sample",
+  "item.seconddawn.kelp_ash": "Kelp Ash",
+  "item.seconddawn.signal_beacon": "Signal Beacon",
+  "item.seconddawn.orbital_guidance_core": "Orbital Guidance Core",
+  "block.seconddawn.scrap_pile": "Scrap Pile",
+  "block.seconddawn.broken_server_rack": "Broken Server Rack",
+  "block.seconddawn.rusted_wreck": "Rusted Wreck"
 }

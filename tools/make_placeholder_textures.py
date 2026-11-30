@@ -24,6 +24,19 @@ TEXTURES = {
     "bio_seeder": ("item", (90, 180, 80)),
     "terraforming_core": ("item", (240, 220, 120)),
     "gaia_seed": ("block", (70, 150, 60)),
+    # Act I
+    "salvage_crowbar": ("item", (170, 60, 50)),
+    "scrap_metal": ("item", (130, 110, 95)),
+    "rusted_circuitry": ("item", (150, 90, 40)),
+    "canned_rations": ("item", (190, 190, 175)),
+    "activated_carbon_filter": ("item", (45, 45, 50)),
+    "dormant_kelp_sample": ("item", (70, 100, 60)),
+    "kelp_ash": ("item", (115, 115, 105)),
+    "signal_beacon": ("item", (220, 70, 70)),
+    "orbital_guidance_core": ("item", (90, 200, 230)),
+    "scrap_pile": ("block", (120, 100, 85)),
+    "broken_server_rack": ("block", (55, 60, 70)),
+    "rusted_wreck": ("block", (140, 75, 40)),
 }
 
 

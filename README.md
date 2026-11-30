@@ -1,51 +1,61 @@
 # Second Dawn (working title)
 
-A NeoForge 1.21.1 wasteland-survival modpack. Escape a dead Earth with **Unbound** rockets, mine the main planets
-(Moon → Mars → Venus → Europa/Titan → Thalassia), and restore Earth through five KubeJS-driven restoration stages.
-Tech: NuclearCraft Neohaul, QMD: Decay, Mekanism, Immersive Engineering. Quests: FTB Quests.
+A NeoForge 1.21.1 wasteland-survival modpack. **Act I** (built): wake in Outpost-07 on a dead Earth, scavenge the
+ruins, build a RadAway lifeline with NuclearCraft Neohaul, Industrial Foregoing and IE, industrialize with Mekanism, and
+leave with **Unbound** to make the Moon your new main base. Later acts are not designed yet. Quests use FTB Quests.
 
-Full design, mod list and the **Phase 0 verification checklist** are in [docs/DESIGN.md](docs/DESIGN.md).
+Design: [docs/DESIGN.md](docs/DESIGN.md) · quest book design: [quests-work/design.md](quests-work/design.md)
 
 ## Layout
 ```
-pack/                     packwiz root (everything that ships)
-  kubejs/startup_scripts/   custom items + Gaia Seed block
-  kubejs/server_scripts/    00_config.js (all tunables), restoration/, hazards/, recipes/, tags.js, discovery.js
-  kubejs/client_scripts/    tooltips
-  kubejs/assets/seconddawn/ lang + placeholder textures
-  config/ftbquests/quests/  GENERATED, do not hand-edit (see below)
+pack/                         packwiz root (everything that ships)
+  kubejs/startup_scripts/       act1.js (Act I items/blocks), items.js (restoration items, paused)
+  kubejs/server_scripts/        00_config.js (tunables), act1/, hazards/, recipes/, restoration/ (paused), tags.js
+  kubejs/data/                  world presets, loot tables, scrap-pile worldgen, intro cutscene,
+                                structure/outpost_07.nbt.md (build spec for the spawn shelter)
+  kubejs/assets/seconddawn/     lang + placeholder textures
+  config/ftbquests/quests/      GENERATED quest book (do not hand-edit; see below)
+quests-work/                  quest book source (ftb-quests skill workflow)
+  design.md, chapters/*.md      design docs
+  json/book.json, json/*.json   authoring source of truth
+  id-map.json                   stable FTB IDs (keep it, or player progress breaks)
 tools/
-  mods.txt                  mod list (source + slug)
-  setup_pack.sh             packwiz init + add all mods
-  quests/*.yaml             quest source (edit these)
-  gen_quests.py             YAML → FTB Quests SNBT
+  setup_pack.sh                 build the packwiz pack from the reference instance's mods folder
+  check_quest_ids.py            check quest IDs against a KubeJS export
   make_placeholder_textures.py
+export/                       (not in git) `/kubejs export debug` output from the reference instance
 ```
 
 ## Build
 ```sh
-paru -S packwiz-bin              # once
-./tools/setup_pack.sh            # creates pack/pack.toml, adds mods, refreshes the index
-python3 tools/gen_quests.py      # regenerate quests after editing tools/quests/*.yaml (needs PyYAML)
-cd pack && packwiz refresh       # after any file change in pack/
+paru -S packwiz-bin                                  # once
+./tools/setup_pack.sh ~/.local/share/PrismLauncher/instances/<instance>/minecraft/mods
+cd pack && packwiz refresh                           # after any change in pack/
 ```
-Test in Prism Launcher: point a NeoForge 1.21.1 instance at the pack with
-[packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/), or run
-`packwiz curseforge export` and import the zip.
+Test with [packwiz-installer](https://packwiz.infra.link/tutorials/installing/packwiz-installer/) in a NeoForge 1.21.1
+instance, or with `packwiz curseforge export`. New worlds default to the wasteland. "Wasteland (NC terrain, experimental)"
+is an alternative world type.
 
-**World type:** create the world with NuclearCraft Neohaul's wasteland world type. On a dedicated server, set
-`level-type` in `server.properties` to its preset ID (find the ID in Phase 0).
+## Editing quests
+Uses the `ftb-quests` skill (`.claude/skills/ftb-quests`; helper deps: `npm install` in its `ftbquests-helper/`).
+1. Edit `quests-work/json/*.json` and keep `quests-work/design.md` in sync.
+2. `python3 -I tools/check_quest_ids.py`: every objective ID must exist in `export/`.
+3. Convert into a **new** directory, validate, then copy into the pack:
+   ```sh
+   cd .claude/skills/ftb-quests
+   node ftbquests-helper/convert.mjs ../../../quests-work/json/book.json --out ../../../quests-work/generated/run-N/ftbquests \
+        --version 1.21.1 --preview ../../../quests-work/layout-act1.svg
+   node ftbquests-helper/validate.mjs ../../../quests-work/generated/run-N/ftbquests --version 1.21.1
+   rm -rf ../../../pack/config/ftbquests/quests && cp -r ../../../quests-work/generated/run-N/ftbquests/quests ../../../pack/config/ftbquests/
+   ```
+In game: `/ftbquests reload`. If the "Awakening in the Ash" quest ID ever changes, update
+`global.SD.act1.intro.awakeningQuestId` in `00_config.js` (look it up in `id-map.json`).
 
 ## Admin and testing commands
+The restoration system is paused (no Act I quest uses it), but its commands still work for testing.
 | Command | Effect |
 |---|---|
 | `/restoration` | Show the current stage |
 | `/restoration reach <n>` | Raise the stage to at least `n` (used by quest rewards) |
 | `/restoration set <n>` | Force the stage (can lower it, for testing) |
 | `/restoration bonus grant <key>` | +1 Gaia Seed radius, once per key |
-
-## Quests workflow
-Edit `tools/quests/*.yaml`, then run `gen_quests.py`. IDs are hashed from the quest keys, so progress survives regeneration.
-If you edit quests in-game, the generator will overwrite those edits on the next run, so pick one workflow per change.
-Placeholders like `{unbound_lunar_rocket}` resolve through `tools/quests/_ids.yaml`. Anything still `null` becomes a
-checkmark task until verified. `python3 tools/gen_quests.py --check` lists what's still unresolved.

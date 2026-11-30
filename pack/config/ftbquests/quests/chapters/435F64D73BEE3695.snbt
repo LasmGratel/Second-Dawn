@@ -1,0 +1,403 @@
+{
+	id: "435F64D73BEE3695"
+	filename: "435F64D73BEE3695"
+	group: "7872B0D031D4BF34"
+	order_index: 1
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "4CA852E56FDA42F0"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"179A8BCACD81976D"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "44A2A6A1600809C3"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4CF557344ACD1EF6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7841F427E2443717"
+			x: 3.0d
+			y: -3.75d
+			optional: false
+			dependencies: [
+				"4CA852E56FDA42F0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "42E7E4B82369150B"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:wasteland_earth"
+						count: 1
+					}
+					count: 64L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "6C979357D319D6E3"
+			x: 6.0d
+			y: -3.75d
+			optional: false
+			dependencies: [
+				"7841F427E2443717"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "08425D64383FDD22"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:rock_crusher"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4E5A205FAF4222B3"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:separator"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "76BE2157F5D3F2D1"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:uranium_dust"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "61742B05201C4B35"
+			x: 9.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"6C979357D319D6E3"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1805ED1E9B6FB7A3"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:rtg_uranium"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5AAEEDFE25DB2FF4"
+					type: "item"
+					item: {
+						id: "mekanism:basic_universal_cable"
+						count: 1
+					}
+					count: 16
+				}
+			]
+		}
+		{
+			id: "68A044618097D331"
+			x: 3.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"4CA852E56FDA42F0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1A5645AB204B1621"
+					type: "item"
+					item: {
+						id: "seconddawn:dormant_kelp_sample"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "33C1055BF4E38402"
+			x: 3.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"4CA852E56FDA42F0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "4EC07D51DD582062"
+					type: "item"
+					item: {
+						id: "industrialforegoing:fluid_extractor"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "66DF6430F21CBB2C"
+					type: "item"
+					item: {
+						id: "industrialforegoing:latex_processing_unit"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5468AFB64007C0B0"
+					type: "item"
+					item: {
+						id: "industrialforegoing:plastic"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "6CB3307194669DFE"
+			x: 6.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"68A044618097D331"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2F03DCAB3F38F51B"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:fluid_infuser"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5DAB8849F5B5F89E"
+					type: "item"
+					item: {
+						id: "minecraft:kelp"
+						count: 1
+					}
+					count: 32L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "47310770BEB8AF71"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"6CB3307194669DFE"
+				"33C1055BF4E38402"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0270B71A6C850377"
+					type: "item"
+					item: {
+						id: "seconddawn:kelp_ash"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+				{
+					id: "09C8C11FCA25F7EB"
+					type: "item"
+					item: {
+						id: "industrialforegoing:dissolution_chamber"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1518652E3769F751"
+					type: "item"
+					item: {
+						id: "qmd:dust_iodine"
+						count: 1
+					}
+					count: 16L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "4C3FC7E9E9E76C78"
+			x: 3.0d
+			y: 3.75d
+			optional: false
+			dependencies: [
+				"4CA852E56FDA42F0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0532871B8D1CD0CD"
+					type: "item"
+					item: {
+						id: "minecraft:potato"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "4772BC30D9F0A612"
+			x: 6.0d
+			y: 3.75d
+			optional: false
+			dependencies: [
+				"4C3FC7E9E9E76C78"
+				"33C1055BF4E38402"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2B678615EE24183F"
+					type: "item"
+					item: {
+						id: "industrialforegoing:hydroponic_bed"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "14B134B726A37908"
+			x: 9.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"4772BC30D9F0A612"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "5CB593278964D3FF"
+					type: "item"
+					item: {
+						id: "minecraft:baked_potato"
+						count: 1
+					}
+					count: 64L
+					consume_items: false
+				}
+				{
+					id: "712B20835409F190"
+					type: "item"
+					item: {
+						id: "immersiveengineering:ethanol_bucket"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1A5DBCC0EF093065"
+			x: 12.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"61742B05201C4B35"
+				"47310770BEB8AF71"
+				"14B134B726A37908"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "1354B5EBB15C8B20"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:radaway"
+						count: 1
+					}
+					count: 32L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "7244AAAC812DD46D"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:rad_x"
+						count: 1
+					}
+					count: 4
+				}
+				{
+					id: "7879BB0C76353E65"
+					type: "xp"
+					xp: 500
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "0AEAFA6C77F66A4B"
+			linked_quest: "179A8BCACD81976D"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "4CA852E56FDA42F0"
+}

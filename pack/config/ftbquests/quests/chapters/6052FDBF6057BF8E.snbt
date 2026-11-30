@@ -1,0 +1,574 @@
+{
+	id: "6052FDBF6057BF8E"
+	filename: "6052FDBF6057BF8E"
+	group: "7872B0D031D4BF34"
+	order_index: 2
+	default_quest_shape: "circle"
+	quests: [
+		{
+			id: "366DF649DE0D10E1"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"1A5DBCC0EF093065"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7D17601EE87B2CDF"
+					type: "item"
+					item: {
+						id: "mekanism:enrichment_chamber"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "74F7D81E37320DC2"
+					type: "item"
+					item: {
+						id: "mekanism:metallurgic_infuser"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "711E3646191E3954"
+					type: "item"
+					item: {
+						id: "mekanism:ingot_steel"
+						count: 1
+					}
+					count: 32L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "76A52DFD9E6EB710"
+			x: 3.0d
+			y: -2.5d
+			optional: false
+			dependencies: [
+				"366DF649DE0D10E1"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "63845598B3329E1A"
+					type: "item"
+					item: {
+						id: "industrialforegoing:ore_laser_base"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1E4CA1C4CBB8D1F5"
+					type: "item"
+					item: {
+						id: "industrialforegoing:laser_drill"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "1C7F0DCEAFCEDD6D"
+			x: 3.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"366DF649DE0D10E1"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "2E8A117D5AA4DD02"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:solid_fuel_fission_controller"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "0798D6A0958C9B35"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:fission_fuel_cell"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "1556FAE366D431A5"
+					type: "item"
+					item: {
+						id: "nuclearcraftneohaul:leu_235_ox"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "5BB09FF70ED68294"
+			x: 6.0d
+			y: -6.25d
+			optional: false
+			dependencies: [
+				"1C7F0DCEAFCEDD6D"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "509C4EF8F332D579"
+					type: "item"
+					item: {
+						id: "seconddawn:signal_beacon"
+						count: 1
+					}
+					count: 1L
+					consume_items: true
+				}
+			]
+			rewards: [
+				{
+					id: "265CE29DDADEA113"
+					type: "item"
+					item: {
+						id: "seconddawn:orbital_guidance_core"
+						count: 1
+					}
+					count: 1
+				}
+			]
+		}
+		{
+			id: "4D3C9EB2C8593C0A"
+			x: 3.0d
+			y: 2.5d
+			optional: false
+			dependencies: [
+				"366DF649DE0D10E1"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "706C18BB7A3721B9"
+					type: "item"
+					item: {
+						id: "unbound:refractor_telescope"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "533CB5076FBFEC09"
+			x: 6.0d
+			y: -1.25d
+			optional: false
+			dependencies: [
+				"4D3C9EB2C8593C0A"
+				"1C7F0DCEAFCEDD6D"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "489A3A2462CC6207"
+					type: "item"
+					item: {
+						id: "unbound:refinery"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "33960F5FC38EF020"
+					type: "item"
+					item: {
+						id: "unbound:fuel_canister"
+						count: 1
+					}
+					count: 8L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "4BB0A4EFDB9CEFA1"
+			x: 6.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"4D3C9EB2C8593C0A"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "3DE3C2D771079CFA"
+					type: "item"
+					item: {
+						id: "unbound:charging_station"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "19F4FBD0A393C7E6"
+					type: "item"
+					item: {
+						id: "unbound:battery_mk1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "04DB99C96A8FF0D4"
+			x: 6.0d
+			y: 3.75d
+			optional: false
+			dependencies: [
+				"4D3C9EB2C8593C0A"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6A284EAD8D4ABFC4"
+					type: "item"
+					item: {
+						id: "unbound:dressing_table"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "3408BACDD4FB9D2E"
+					type: "item"
+					item: {
+						id: "unbound:spacesuit_helmet"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "74BFE332023B5629"
+					type: "item"
+					item: {
+						id: "unbound:spacesuit_chestplate"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "0A141EF1E8956079"
+					type: "item"
+					item: {
+						id: "unbound:spacesuit_leggings"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "55FD67EBB9A5546C"
+					type: "item"
+					item: {
+						id: "unbound:spacesuit_boots"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "26A65A8B0F464A82"
+					type: "item"
+					item: {
+						id: "unbound:oxygen_tank_mk1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "6F4CC80E69DB1D46"
+					type: "item"
+					item: {
+						id: "unbound:suit_station_mk1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "5645C90D3867B7F6"
+					type: "item"
+					item: {
+						id: "unbound:suit_cooler"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "33254389C461FB53"
+					type: "item"
+					item: {
+						id: "unbound:suit_heater"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "75D1475BCE4635FF"
+			x: 6.0d
+			y: 6.25d
+			optional: false
+			dependencies: [
+				"4D3C9EB2C8593C0A"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "300C3AAB32255A0B"
+					type: "item"
+					item: {
+						id: "unbound:launch_pad"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "683CEEC9797B1BA4"
+					type: "item"
+					item: {
+						id: "unbound:module_return_stage"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7A7DE544811861CB"
+					type: "item"
+					item: {
+						id: "unbound:module_landing_gear"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "0EF807D6FD463C30"
+			x: 6.0d
+			y: -3.75d
+			optional: false
+			dependencies: [
+				"76A52DFD9E6EB710"
+				"4D3C9EB2C8593C0A"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "385266C0211BF01B"
+					type: "item"
+					item: {
+						id: "unbound:rocket_hull"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "46E571437AFB13E2"
+					type: "item"
+					item: {
+						id: "unbound:rocket_engine"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "4D02AFFB227D534A"
+					type: "item"
+					item: {
+						id: "unbound:rocket_fin"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "4C8141D03465AB14"
+			x: 9.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"0EF807D6FD463C30"
+				"75D1475BCE4635FF"
+				"533CB5076FBFEC09"
+				"4BB0A4EFDB9CEFA1"
+				"04DB99C96A8FF0D4"
+				"5BB09FF70ED68294"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6EA2B21010AC24D7"
+					type: "item"
+					item: {
+						id: "unbound:lunar_rocket"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "3512B4A2E467B3B3"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "52B4C3E16407F192"
+			x: 12.0d
+			y: -1.25d
+			optional: true
+			dependencies: [
+				"4C8141D03465AB14"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "07D2038B8AA19C89"
+					type: "item"
+					item: {
+						id: "unbound:station_core"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "7FE944131291D41E"
+			x: 12.0d
+			y: 1.25d
+			optional: false
+			dependencies: [
+				"4C8141D03465AB14"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "5A715DC0559FED9C"
+					type: "dimension"
+					dimension: "unbound:moon"
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "6B98564942D35DBA"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"7FE944131291D41E"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "6CDE2F96B6232DE0"
+					type: "item"
+					item: {
+						id: "unbound:oxygen_dome_mk1"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+				{
+					id: "7E7444F2DED05AB5"
+					type: "item"
+					item: {
+						id: "unbound:solar_panel_mk1"
+						count: 1
+					}
+					count: 4L
+					consume_items: false
+				}
+				{
+					id: "2527F0A931ACAC7E"
+					type: "item"
+					item: {
+						id: "unbound:mail_station_mk1"
+						count: 1
+					}
+					count: 2L
+					consume_items: false
+				}
+			]
+			rewards: [
+				{
+					id: "5B113B1D14E38168"
+					type: "xp"
+					xp: 1000
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1D835F0E4074CE72"
+			linked_quest: "1A5DBCC0EF093065"
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+	autofocus_id: "366DF649DE0D10E1"
+}

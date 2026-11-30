@@ -1,0 +1,11 @@
+{
+  "title": "Second Dawn",
+  "minecraftVersion": "1.21.1",
+  "locale": "en_us",
+  "description": "Act I: escape the wasteland and settle the Sea of Tranquility.",
+  "chapters": [
+    "01-the-last-shelter.json",
+    "02-lifeline.json",
+    "03-exodus.json"
+  ]
+}

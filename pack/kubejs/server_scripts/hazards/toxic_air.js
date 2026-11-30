@@ -1,13 +1,15 @@
 // Stage 0 hazard: the overworld surface air is toxic.
 // Exposure = in the overworld, sky visible above you, not in creative/spectator mode,
-// and not wearing a full set of armor tagged seconddawn:toxic_protection (see tags.js).
+// and not wearing a respirator (#seconddawn:respirators) or a full set tagged seconddawn:toxic_protection (see tags.js).
 // Note: the Unbound spacesuit is worn at its Dressing Table, separate from armor slots, so it
-// does NOT count here. Players need a hazmat suit (Mekanism / NuclearCraft) on Earth.
+// does NOT count here. On Earth, players need a respirator (Act I quest 1.1 hands one out) or a full hazmat suit.
 
 const sdIsProtected = player => {
-  const tag = global.SD.toxic.protectionTag
-  const slots = [player.headArmorItem, player.chestArmorItem, player.legsArmorItem, player.feetArmorItem]
-  return slots.every(stack => !stack.isEmpty() && stack.hasTag(tag))
+  const cfg = global.SD.toxic
+  const head = player.headArmorItem
+  if (!head.isEmpty() && head.hasTag(cfg.respiratorTag)) return true
+  const slots = [head, player.chestArmorItem, player.legsArmorItem, player.feetArmorItem]
+  return slots.every(stack => !stack.isEmpty() && stack.hasTag(cfg.protectionTag))
 }
 
 PlayerEvents.tick(event => {
@@ -22,5 +24,5 @@ PlayerEvents.tick(event => {
 
   player.potionEffects.add(cfg.effect, cfg.effectDuration, cfg.effectAmplifier, false, true)
   if (cfg.extraEffect) player.potionEffects.add(cfg.extraEffect, cfg.effectDuration, 0, false, false)
-  player.setStatusMessage(Text.red('The air burns your lungs. Get under cover or suit up.'))
+  player.setStatusMessage(Text.red('The air burns your lungs. Get under cover or wear a respirator.'))
 })

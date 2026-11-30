@@ -19,3 +19,15 @@ crash-reports/
 .vscode/
 *.swp
 .DS_Store
+
+# KubeJS debug export from the reference instance (99 MB). Regenerate with /kubejs export debug.
+export/
+export.zip
+
+# Quest-authoring scratch output (the JSON + id-map.json are the source of truth)
+quests-work/tmp/
+quests-work/generated/
+
+# Agent skill scratch: .agents is the skills CLI cache; helper deps come from `npm install` in the helper dir
+.agents/
+.claude/skills/*/ftbquests-helper/node_modules/

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "nuclearcraftneohaul:nuclear_wasteland",
+  "features": "seconddawn:scrap_pile",
+  "step": "vegetal_decoration"
+}

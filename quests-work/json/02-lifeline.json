@@ -1,0 +1,296 @@
+{
+  "key": "lifeline",
+  "name": "Self-Sustaining Lifeline",
+  "description": "Act I · Chapter 2 (3-14 h): RTG power, kelp iodine and potatoes, all feeding RadAway production.",
+  "kind": "progression",
+  "quests": [
+    {
+      "key": "darkness",
+      "title": "Darkness Over Earth",
+      "description": [
+        "Ash blocks most of the sunlight, so solar generators can't even be placed on Earth. The deeper ruins you need are hot with radiation, and the RadAway is almost gone.",
+        "Three tracks fix this: decay power from the soil itself, iodine from kelp, and food and ethanol from potatoes. They meet in mass-produced &eRadAway&r."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "key": "harvest-poison",
+      "title": "Harvesting the Poison",
+      "description": [
+        "The wasteland soil is laced with fallout. That's the point: dig it up."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:wasteland_earth",
+          "count": 64,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "darkness"
+      ]
+    },
+    {
+      "key": "isotopes",
+      "title": "Isotope Separation",
+      "description": [
+        "A &eRock Crusher&r sifts lead, thorium and uranium dust out of wasteland earth. The &eIsotope Separator&r splits uranium into U-238 and U-235."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:rock_crusher",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:separator",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:uranium_dust",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "harvest-poison"
+      ]
+    },
+    {
+      "key": "rtg",
+      "title": "Eternal Decay Power",
+      "description": [
+        "Radioisotope generators need no fuel and no sun. Two of them run your base day and night for as long as you'll be on Earth."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:rtg_uranium",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "isotopes"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "mekanism:basic_universal_cable",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "key": "waterworks",
+      "title": "Ruined Waterworks",
+      "description": [
+        "The archive says the old water-treatment plant froze kelp spores before the end. Find Dormant Kelp Samples in its ruins, in the outpost archive, or rarely in scrap piles."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:dormant_kelp_sample",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "darkness"
+      ]
+    },
+    {
+      "key": "polymers",
+      "title": "Synthetic Polymers",
+      "description": [
+        "Industrial Foregoing turns tree latex into plastic. Plant the saplings from the greenhouse locker, tap the logs with a &eFluid Extractor&r, and run the latex through a &eLatex Processing Unit&r."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "industrialforegoing:fluid_extractor",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "industrialforegoing:latex_processing_unit",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "industrialforegoing:plastic",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "darkness"
+      ]
+    },
+    {
+      "key": "revive-kelp",
+      "title": "Reviving the Samples",
+      "description": [
+        "A NuclearCraft &eFluid Infuser&r soaks a dormant sample in water until it grows again. Plant the kelp in a sealed pool and let it spread."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:fluid_infuser",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "minecraft:kelp",
+          "count": 32,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "waterworks"
+      ]
+    },
+    {
+      "key": "iodine",
+      "title": "Chemical Iodine Extraction",
+      "description": [
+        "Dry the kelp, then smelt dried kelp into &eKelp Ash&r. Four ash leached in water inside a &eDissolution Chamber&r give one iodine."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:kelp_ash",
+          "count": 16,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "industrialforegoing:dissolution_chamber",
+          "count": 1,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "qmd:dust_iodine",
+          "count": 16,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "revive-kelp",
+        "polymers"
+      ]
+    },
+    {
+      "key": "greenhouse",
+      "title": "Underground Greenhouse",
+      "description": [
+        "The outpost greenhouse kept a few clean seed potatoes. Zombies sometimes carry them too."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "minecraft:potato",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "darkness"
+      ]
+    },
+    {
+      "key": "hydroponics",
+      "title": "Hydroponics",
+      "description": [
+        "Dead soil won't take a hoe. Grow the potatoes indoors on &eHydroponic Beds&r instead: dirt on top, crop on the dirt, power and water below."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "industrialforegoing:hydroponic_bed",
+          "count": 2,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "greenhouse",
+        "polymers"
+      ]
+    },
+    {
+      "key": "fermentation",
+      "title": "Staple Rations & Fermentation",
+      "description": [
+        "Half the harvest feeds you. The other half goes into an Immersive Engineering &eFermenter&r, which turns potatoes into ethanol. Two baked potatoes and a nugget also make Canned Rations."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "minecraft:baked_potato",
+          "count": 64,
+          "consume": false
+        },
+        {
+          "type": "item",
+          "item": "immersiveengineering:ethanol_bucket",
+          "count": 4,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "hydroponics"
+      ]
+    },
+    {
+      "key": "radaway",
+      "title": "RadAway Mass Production",
+      "description": [
+        "Two iodine, one plastic and 250 mB of ethanol in the Dissolution Chamber make one RadAway. Automate it.",
+        "With RadAway in stock, radiation stops being a wall. The terminal decodes orbital radar coordinates: there is clean sky above the ash."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:radaway",
+          "count": 32,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "rtg",
+        "iodine",
+        "fermentation"
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "nuclearcraftneohaul:rad_x",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    }
+  ]
+}
