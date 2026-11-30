@@ -60,7 +60,7 @@ toxic surface air, no weather, no passive spawns, no hoe tilling. Table of stage
 | 9 | Act I systems: salvage, outpost placement, cutscene, recipe JSON. Full list in `quests-work/design.md` | `server_scripts/act1/`, `recipes/act1.js` |
 | 8 | KubeJS 7 API names (`EntityEvents.checkSpawn`, `ItemEvents.modifyTooltips`, `player.stages`) | scripts |
 
-After testing, set `global.SD.debugDiscovery = false` in `00_config.js`.
+After testing, set `global.SD.debugDiscovery = false` in `startup_scripts/00_config.js`. Config changes need a game restart: KubeJS 7 only lets startup scripts set `global`.
 
 ## Balance notes
 - Toxic air hurts but can't kill. The first hour is meant to be harsh until quest 1.1 hands out a respirator.

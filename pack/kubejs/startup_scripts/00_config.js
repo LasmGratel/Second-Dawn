@@ -1,8 +1,17 @@
 // priority: 1000
-// Second Dawn: shared server-side configuration.
+// Second Dawn: shared configuration, read by the server scripts as global.SD.
+// It lives in startup_scripts because KubeJS 7 only lets startup scripts set values on `global`.
+// Changes here need a game restart; /reload doesn't re-run startup scripts.
 // Everything marked VERIFY must be confirmed in-game during Phase 0 (see docs/DESIGN.md).
 
 global.SD = {
+  // persistentData keys for the restoration state (server.persistentData)
+  keys: {
+    stage: 'sdRestorationStage',
+    bonusRadius: 'sdGaiaBonusRadius',
+    bonusKeys: 'sdGaiaBonusKeys'
+  },
+
   // Print mod item IDs, recipe types and dimension IDs to logs/kubejs/server.log on load.
   // Turn this off for release builds.
   debugDiscovery: true,

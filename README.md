@@ -11,8 +11,8 @@ Design: [docs/DESIGN.md](docs/DESIGN.md) · quest book design: [quests-work/desi
 ## Layout
 ```
 pack/                         packwiz root (everything that ships)
-  kubejs/startup_scripts/       act1.js (Act I items/blocks), items.js (restoration project items)
-  kubejs/server_scripts/        00_config.js (tunables), act1/, hazards/, recipes/, restoration/, tags.js
+  kubejs/startup_scripts/       00_config.js (tunables, global.SD), restoration_state.js (stage helpers), act1.js, items.js
+  kubejs/server_scripts/        act1/, hazards/, recipes/, restoration/, tags.js
   kubejs/data/                  world preset, biome modifiers (ores, feature removal), loot tables, scrap piles, intro cutscene,
                                 structure/outpost_07.nbt.md (build spec for the spawn shelter)
   kubejs/assets/seconddawn/     lang + placeholder textures
@@ -52,7 +52,7 @@ Uses the `ftb-quests` skill (`.claude/skills/ftb-quests`; helper deps: `npm inst
    rm -rf ../../../pack/config/ftbquests/quests && cp -r ../../../quests-work/generated/run-N/ftbquests/quests ../../../pack/config/ftbquests/
    ```
 In game: `/ftbquests reload`. If the "Awakening in the Ash" quest ID ever changes, update
-`global.SD.act1.intro.awakeningQuestId` in `00_config.js` (look it up in `id-map.json`).
+`global.SD.act1.intro.awakeningQuestId` in `startup_scripts/00_config.js` and restart the game (look it up in `id-map.json`).
 
 ## Admin and testing commands
 Quest rewards in Acts II and III raise the restoration stage. The commands also work for testing.

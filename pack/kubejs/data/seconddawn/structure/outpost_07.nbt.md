@@ -4,7 +4,7 @@ This file stands in for a structure template that still has to be built in-game.
 driving the game) saves the result as **`outpost_07.nbt` in this folder**. Once that file exists,
 `server_scripts/act1/outpost.js` places it at world spawn on every new world, and the opening cutscene uses its anchor.
 
-The numbers in this spec must match `global.SD.act1.outpost` in `server_scripts/00_config.js`. If you change the
+The numbers in this spec must match `global.SD.act1.outpost` in `startup_scripts/00_config.js`. If you change the
 size, ground line or spawn point, update both.
 
 ## Story

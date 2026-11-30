@@ -1,4 +1,3 @@
-// priority: 900
 // Earth Restoration: global stage state, effects and the /restoration command.
 //
 // The stage is server-wide (one Earth) and lives in server.persistentData.
@@ -7,54 +6,12 @@
 
 const $IntegerArgumentType = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
 
-const SD_STAGE_KEY = 'sdRestorationStage'
-const SD_BONUS_KEY = 'sdGaiaBonusRadius'
-const SD_BONUS_KEYS = 'sdGaiaBonusKeys'
+const SD_BONUS_KEY = global.SD.keys.bonusRadius
+const SD_BONUS_KEYS = global.SD.keys.bonusKeys
 const $StringArgumentType = Java.loadClass('com.mojang.brigadier.arguments.StringArgumentType')
 
-global.sdGetStage = server => server.persistentData.getInt(SD_STAGE_KEY)
-global.sdGetGaiaBonus = server => server.persistentData.getInt(SD_BONUS_KEY)
-
-global.sdSyncPlayerStages = (player, stage) => {
-  for (let i = 0; i <= global.SD.maxStage; i++) {
-    const name = `sd_restore_${i}`
-    if (i <= stage) {
-      if (!player.stages.has(name)) player.stages.add(name)
-    } else if (player.stages.has(name)) {
-      player.stages.remove(name)
-    }
-  }
-}
-
-// Apply world rules that depend on the stage. These are safe to call repeatedly.
-global.sdApplyWorldRules = (server, stage) => {
-  if (stage >= global.SD.stageWeatherCycle) {
-    server.runCommandSilent('gamerule doWeatherCycle true')
-  } else {
-    server.runCommandSilent('gamerule doWeatherCycle false')
-    server.runCommandSilent('weather clear')
-  }
-  server.players.forEach(p => global.sdSyncPlayerStages(p, stage))
-}
-
-const sdAnnounce = (server, stage) => {
-  const name = global.SD.stageNames[stage]
-  server.runCommandSilent(`title @a times 20 100 30`)
-  server.runCommandSilent(`title @a subtitle {"text":"Restoration Stage ${stage}","color":"gray"}`)
-  server.runCommandSilent(`title @a title {"text":"${name}","color":"green"}`)
-  server.runCommandSilent('playsound minecraft:ui.toast.challenge_complete master @a')
-  server.tell(Text.green(`[Second Dawn] Earth has reached Restoration Stage ${stage}: ${name}.`))
-}
-
-global.sdSetStage = (server, stage, announce) => {
-  const clamped = Math.max(0, Math.min(global.SD.maxStage, stage))
-  const previous = global.sdGetStage(server)
-  server.persistentData.putInt(SD_STAGE_KEY, clamped)
-  global.sdApplyWorldRules(server, clamped)
-  if (announce && clamped > previous) sdAnnounce(server, clamped)
-  console.info(`[SecondDawn] Restoration stage ${previous} -> ${clamped}`)
-  return clamped
-}
+// sdGetStage, sdGetGaiaBonus, sdSyncPlayerStages, sdApplyWorldRules and sdSetStage are defined on `global` in
+// startup_scripts/restoration_state.js (KubeJS 7 only allows setting `global` from startup scripts).
 
 ServerEvents.loaded(event => {
   global.sdApplyWorldRules(event.server, global.sdGetStage(event.server))
