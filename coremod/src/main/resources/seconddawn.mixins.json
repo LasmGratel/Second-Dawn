@@ -2,7 +2,14 @@
   "required": true,
   "package": "dev.lasm.seconddawn.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "BiomeSourceMixin",
+    "FluidStatusAccessor",
+    "MultiNoiseBiomeSourceMixin",
+    "NoiseBasedChunkGeneratorMixin",
+    "NoiseGeneratorSettingsMixin",
+    "WorldBorderInvoker"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

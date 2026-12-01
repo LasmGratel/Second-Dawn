@@ -1,13 +1,6 @@
 {
-  "itemGroup.seconddawn": "Example Mod Tab",
-  "block.seconddawn.example_block": "Example Block",
-  "item.seconddawn.example_item": "Example Item",
-
-  "seconddawn.configuration.title": "Second Dawn Configs",
-  "seconddawn.configuration.section.seconddawn.common.toml": "Second Dawn Configs",
-  "seconddawn.configuration.section.seconddawn.common.toml.title": "Second Dawn Configs",
-  "seconddawn.configuration.items": "Item List",
-  "seconddawn.configuration.logDirtBlock": "Log Dirt Block",
-  "seconddawn.configuration.magicNumberIntroduction": "Magic Number Text",
-  "seconddawn.configuration.magicNumber": "Magic Number"
+  "message.seconddawn.reclaim_done": "A Gaia Seed has finished reclaiming its land.",
+  "seconddawn.configuration.title": "Second Dawn",
+  "seconddawn.configuration.section.seconddawn.common.toml": "Second Dawn",
+  "seconddawn.configuration.section.seconddawn.common.toml.title": "Second Dawn"
 }

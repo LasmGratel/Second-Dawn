@@ -23,10 +23,11 @@ displayName="${mod_name}" #mandatory
 
 #credits="" #optional
 
-#authors=""
+authors="LasmGratel"
 
 description='''
-Example mod description.
+Second Dawn core: a quarantined wasteland disc inside the living overworld (biomes, ash surface, corium seas),
+the Quarantine world border, and the reclamation that brings the land back.
 '''
 
 [[mixins]]

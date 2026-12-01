@@ -5,6 +5,11 @@ plugins {
     id 'idea'
 }
 
+// Dependency versions live in build.properties; gradle only reads gradle.properties on its own.
+def buildProps = new Properties()
+file('build.properties').withInputStream { buildProps.load(it) }
+buildProps.each { k, v -> ext.set(k as String, v) }
+
 tasks.named('wrapper', Wrapper).configure {
     distributionType = Wrapper.DistributionType.BIN
 }
@@ -90,6 +95,7 @@ neoForge {
 
         data {
             data()
+            additionalRuntimeClasspathConfiguration.extendsFrom configurations.maybeCreate('dataRuntimeOnly')
             programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
         }
 
@@ -109,6 +115,8 @@ neoForge {
 
 configurations {
     runtimeClasspath.extendsFrom localRuntime
+    // Extra classpath for the data run only (see the Curios note in dependencies)
+    maybeCreate('dataRuntimeOnly')
 }
 
 dependencies {
@@ -120,13 +128,16 @@ dependencies {
     implementation "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
     implementation "maven.modrinth:nU0bVIaL:BIogJv2D"
 
+    // Unbound needs GeckoLib at runtime (dev runs and the GameTest server)
+    localRuntime "maven.modrinth:geckolib:${geckolib_version}"
+
     // Neohaul eagerly constructs its Curios provider even for --mod qmd.
     // Keep the workaround local to data generation instead of all game runs.
     dataRuntimeOnly "top.theillusivec4.curios:curios-neoforge:${curios_datagen_version}"
 
     // Optional integration: the base mod must also load without KubeJS.
     compileOnly "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
-    if (withKubeJS) {
+    if (project.findProperty('withKubeJS')?.toString()?.toBoolean()) {
         localRuntime "dev.latvian.mods:kubejs-neoforge:${kubejs_version}"
     }
 
