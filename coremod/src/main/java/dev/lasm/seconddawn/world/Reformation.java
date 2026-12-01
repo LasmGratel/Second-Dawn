@@ -20,6 +20,7 @@ public final class Reformation {
         data.reformed = true;
         data.reformedAt = overworld.getGameTime();
         data.setDirty();
+        Wasteland.setReformed();
         if (Config.VIVID_AFTER_REFORM.getAsBoolean()) Wasteland.setGenerating(false);
         if (Config.MANAGE_BORDER.getAsBoolean()) Quarantine.open(overworld);
         int view = overworld.getServer().getPlayerList().getViewDistance();

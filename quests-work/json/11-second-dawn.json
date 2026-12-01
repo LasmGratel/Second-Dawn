@@ -1,7 +1,7 @@
 {
   "key": "second-dawn",
   "name": "Second Dawn",
-  "description": "Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land and bring Earth back.",
+  "description": "Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land, build the Planetary Reformation Machine and bring Earth back.",
   "kind": "progression",
   "quests": [
     {
@@ -74,7 +74,9 @@
       "key": "gaia-seeds",
       "title": "Biome Reclamation",
       "description": [
-        "Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them in the wasteland. Each one turns the land around it back into grassland, chunk by chunk."
+        "Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them on Earth. Each one reclaims the land around it, chunk by chunk, nearest first.",
+        "Reclaimed land isn't generic grass: it becomes whatever the living world beyond the Quarantine has in that place. Forest, desert, swamp or sea, with its own soil, water and trees. The corium turns back to water.",
+        "Solar panels work again on reclaimed ground: the ash is gone from that sky."
       ],
       "objectives": [
         {
@@ -104,7 +106,8 @@
       "key": "first-meadow",
       "title": "The First Meadow",
       "description": [
-        "Plant a Gaia Seed by Outpost-07 and watch the first grass come back where you woke up. Tick this off when it's green."
+        "Plant a Gaia Seed by Outpost-07 and watch the land come back where you woke up. Tick this off when it's green.",
+        "&7/seconddawn biome&r shows what the living world has under your feet."
       ],
       "objectives": [
         {
@@ -178,36 +181,92 @@
       ]
     },
     {
-      "key": "stage-5",
-      "title": "Second Dawn",
+      "key": "terraforming-core",
+      "title": "Terraforming Core",
       "description": [
-        "Build the &eTerraforming Core&r around the catalyst and the Star Seed from Orion, and hand it in.",
-        "The ash falls out of the sky. The sun comes up over Outpost-07.",
-        "The Silent Protocol was afraid of what high-energy tech would do to Earth. You used it to bring Earth back. This is the end of Act III."
+        "Build the &eTerraforming Core&r around the Gaia Catalyst and the Star Seed from Orion.",
+        "It's the heart of something much bigger."
       ],
       "objectives": [
         {
           "type": "item",
           "item": "seconddawn:terraforming_core",
           "count": 1,
-          "consume": true
+          "consume": false
         }
       ],
       "dependencies": [
         "catalyst",
         "threshold/star-seed"
+      ]
+    },
+    {
+      "key": "reformation-machine",
+      "title": "Planetary Reformation Machine",
+      "description": [
+        "Everything you built, in one machine: AE2 quantum rings, a Mekanism fusion controller and ultimate induction cells, IE heavy engineering, Industrial Foregoing's supreme frames, and the Terraforming Core at its heart.",
+        "Place it on Earth, under the open sky. Anywhere: it reaches the whole planet."
+      ],
+      "objectives": [
+        {
+          "type": "item",
+          "item": "seconddawn:planetary_reformation_machine",
+          "count": 1,
+          "consume": false
+        }
+      ],
+      "dependencies": [
+        "terraforming-core"
+      ]
+    },
+    {
+      "key": "stage-5",
+      "title": "Second Dawn",
+      "description": [
+        "Right-click the &ePlanetary Reformation Machine&r with an empty hand. Earth must be at Restoration Stage 4.",
+        "The ash falls out of the sky. The Quarantine, the grey wall the Silent Protocol raised around the dead zone, comes down over ten minutes. Behind it, the rest of the world kept living all along.",
+        "Every dead chunk you walk through now comes back to life as it loads, and new land is simply alive.",
+        "The Silent Protocol was afraid of what high-energy tech would do to Earth. You used it to bring Earth back. This is the end of Act III."
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "advancement": "seconddawn:second_dawn"
+        }
+      ],
+      "dependencies": [
+        "reformation-machine"
       ],
       "rewards": [
-        {
-          "type": "command",
-          "command": "/restoration reach 5",
-          "permissionLevel": 2
-        },
         {
           "type": "xp",
           "amount": 5000
         }
       ]
+    },
+    {
+      "key": "beyond-the-wall",
+      "title": "Beyond the Wall",
+      "description": [
+        "Walk out past where the Quarantine stood, more than 2,048 blocks from the centre of the dead zone.",
+        "Rivers. Villages. Animals that never knew the bombs fell. Welcome home."
+      ],
+      "objectives": [
+        {
+          "type": "advancement",
+          "advancement": "seconddawn:beyond_the_wall"
+        }
+      ],
+      "dependencies": [
+        "stage-5"
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1000
+        }
+      ],
+      "optional": true
     }
   ]
 }

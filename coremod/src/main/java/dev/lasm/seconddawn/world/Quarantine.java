@@ -33,7 +33,10 @@ public final class Quarantine {
         }
 
         WastelandData data = WastelandData.get(overworld);
-        if (!data.borderSet && !data.reformed) {
+        // Close it on new worlds, and again whenever the border is back at the vanilla default before the finale
+        // (level.dat restored from a backup, /worldborder reset). Turn [border] manage off to run without it.
+        boolean atDefault = border.getSize() >= WorldBorder.DEFAULT_SETTINGS.getSize();
+        if (!data.reformed && (!data.borderSet || atDefault)) {
             close(overworld);
             data.borderSet = true;
             data.setDirty();

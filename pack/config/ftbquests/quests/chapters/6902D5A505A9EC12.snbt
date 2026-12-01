@@ -51,7 +51,7 @@
 		{
 			id: "785614207169E0A2"
 			x: 3.0d
-			y: -1.25d
+			y: -2.5d
 			optional: false
 			dependencies: [
 				"2FFDE729BEB9EBD4"
@@ -113,7 +113,7 @@
 		{
 			id: "4168FFB6185E3602"
 			x: 3.0d
-			y: 1.25d
+			y: 0.0d
 			optional: true
 			dependencies: [
 				"2FFDE729BEB9EBD4"
@@ -142,6 +142,23 @@
 					count: 1
 				}
 			]
+		}
+		{
+			id: "1CE269BF54AC47BB"
+			x: 3.0d
+			y: 2.5d
+			optional: true
+			dependencies: [
+				"2FFDE729BEB9EBD4"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7121EE0CE10481C6"
+					type: "checkmark"
+				}
+			]
+			rewards: []
 		}
 		{
 			id: "7B4D6D999C44DB1C"

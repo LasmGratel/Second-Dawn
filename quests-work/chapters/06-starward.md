@@ -2,7 +2,7 @@
 
 Act II: The Inner Worlds · Act II · Chapter 6 (55-68 h): Mercury's twilight, your first starship, the asteroid belt and an orbital station.
 
-Kind: progression. Entry: `mercury-landing`. Generated from `json/06-starward.json`; edit the JSON, not this file.
+Kind: progression. Entry: `mercury-landing`. Generated from `json/06-starward.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

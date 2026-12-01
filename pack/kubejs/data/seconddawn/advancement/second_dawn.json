@@ -1,0 +1,13 @@
+{
+  "parent": "seconddawn:root",
+  "display": {
+    "icon": { "id": "seconddawn:planetary_reformation_machine" },
+    "title": { "translate": "advancements.seconddawn.second_dawn.title" },
+    "description": { "translate": "advancements.seconddawn.second_dawn.description" },
+    "frame": "challenge",
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "reformation": { "trigger": "minecraft:impossible" }
+  }
+}

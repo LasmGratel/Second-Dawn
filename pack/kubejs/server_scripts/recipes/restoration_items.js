@@ -86,4 +86,15 @@ ServerEvents.recipes(event => {
     B: 'seconddawn:thalassian_biosample',
     N: 'unbound:star_seed'
   })
+
+  // ---- Finale: Planetary Reformation Machine ----
+  // The whole industrial base in one block: AE2, Mekanism fusion and storage, IE heavy engineering, IF supreme frames.
+  event.shaped('seconddawn:planetary_reformation_machine', ['QFQ', 'ITI', 'HSH'], {
+    Q: 'ae2:quantum_ring',
+    F: 'mekanismgenerators:fusion_reactor_controller',
+    I: 'mekanism:ultimate_induction_cell',
+    T: 'seconddawn:terraforming_core',
+    H: 'immersiveengineering:heavy_engineering',
+    S: 'industrialforegoing:machine_frame_supreme'
+  }).id('seconddawn:planetary_reformation_machine')
 })

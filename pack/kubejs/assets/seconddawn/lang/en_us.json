@@ -22,5 +22,12 @@
   "item.seconddawn.orbital_guidance_core": "Orbital Guidance Core",
   "block.seconddawn.scrap_pile": "Scrap Pile",
   "block.seconddawn.broken_server_rack": "Broken Server Rack",
-  "block.seconddawn.rusted_wreck": "Rusted Wreck"
+  "block.seconddawn.rusted_wreck": "Rusted Wreck",
+  "block.seconddawn.planetary_reformation_machine": "Planetary Reformation Machine",
+  "advancements.seconddawn.root.title": "Second Dawn",
+  "advancements.seconddawn.root.description": "Wake in the ash. Bring the world back.",
+  "advancements.seconddawn.second_dawn.title": "Second Dawn",
+  "advancements.seconddawn.second_dawn.description": "Start the Planetary Reformation. The Quarantine falls.",
+  "advancements.seconddawn.beyond_the_wall.title": "Beyond the Wall",
+  "advancements.seconddawn.beyond_the_wall.description": "Walk out past where the Quarantine stood."
 }

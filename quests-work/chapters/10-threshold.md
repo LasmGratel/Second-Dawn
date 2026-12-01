@@ -2,7 +2,7 @@
 
 Act III: Second Dawn · Act III · Chapter 10 (100-115 h): Pluto's gate, a black hole, and the first jump to another star.
 
-Kind: progression. Entry: `jump-drive`. Generated from `json/10-threshold.json`; edit the JSON, not this file.
+Kind: progression. Entry: `jump-drive`. Generated from `json/10-threshold.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

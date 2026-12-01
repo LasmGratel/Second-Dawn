@@ -2,7 +2,7 @@
 
 Act III: Second Dawn · Act III · Chapter 9 (92-100 h): a radio signal from another star leads to a second Earth.
 
-Kind: progression. Entry: `radio`. Generated from `json/09-thalassia.json`; edit the JSON, not this file.
+Kind: progression. Entry: `radio`. Generated from `json/09-thalassia.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

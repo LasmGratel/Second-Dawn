@@ -1,0 +1,13 @@
+{
+  "parent": "seconddawn:second_dawn",
+  "display": {
+    "icon": { "id": "minecraft:oak_sapling" },
+    "title": { "translate": "advancements.seconddawn.beyond_the_wall.title" },
+    "description": { "translate": "advancements.seconddawn.beyond_the_wall.description" },
+    "frame": "goal",
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "walked_out": { "trigger": "minecraft:impossible" }
+  }
+}

@@ -24,6 +24,7 @@ TEXTURES = {
     "bio_seeder": ("item", (90, 180, 80)),
     "terraforming_core": ("item", (240, 220, 120)),
     "gaia_seed": ("block", (70, 150, 60)),
+    "planetary_reformation_machine": ("block", (80, 200, 170)),
     # Act I
     "salvage_crowbar": ("item", (170, 60, 50)),
     "scrap_metal": ("item", (130, 110, 95)),

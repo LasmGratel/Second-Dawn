@@ -1,8 +1,28 @@
-# Build spec: `seconddawn:outpost_07` (placeholder for `outpost_07.nbt`)
+# Build spec: `seconddawn:outpost_07`
 
-This file stands in for a structure template that still has to be built in-game. Whoever builds it (a person or an agent
-driving the game) saves the result as **`outpost_07.nbt` in this folder**. Once that file exists,
-`server_scripts/act1/outpost.js` places it at world spawn on every new world, and the opening cutscene uses its anchor.
+`outpost_07.nbt` in this folder is **generated** from this spec by `tools/make_outpost.py`
+(`python3 -I tools/make_outpost.py`). Edit the script, not the `.nbt`. To replace it with a hand-built version instead,
+build it in-game as described under *Saving the template* and stop regenerating.
+`server_scripts/act1/outpost.js` solidifies the ground under the site and places the template at world spawn on every
+new world. The generated version has **no Director's Camera anchor** (the anchor's block entity format isn't known
+outside the game), so the intro plays its fallback flyover; add the anchor by hand to use the anchored keyframes.
+
+Generated layout (x east, z south; ground floor y 12, rooms y 13-16, roof y 17; basement floor y 6):
+| Room | Template coordinates | Hook |
+|---|---|---|
+| Terminal room | x 12-18, z 12-18 | Spawn (15, 13, 15). Terminal (lectern, sheet metal, unlit lamps) on the north wall, barred window x 14-16 on the south wall, broken pipes under the ceiling. Exit east at (19, 13) |
+| Scrubber alcove | (10, 13, 16) | Yellow floor mark, vent grate above, opening in the terminal's west wall |
+| Breached west wing | x 6-10, z 12-18 | 4 roof holes, a wall breach at (5, 14-15, 14), rubble, cobwebs, a server rack |
+| Hall | x 6-18, z 4-10 | Bookshelves, terminal archive chest at (16, 13, 10), stairwell down at x 13-18, z 4-5 |
+| Store | x 20-24, z 4-10 | 2 supply lockers (barrels). **Main entrance: doorless, (25, 13-14, 7)** |
+| Med bay | x 20-24, z 12-18 | Medical cabinet chest |
+| Basement corridor | x 18-20, z 4-18 | Stair landing at the north end |
+| Generator bay | x 9-16, z 7-12 | Hazard-striped pad x 11-14, z 8-11 |
+| Workshop | x 22-27, z 6-12 | 6 server racks, 2 workshop barrels, workbench |
+| Greenhouse | x 9-16, z 14-19 | Dead planters, greenhouse chest |
+| Yard | outside the shell | 3 vehicles and 2 tanks (rusted wrecks), 12 scrap piles, a fallen antenna, dead trees |
+
+Emergency lighting uses invisible `minecraft:light` blocks so ghouls don't spawn inside.
 
 The numbers in this spec must match `global.SD.act1.outpost` in `startup_scripts/00_config.js`. If you change the
 size, ground line or spawn point, update both.

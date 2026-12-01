@@ -2,7 +2,7 @@
 
 Act III: Second Dawn · Act III · Chapter 8 (75-92 h): Jupiter, the deep-space rocket, and the ice and gas giants beyond.
 
-Kind: progression. Entry: `jupiter-gear`. Generated from `json/08-the-giants.json`; edit the JSON, not this file.
+Kind: progression. Entry: none (independent starts only; no automatic link from the previous chapter). Generated from `json/08-the-giants.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

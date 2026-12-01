@@ -1,0 +1,13 @@
+{
+  "display": {
+    "icon": { "id": "seconddawn:gaia_seed" },
+    "title": { "translate": "advancements.seconddawn.root.title" },
+    "description": { "translate": "advancements.seconddawn.root.description" },
+    "background": "minecraft:textures/block/coarse_dirt.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": { "trigger": "minecraft:tick" }
+  }
+}

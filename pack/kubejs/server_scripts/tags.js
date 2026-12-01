@@ -38,15 +38,16 @@ ServerEvents.tags('item', event => {
   event.add('seconddawn:materials/exotic', ['qmd:cell_antihydrogen', 'qmd:cell_antihelium3', 'qmd:cell_positronium'])
 })
 
-// The overworld is a single nuclearcraftneohaul:nuclear_wasteland biome with NC's own terrain (kubejs/data world preset).
+// The overworld is the normal modded overworld. The coremod (seconddawn) turns a disc around the origin into the
+// nuclearcraftneohaul:nuclear_wasteland biome with an ash crust and corium seas; outside it is the living world.
 // The biome is deliberately NOT tagged #minecraft:is_overworld / #c:is_overworld: mods use those tags to add
-// structures, plants, lakes and mobs. Only terrain, the corium sea and ores generate:
+// structures, plants, lakes and mobs. Inside the disc only terrain, the corium sea and ores generate:
 //  - data/seconddawn/neoforge/biome_modifier/strip_wasteland.json removes NC's portal lakes, lava lakes,
 //    fossils, dungeons and glow lichen (amethyst geodes stay: Unbound optics need amethyst)
 //  - data/seconddawn/neoforge/biome_modifier/wasteland_ores.json adds Mekanism, IE and NC ores explicitly
 //  - data/seconddawn/neoforge/biome_modifier/scrap_piles.json adds the salvage scrap piles
 
-// Earth has no AE2 meteorites (the wasteland biome isn't tagged). Fallen Silent Protocol satellites land on the Moon
+// The dead zone has no AE2 meteorites (the wasteland biome isn't tagged). Fallen Silent Protocol satellites land on the Moon
 // and Mars instead (quest chapter "Air and Rain"). Biome IDs from the 0.15.4 export; VERIFY on Unbound 0.17.
 ServerEvents.tags('worldgen/biome', event => {
   event.add('ae2:has_meteorites', [

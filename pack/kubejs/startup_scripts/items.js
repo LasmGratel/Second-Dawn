@@ -19,7 +19,7 @@ const SD_PROJECTS = [
   'atmospheric_processor_array', // Stage 1
   'hydro_condenser',             // Stage 2
   'bio_seeder',                  // Stage 3
-  'terraforming_core'            // Stage 5
+  'terraforming_core'            // Stage 5: goes into the Planetary Reformation Machine
 ]
 
 StartupEvents.registry('item', event => {
@@ -38,4 +38,13 @@ StartupEvents.registry('block', event => {
     .resistance(6)
     .tagBlock('minecraft:mineable/hoe')
     .item(item => item.rarity('epic'))
+
+  // The finale (server_scripts/restoration/reformation.js): place on Earth, right-click with an empty hand at Stage 4+.
+  event.create('seconddawn:planetary_reformation_machine')
+    .soundType('metal')
+    .hardness(8)
+    .resistance(1200)
+    .requiresTool(true)
+    .tagBlock('minecraft:mineable/pickaxe')
+    .item(item => item.rarity('epic').maxStackSize(1))
 })

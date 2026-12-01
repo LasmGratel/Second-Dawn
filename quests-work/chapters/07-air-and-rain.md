@@ -2,7 +2,7 @@
 
 Act II: The Inner Worlds · Act II · Chapter 7 (alongside 4-6): the first two restoration projects give Earth back its air and its rain.
 
-Kind: progression. Entry: none (independent starts only; no automatic link from the previous chapter). Generated from `json/07-air-and-rain.json`; edit the JSON, not this file.
+Kind: progression. Entry: none (independent starts only; no automatic link from the previous chapter). Generated from `json/07-air-and-rain.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

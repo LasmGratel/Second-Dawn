@@ -105,6 +105,24 @@
       "optional": true
     },
     {
+      "key": "quarantine",
+      "title": "The Quarantine",
+      "description": [
+        "Far out past the ruins, the horizon ends in a wall of grey static. Walk into it and it burns.",
+        "The terminal calls it the &eQuarantine&r: a containment field the Silent Protocol raised around the blast zone, 4,096 blocks across. Nothing has crossed it in 4,382 days.",
+        "Whatever is left of Earth's resources, you'll find inside it, under the ground or off the planet. Tick this off when you've seen the wall."
+      ],
+      "objectives": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "awakening"
+      ],
+      "optional": true
+    },
+    {
       "key": "sealing",
       "title": "Sealing the Breach",
       "description": [

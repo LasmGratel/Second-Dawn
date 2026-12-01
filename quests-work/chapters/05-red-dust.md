@@ -2,7 +2,7 @@
 
 Act II: The Inner Worlds · Act II · Chapter 5 (42-55 h): Mars and Venus, their guardians, and a fusion-driven heavy rocket.
 
-Kind: progression. Entry: `mars-landing`. Generated from `json/05-red-dust.json`; edit the JSON, not this file.
+Kind: progression. Entry: `mars-landing`. Generated from `json/05-red-dust.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

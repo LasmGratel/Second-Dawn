@@ -1,13 +1,13 @@
 # Quest book design: Acts I–III
 
-The book holds **three acts** (FTB chapter groups in `json/book.json`), 11 chapters and 117 quests. Act I follows the
+The book holds **three acts** (FTB chapter groups in `json/book.json`), 11 chapters and 121 quests. Act I follows the
 user's draft. Acts II and III follow the world plan in [unbound_integration_guide.md](unbound_integration_guide.md)
 (section 3.3) and reuse the restoration items that were already in the pack. **Every Unbound step (IDs, multiblocks,
 fuel, modules, bosses, worlds) is taken from that guide**, which was written against the Unbound 0.17 datapack.
 
 | Act | Chapter | Hours | Entry → exit | Quests | Table |
 |---|---|---|---|---|---|
-| I | 1 · The Last Shelter | 0–3 | Awakening in the Ash → Breathable Air | 6 | [01](chapters/01-the-last-shelter.md) |
+| I | 1 · The Last Shelter | 0–3 | Awakening in the Ash → Breathable Air | 7 | [01](chapters/01-the-last-shelter.md) |
 | I | 2 · Self-Sustaining Lifeline | 3–14 | Darkness Over Earth → RadAway Mass Production | 13 | [02](chapters/02-lifeline.md) |
 | I | 3 · Heavy Industry \& Exodus | 14–32 | Industrial Backbone → Tranquility Base | 16 | [03](chapters/03-exodus.md) |
 | II | 4 · Lunar Frontier | 32–42 | Grey Harvest → Interplanetary Rocket | 9 | [04](chapters/04-lunar-frontier.md) |
@@ -17,7 +17,7 @@ fuel, modules, bosses, worlds) is taken from that guide**, which was written aga
 | III | 8 · The Giants | 75–92 | Antigravity → The Outer Dark, Charted | 17 | [08](chapters/08-the-giants.md) |
 | III | 9 · Thalassia | 92–100 | Radio Telescope → Living Samples | 6 | [09](chapters/09-thalassia.md) |
 | III | 10 · Beyond the Threshold | 100–115 | Jump Drive → A Seed of a Star | 10 | [10](chapters/10-threshold.md) |
-| III | 11 · Second Dawn | alongside 8–10, ends ~130 | starts only → Second Dawn (restoration stage 5) | 9 | [11](chapters/11-second-dawn.md) |
+| III | 11 · Second Dawn | alongside 8–10, ends ~130 | starts only → Second Dawn (Planetary Reformation) | 12 | [11](chapters/11-second-dawn.md) |
 
 Layout preview: [layout-acts.svg](layout-acts.svg).
 
@@ -50,9 +50,17 @@ Chapters chain automatically: each chapter's **entry** depends on the previous c
 Text: a literal `&` in titles is written `\&` in the SNBT. The converter does this automatically; the `&e…&r` color
 codes stay as they are.
 
+## The world in the quests
+The overworld is the living modded overworld with a dead zone cut into it by the coremod, walled in by the
+**Quarantine** world border (README, *The world*). Act I's optional `the-last-shelter/quarantine` introduces the wall.
+Gaia Seeds (stage 4) reclaim land into the biome the living world has there. The finale (`second-dawn/stage-5`) is an
+advancement task, `seconddawn:second_dawn`, granted when someone switches on the Planetary Reformation Machine; the
+optional epilogue `second-dawn/beyond-the-wall` (`seconddawn:beyond_the_wall`) asks the player to walk out past where
+the border stood.
+
 ## Restoration (resumed)
 The KubeJS restoration system (`server_scripts/restoration/`) is back in use. Quest rewards run
-`/restoration reach <n>` (permission level 2). The project items and recipes are in `startup_scripts/items.js` and
+`/restoration reach <n>` (permission level 2) for stages 1–4; stage 5 is set by the machine itself. The project items and recipes are in `startup_scripts/items.js` and
 `recipes/restoration_items.js`.
 
 | Stage | Quest | Hand in | Components (world) | Effect on Earth |
@@ -61,7 +69,7 @@ The KubeJS restoration system (`server_scripts/restoration/`) is back in use. Qu
 | 2 Hydrosphere | `air-and-rain/stage-2` | Hydro-Condenser | Acid Neutralizer (Venus), Europan Ice Core (Europa) | Weather cycle, hoes till |
 | 3 Biosphere Seeding | `second-dawn/stage-3` | Bio-Seeder | Titan Nitrogen Cell (Titan), Thalassian Biosample (Thalassia), black diamonds (Neptune) | Passive mobs can spawn |
 | 4 Biome Reclamation | `second-dawn/gaia-seeds` | (craft 8 Gaia Seeds) | moss, biosample, polonium | Gaia Seeds work |
-| 5 Earth Reborn | `second-dawn/stage-5` | Terraforming Core | Gaia Catalyst (antimatter + QMD exotic cells), Star Seed (Orion) | Finale |
+| 5 Earth Reborn | `second-dawn/stage-5` | (switch on the Planetary Reformation Machine) | Terraforming Core: Gaia Catalyst (antimatter + QMD exotic cells), Star Seed (Orion); machine: AE2 quantum rings, Mekanism fusion controller + ultimate induction cells, IE heavy engineering, IF supreme frames | The Quarantine opens; the dead zone is reclaimed as it loads |
 
 Optional quests `thalassia/crew` and `second-dawn/first-meadow` grant Gaia Seed radius bonuses
 (`/restoration bonus grant <key>`).

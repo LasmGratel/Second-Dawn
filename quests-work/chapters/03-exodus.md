@@ -2,7 +2,7 @@
 
 Act I: Escape the Wasteland & Settle the Sea of Tranquility · Act I · Chapter 3 (14-32 h): industrialize, split the atom, and move the main base to the Moon.
 
-Kind: progression. Entry: `backbone`. Generated from `json/03-exodus.json`; edit the JSON, not this file.
+Kind: progression. Entry: `backbone`. Generated from `json/03-exodus.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

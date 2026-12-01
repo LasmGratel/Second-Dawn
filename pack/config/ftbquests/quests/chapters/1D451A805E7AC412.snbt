@@ -215,7 +215,7 @@
 			rewards: []
 		}
 		{
-			id: "132339AA1C892C04"
+			id: "7E151D7D114B35B0"
 			x: 12.0d
 			y: 0.0d
 			optional: false
@@ -226,27 +226,86 @@
 			dependency_requirement: "all_completed"
 			tasks: [
 				{
-					id: "049375695C31688D"
+					id: "4643A24F7BE20ED9"
 					type: "item"
 					item: {
 						id: "seconddawn:terraforming_core"
 						count: 1
 					}
 					count: 1L
-					consume_items: true
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "69D580932C3CA018"
+			x: 15.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"7E151D7D114B35B0"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "0E9E3D555EA5259F"
+					type: "item"
+					item: {
+						id: "seconddawn:planetary_reformation_machine"
+						count: 1
+					}
+					count: 1L
+					consume_items: false
+				}
+			]
+			rewards: []
+		}
+		{
+			id: "132339AA1C892C04"
+			x: 18.0d
+			y: 0.0d
+			optional: false
+			dependencies: [
+				"69D580932C3CA018"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "049375695C31688D"
+					type: "advancement"
+					advancement: "seconddawn:second_dawn"
 				}
 			]
 			rewards: [
 				{
 					id: "41D6B1F6A6B90BA8"
-					type: "command"
-					command: "/restoration reach 5"
-					permission_level: 2
-				}
-				{
-					id: "673ED27FA4BFC6E5"
 					type: "xp"
 					xp: 5000
+				}
+			]
+		}
+		{
+			id: "1858E8865DDC12A8"
+			x: 21.0d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"132339AA1C892C04"
+			]
+			dependency_requirement: "all_completed"
+			tasks: [
+				{
+					id: "7FD02AEA7A6D24E0"
+					type: "advancement"
+					advancement: "seconddawn:beyond_the_wall"
+				}
+			]
+			rewards: [
+				{
+					id: "3D1048F86A5C4D52"
+					type: "xp"
+					xp: 1000
 				}
 			]
 		}

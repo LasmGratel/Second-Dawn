@@ -977,6 +977,15 @@
     "reward:second-dawn/stage-5:1": "673ED27FA4BFC6E5",
     "link:second-dawn:thalassia/thalassia-landing": "1A4FE150328C7A77",
     "link:second-dawn:giants/titan-resources": "22DECA901B80DE3E",
-    "link:second-dawn:threshold/star-seed": "42C721C533DFAB28"
+    "link:second-dawn:threshold/star-seed": "42C721C533DFAB28",
+    "quest:the-last-shelter/quarantine": "1CE269BF54AC47BB",
+    "task:the-last-shelter/quarantine:0": "7121EE0CE10481C6",
+    "quest:second-dawn/terraforming-core": "7E151D7D114B35B0",
+    "task:second-dawn/terraforming-core:0": "4643A24F7BE20ED9",
+    "quest:second-dawn/reformation-machine": "69D580932C3CA018",
+    "task:second-dawn/reformation-machine:0": "0E9E3D555EA5259F",
+    "quest:second-dawn/beyond-the-wall": "1858E8865DDC12A8",
+    "task:second-dawn/beyond-the-wall:0": "7FD02AEA7A6D24E0",
+    "reward:second-dawn/beyond-the-wall:0": "3D1048F86A5C4D52"
   }
 }

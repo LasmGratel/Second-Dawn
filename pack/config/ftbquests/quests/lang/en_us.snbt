@@ -21,6 +21,12 @@
 	quest.4168FFB6185E3602.quest_desc: [
 		"Two lead ingots and a hammer make a lead plate. The outpost workshop should still have a hammer lying around."
 	]
+	quest.1CE269BF54AC47BB.title: "The Quarantine"
+	quest.1CE269BF54AC47BB.quest_desc: [
+		"Far out past the ruins, the horizon ends in a wall of grey static. Walk into it and it burns."
+		"The terminal calls it the &eQuarantine&r: a containment field the Silent Protocol raised around the blast zone, 4,096 blocks across. Nothing has crossed it in 4,382 days."
+		"Whatever is left of Earth's resources, you'll find inside it, under the ground or off the planet. Tick this off when you've seen the wall."
+	]
 	quest.7B4D6D999C44DB1C.title: "Sealing the Breach"
 	quest.7B4D6D999C44DB1C.quest_desc: [
 		"The toxic air only reaches you where you can see the sky. Patch every hole in the breached wing with leaded concrete and hang an iron door in the empty main doorway."
@@ -520,7 +526,7 @@
 	]
 	chapter.1D451A805E7AC412.title: "Second Dawn"
 	chapter.1D451A805E7AC412.chapter_subtitle: [
-		"Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land and bring Earth back."
+		"Act III · Chapter 11 (alongside 8-10, ends ~130 h): seed life, reclaim the land, build the Planetary Reformation Machine and bring Earth back."
 	]
 	quest.0FA9A0560BEC06B6.title: "Titan Nitrogen Cell"
 	quest.0FA9A0560BEC06B6.quest_desc: [
@@ -537,11 +543,14 @@
 	]
 	quest.1E89012A5F142F3A.title: "Biome Reclamation"
 	quest.1E89012A5F142F3A.quest_desc: [
-		"Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them in the wasteland. Each one turns the land around it back into grassland, chunk by chunk."
+		"Craft &eGaia Seeds&r (moss, Thalassian biosample, polonium) and plant them on Earth. Each one reclaims the land around it, chunk by chunk, nearest first."
+		"Reclaimed land isn't generic grass: it becomes whatever the living world beyond the Quarantine has in that place. Forest, desert, swamp or sea, with its own soil, water and trees. The corium turns back to water."
+		"Solar panels work again on reclaimed ground: the ash is gone from that sky."
 	]
 	quest.14D4E54109CDD86B.title: "The First Meadow"
 	quest.14D4E54109CDD86B.quest_desc: [
-		"Plant a Gaia Seed by Outpost-07 and watch the first grass come back where you woke up. Tick this off when it's green."
+		"Plant a Gaia Seed by Outpost-07 and watch the land come back where you woke up. Tick this off when it's green."
+		"&7/seconddawn biome&r shows what the living world has under your feet."
 	]
 	quest.7EE30568D91B814B.title: "Antimatter"
 	quest.7EE30568D91B814B.quest_desc: [
@@ -555,10 +564,26 @@
 	quest.2831443FB4C46550.quest_desc: [
 		"Four antimatter pellets and four exotic cells around a Gaia Seed."
 	]
+	quest.7E151D7D114B35B0.title: "Terraforming Core"
+	quest.7E151D7D114B35B0.quest_desc: [
+		"Build the &eTerraforming Core&r around the Gaia Catalyst and the Star Seed from Orion."
+		"It's the heart of something much bigger."
+	]
+	quest.69D580932C3CA018.title: "Planetary Reformation Machine"
+	quest.69D580932C3CA018.quest_desc: [
+		"Everything you built, in one machine: AE2 quantum rings, a Mekanism fusion controller and ultimate induction cells, IE heavy engineering, Industrial Foregoing's supreme frames, and the Terraforming Core at its heart."
+		"Place it on Earth, under the open sky. Anywhere: it reaches the whole planet."
+	]
 	quest.132339AA1C892C04.title: "Second Dawn"
 	quest.132339AA1C892C04.quest_desc: [
-		"Build the &eTerraforming Core&r around the catalyst and the Star Seed from Orion, and hand it in."
-		"The ash falls out of the sky. The sun comes up over Outpost-07."
+		"Right-click the &ePlanetary Reformation Machine&r with an empty hand. Earth must be at Restoration Stage 4."
+		"The ash falls out of the sky. The Quarantine, the grey wall the Silent Protocol raised around the dead zone, comes down over ten minutes. Behind it, the rest of the world kept living all along."
+		"Every dead chunk you walk through now comes back to life as it loads, and new land is simply alive."
 		"The Silent Protocol was afraid of what high-energy tech would do to Earth. You used it to bring Earth back. This is the end of Act III."
+	]
+	quest.1858E8865DDC12A8.title: "Beyond the Wall"
+	quest.1858E8865DDC12A8.quest_desc: [
+		"Walk out past where the Quarantine stood, more than 2,048 blocks from the centre of the dead zone."
+		"Rivers. Villages. Animals that never knew the bombs fell. Welcome home."
 	]
 }

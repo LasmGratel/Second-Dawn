@@ -5,7 +5,8 @@ const SD_TOOLTIPS = {
   'seconddawn:hydro_condenser': 'Turn in at "Hydrosphere" to reach Restoration Stage 2.',
   'seconddawn:bio_seeder': 'Turn in at "Biosphere Seeding" to reach Restoration Stage 3.',
   'seconddawn:gaia_seed': 'Place on Earth at Stage 4+ to reclaim the surrounding land.',
-  'seconddawn:terraforming_core': 'Turn in at "Earth Reborn" to finish the restoration.'
+  'seconddawn:terraforming_core': 'The heart of the Planetary Reformation Machine.',
+  'seconddawn:planetary_reformation_machine': 'Place on Earth under the open sky. At Restoration Stage 4, right-click with an empty hand.'
 }
 
 const sdAddTooltips = event => {

@@ -50,3 +50,9 @@ global.sdSetStage = (server, stage, announce) => {
   console.info(`[SecondDawn] Restoration stage ${previous} -> ${clamped}`)
   return clamped
 }
+
+// Biome ID at a position, as a string ("" if unknown). Used by ash_sky.js and reformation.js.
+global.sdBiomeId = (level, pos) => {
+  const key = level.getBiome(pos).unwrapKey()
+  return key.isPresent() ? String(key.get().location()) : ''
+}

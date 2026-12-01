@@ -25,6 +25,16 @@ fi
 mkdir -p mods
 cp -n "$MODS_SRC"/*.jar mods/
 packwiz curseforge detect -y
+
+# The Second Dawn coremod (worldgen, Quarantine border, reclamation) ships as a bundled jar.
+CORE_JAR=$(ls "$ROOT"/coremod/build/libs/seconddawn-*.jar 2>/dev/null | grep -v -e sources -e javadoc | head -1 || true)
+if [[ -n "$CORE_JAR" ]]; then
+  rm -f mods/seconddawn-*.jar
+  cp "$CORE_JAR" mods/
+  echo "Bundled $(basename "$CORE_JAR")"
+else
+  echo "WARNING: coremod jar not found. Build it first: (cd coremod && ./gradlew build)"
+fi
 packwiz refresh
 
 echo

@@ -42,6 +42,8 @@ public final class Wasteland {
     private static volatile @Nullable WastelandRegion region;
     /** Cleared by the finale when vividAfterReform is on: new chunks generate as the living world. */
     private static volatile boolean generating = true;
+    /** The finale has run on this world (mirrors WastelandData, readable from any thread). */
+    private static volatile boolean reformed;
     private static volatile @Nullable Holder<Biome> biome;
     private static volatile @Nullable ResourceKey<Biome> biomeKey;
     private static volatile @Nullable SurfaceRules.RuleSource surfaceRule;
@@ -60,6 +62,7 @@ public final class Wasteland {
      */
     public static void mark(ServerLevel overworld, boolean reformed) {
         SEA_STATUS.clear();
+        Wasteland.reformed = reformed;
         surfaceRule = null;
         if (!Config.ENABLED.getAsBoolean()) {
             region = null;
@@ -97,6 +100,14 @@ public final class Wasteland {
         if (o instanceof WastelandMarkable m) m.seconddawn$setWasteland(true);
     }
 
+    public static boolean isReformed() {
+        return reformed;
+    }
+
+    static void setReformed() {
+        reformed = true;
+    }
+
     public static void setGenerating(boolean value) {
         generating = value;
     }
@@ -111,6 +122,7 @@ public final class Wasteland {
         biomeKey = null;
         surfaceRule = null;
         generating = true;
+        reformed = false;
         SEA_STATUS.clear();
     }
 

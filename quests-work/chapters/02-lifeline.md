@@ -2,7 +2,7 @@
 
 Act I: Escape the Wasteland & Settle the Sea of Tranquility · Act I · Chapter 2 (3-14 h): RTG power, kelp iodine and potatoes, all feeding RadAway production.
 
-Kind: progression. Entry: `darkness`. Generated from `json/02-lifeline.json`; edit the JSON, not this file.
+Kind: progression. Entry: `darkness`. Generated from `json/02-lifeline.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

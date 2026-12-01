@@ -2,7 +2,7 @@
 
 Act II: The Inner Worlds · Act II · Chapter 4 (32-42 h): mine the Moon, beat its guardian and build the interplanetary rocket.
 
-Kind: progression. Entry: `regolith`. Generated from `json/04-lunar-frontier.json`; edit the JSON, not this file.
+Kind: progression. Entry: `regolith`. Generated from `json/04-lunar-frontier.json` by `tools/chapter_tables.py`; edit the JSON, not this file.
 
 | Key | Quest | Objectives | Depends on | Rewards |
 |---|---|---|---|---|

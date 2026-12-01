@@ -63,8 +63,13 @@ public class SecondDawn {
     private static void onChunkLoad(ChunkEvent.Load event) {
         if (!(event.getLevel() instanceof ServerLevel level) || level.dimension() != Level.OVERWORLD) return;
         if (!(event.getChunk() instanceof LevelChunk chunk)) return;
-        if (Wasteland.region() == null || !WastelandData.get(level).reformed()) return;
-        Reclaimer.queueLoaded(chunk.getPos());
+        // May run off the server thread: only touch volatile state here; the queue is concurrent.
+        if (Wasteland.region() == null || !Wasteland.isReformed()) return;
+        var pos = chunk.getPos();
+        if (!Wasteland.isInsideDisc(pos.getMiddleBlockX(), pos.getMiddleBlockZ())
+                && !Wasteland.isInsideDisc(pos.getMinBlockX(), pos.getMinBlockZ())
+                && !Wasteland.isInsideDisc(pos.getMaxBlockX(), pos.getMaxBlockZ())) return;
+        Reclaimer.queueLoaded(pos);
     }
 
     private static void onLevelTick(LevelTickEvent.Post event) {
