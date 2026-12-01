@@ -31,3 +31,5 @@ quests-work/generated/
 # Agent skill scratch: .agents is the skills CLI cache; helper deps come from `npm install` in the helper dir
 .agents/
 .claude/skills/*/ftbquests-helper/node_modules/
+tools/
+unbound*
